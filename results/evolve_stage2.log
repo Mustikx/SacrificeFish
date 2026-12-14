@@ -1,0 +1,7 @@
+stage2: 9/9 done; pareto=['normal', 14, 37, 31]
+14 42.766 bad=0/362 loss=5.02 found=125/140 good=169 match=342/420
+15 41.001 bad=1/362 loss=5.18 found=124/140 good=166 match=342/420
+45 40.752 bad=1/362 loss=5.5 found=124/140 good=167 match=341/420
+31 40.741 bad=2/362 loss=5.62 found=127/140 good=172 match=342/420
+normal 40.696 bad=2/362 loss=4.88 found=125/140 good=169 match=346/420
+43 40.535 bad=1/362 loss=5.36 found=123/140 good=166 match=328/420

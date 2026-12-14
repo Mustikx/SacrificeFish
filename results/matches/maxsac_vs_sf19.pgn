@@ -1,0 +1,129 @@
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "1"]
+[White "SacrificeFish 2.0.0-beta1 (Stockfish dev)-20261213-m-f3e55b48 [MaximumSacrifice]"]
+[Black "Stockfish 19"]
+[Result "0-1"]
+[Opening "Italian"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 exd4 6. cxd4 Bb4+ 7. Nc3 Nxe4 8. O-O Bxc3 9. d5 Bf6 10. Re1 Ne7 11. Rxe4 d6 12. Bg5 Bxg5 13. Nxg5 O-O 14. Nxh7 Kxh7 15. Rh4+ Kg8 16. Qh5 f5 17. Be2 Re8 18. Qh8+ Kf7 19. Bh5+ Ng6 20. Qh7 Qg5 21. Rh3 f4 22. Rf3 Kf6 23. Bxg6 Qxg6 24. Rxf4+ Bf5 25. Qh3 Re4 26. Qc3+ Kf7 27. Qxc7+ Kg8 28. Rf3 Rg4 29. Qxb7 Rxg2+ 30. Kh1 Rf8 31. Re1 Rxh2+ 32. Kxh2 Qh5+ 33. Kg1 Qxf3 34. Qb4 Bh3 35. Qe4 Qxf2+ 36. Kh1 Bg2+ 37. Qxg2 Qxe1+ 38. Kh2 Rf6 39. Qg3 Qe2+ 40. Qg2 Rh6+ 41. Kg1 Qe1+ 42. Qf1 Rg6+ 43. Kh1 Qh4+ 44. Qh3 Qxh3# 0-1
+
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "2"]
+[White "Stockfish 19"]
+[Black "SacrificeFish 2.0.0-beta1 (Stockfish dev)-20261213-m-f3e55b48 [MaximumSacrifice]"]
+[Result "1-0"]
+[Opening "Italian"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O Nf6 5. d3 d6 6. c3 a5 7. Re1 O-O 8. h3 Be6 9. Bb5 Ne7 10. d4 Bb6 11. Bd3 Ng6 12. a4 Nh5 13. Be3 Nhf4 14. Bf1 exd4 15. Nxd4 Qf6 16. Kh2 Ne5 17. g3 g5 18. Nd2 Qh6 19. gxf4 gxf4 20. Nf5 Bxf5 21. Bxb6 Bg4 22. f3 Bxh3 23. Bxh3 cxb6 24. Rh1 Rad8 25. Kg1 d5 26. Qe2 dxe4 27. Nxe4 f5 28. Bxf5 Qg7+ 29. Bg4 Nxg4 30. fxg4 f3 31. Qc4+ Kh8 32. Nf2 Qe5 33. Rh2 Rf4 34. Rh5 Rf5 35. Rxf5 Qg3+ 36. Kf1 Qg2+ 37. Ke1 Qg3 38. Qf1 Kg8 39. Qh1 h5 40. Rxf3 Qc7 41. Qxh5 Qg7 42. Kf1 b5 43. Re1 Rf8 44. Rxf8+ Qxf8 45. Qg6+ Kh8 46. Re8 Qxe8 47. Qxe8+ Kh7 48. Qxb5 Kh6 49. Ne4 Kg6 50. Qf5+ Kg7 51. Ng5 Kg8 52. Qg6+ Kh8 53. Qh7# 1-0
+
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "3"]
+[White "SacrificeFish 2.0.0-beta1 (Stockfish dev)-20261213-m-f3e55b48 [MaximumSacrifice]"]
+[Black "Stockfish 19"]
+[Result "0-1"]
+[Opening "Sicilian Najdorf"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be3 e5 7. Nb3 Be7 8. f3 Be6 9. Qd2 h5 10. Nd5 Nxd5 11. exd5 Bf5 12. Be2 Bh4+ 13. g3 Be7 14. Na5 b6 15. Nc4 Nd7 16. h4 O-O 17. a4 Qc7 18. Bf2 Bf6 19. O-O e4 20. f4 g6 21. Qb4 Nc5 22. Qxb6 Qxb6 23. Nxb6 e3 24. Bxe3 Rae8 25. Nc4 Bxb2 26. Rad1 Bg7 27. Bxc5 Rxe2 28. Nxd6 Bxc2 29. Rde1 Rxe1 30. Rxe1 Bxa4 31. g4 hxg4 32. Re4 Bb3 33. f5 Bxd5 34. Rxg4 Bf3 35. Rg3 Bh5 36. fxg6 fxg6 37. Ra3 Ra8 38. Kf1 Bg4 39. Rg3 Bh5 40. Ra3 Bd1 41. Ke1 Bg4 42. Kf2 Bf6 43. Ra4 Bd7 44. Rf4 Bg7 45. Ne4 Be5 46. Rf3 Bc6 47. Re3 Rd8 48. Nc3 Re8 49. Bb6 Bf6 50. Rxe8+ Bxe8 51. Nd5 Bxh4+ 52. Kf3 Kf7 53. Nc7 Bc6+ 54. Kg4 Bd8 55. Kf4 Bb7 56. Ke5 Bh4 57. Kd6 Bg3+ 58. Kd7 g5 59. Ne8 Bd5 60. Nc7 Bc4 61. Kc6 g4 62. Kb7 Be5 63. Kc6 Bf4 64. Nd5 Bxd5+ 65. Kxd5 Kg6 66. Kc4 Kg5 67. Kb4 Bd2+ 68. Kc4 g3 69. Kd4 Kg4 70. Kd3 Be1 71. Ke2 Bb4 72. Kd3 Kf3 73. Ba7 g2 74. Bg1 Be1 75. Bh2 a5 76. Bc7 g1=Q 77. Bxa5 Bxa5 78. Kc4 Ke4 79. Kb3 Qb1+ 80. Ka3 Be1 81. Ka4 Qb4# 0-1
+
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "4"]
+[White "Stockfish 19"]
+[Black "SacrificeFish 2.0.0-beta1 (Stockfish dev)-20261213-m-f3e55b48 [MaximumSacrifice]"]
+[Result "1-0"]
+[Opening "Sicilian Najdorf"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 Nc6 7. Bc4 e6 8. Nxc6 bxc6 9. Qe2 Be7 10. O-O-O Qc7 11. Rhe1 h6 12. Bh4 O-O 13. e5 dxe5 14. Qxe5 Qxe5 15. Rxe5 Ng4 16. Bxe7 Nxe5 17. Bxf8 Kxf8 18. Be2 Ke7 19. a4 Rb8 20. a5 Rb4 21. b3 Rh4 22. h3 Rb4 23. f3 f5 24. Na4 Nd7 25. Bc4 Rb8 26. Re1 e5 27. g4 fxg4 28. fxg4 Kd6 29. Bd3 Nf6 30. Nb6 e4 31. Bxe4 Nxe4 32. Nxc8+ Rxc8 33. Rxe4 Rb8 34. Rf4 Ke6 35. Kb2 Rb5 36. b4 c5 37. c3 cxb4 38. cxb4 Re5 39. Rd4 Re3 40. Rd8 Rf3 41. Ra8 Rxh3 42. Rxa6+ Kd5 43. Rb6 Kc4 44. Rb7 h5 45. gxh5 Rxh5 46. a6 Rh2+ 47. Ka3 Rh1 48. a7 g5 49. Kb2 Rh2+ 50. Ka3 Rh1 51. b5 g4 52. b6 Kb5 53. Rb8 Rh3+ 54. Kb2 Rh2+ 55. Kb1 g3 56. a8=Q g2 57. Qd5+ Kb4 58. Qd6+ Ka4 59. Qxh2 Kb5 60. Qxg2 Kc5 61. Qe4 Kb5 62. Qd5+ Ka4 63. Qc4+ Ka5 64. Qb3 Ka6 65. Qa4# 1-0
+
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "5"]
+[White "SacrificeFish 2.0.0-beta1 (Stockfish dev)-20261213-m-f3e55b48 [MaximumSacrifice]"]
+[Black "Stockfish 19"]
+[Result "0-1"]
+[Opening "French"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 dxe4 5. Nxe4 Nbd7 6. Nxf6+ Nxf6 7. Nf3 c5 8. dxc5 Bxc5 9. Qxd8+ Kxd8 10. Rd1+ Ke7 11. Ne5 h6 12. Bf4 Ne4 13. Be3 Bxe3 14. fxe3 Nf6 15. Bb5 a6 16. Ba4 h5 17. O-O h4 18. Rf4 Rh5 19. Rc4 b5 20. Rc7+ Ke8 21. Nc6 Bd7 22. Bb3 Rc5 23. Rd6 Kf8 24. c3 Be8 25. Ra7 Rxc6 26. Rxc6 Rxa7 27. Rc8 Rd7 28. c4 Rd2 29. cxb5 axb5 30. a4 Rxb2 31. Bc2 bxa4 32. Bxa4 Ke7 33. Rc7+ Kd6 34. Ra7 Bxa4 35. Rxa4 g5 36. h3 Nd5 37. g3 hxg3 38. Rg4 f6 39. Rxg3 Nc3 40. Rg4 Ke5 41. h4 Kf5 42. Rc4 Ne4 43. h5 g4 44. h6 Rb1+ 45. Kg2 Rb2+ 46. Kg1 Rb8 47. h7 Rh8 48. Rc7 Kg6 49. Rc4 f5 50. Rb4 Rxh7 51. Rb1 Ra7 52. Rb8 Kg5 53. Kf1 g3 54. Rg8+ Kh5 55. Ke2 Ra2+ 56. Kd3 Rd2+ 57. Kc4 g2 58. Kb4 Ng5 59. Kc5 g1=Q 60. Kc4 Rc2+ 61. Kb5 Qb1+ 62. Ka4 Ra2# 0-1
+
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "6"]
+[White "Stockfish 19"]
+[Black "SacrificeFish 2.0.0-beta1 (Stockfish dev)-20261213-m-f3e55b48 [MaximumSacrifice]"]
+[Result "1-0"]
+[Opening "French"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. e5 Nfd7 5. f4 c5 6. Nf3 Nc6 7. Be3 Be7 8. Qd2 a6 9. dxc5 Bxc5 10. O-O-O Qb6 11. Bxc5 Nxc5 12. a3 h6 13. h4 Ne7 14. b4 Ne4 15. Nxe4 dxe4 16. Nd4 O-O 17. Nb3 Qa7 18. Qe1 b6 19. Nd2 e3 20. Qxe3 Bd7 21. Rh3 Bc6 22. Nc4 Nd5 23. Qd4 b5 24. Na5 Qc7 25. Qc5 Rac8 26. Qxc6 Qa7 27. Qb7 Qf2 28. Nc6 Rfd8 29. Rf3 Nc3 30. Rxd8+ Rxd8 31. Rxf2 Rd1+ 32. Kb2 Na4+ 33. Ka2 Rc1 34. Qc8+ Kh7 35. Ne7 Nc3+ 36. Qxc3 g5 37. Qc8 Rxc2+ 38. Rxc2 h5 39. Qg8+ Kh6 40. fxg5# 1-0
+
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "7"]
+[White "SacrificeFish 2.0.0-beta1 (Stockfish dev)-20261213-m-f3e55b48 [MaximumSacrifice]"]
+[Black "Stockfish 19"]
+[Result "0-1"]
+[Opening "Caro-Kann"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Be2 e6 5. Nf3 c5 6. Be3 Qb6 7. Nc3 Nc6 8. O-O Qxb2 9. Nb5 c4 10. Bxc4 Qxc2 11. Qxc2 Bxc2 12. Rac1 Be4 13. Nd2 Bg6 14. Nc7+ Kd8 15. Nxa8 dxc4 16. Nxc4 Nge7 17. d5 Nxd5 18. Rfd1 Be7 19. Bxa7 Nxa7 20. Na5 Bb4 21. Nxb7+ Ke7 22. Nb6 Rb8 23. Nxd5+ exd5 24. Rc7+ Ke6 25. a4 h5 26. h3 Bc2 27. Rd4 Ba3 28. Nc5+ Kxe5 29. Rd2 Bf5 30. Nd3+ Bxd3 31. Rxd3 Rb1+ 32. Kh2 Bd6 33. Rxa7 Ke4+ 34. g3 Kxd3 35. Rxf7 d4 36. Rxg7 Kc2 37. a5 d3 38. Rd7 Be5 39. f4 Bc3 40. f5 d2 41. a6 d1=Q 42. Rxd1 Kxd1 43. f6 Bxf6 44. Kg2 Ke2 45. g4 h4 46. g5 Bxg5 47. a7 Ra1 48. a8=Q Rxa8 49. Kg1 Kf3 50. Kh2 Bf4+ 51. Kg1 Ra1# 0-1
+
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "8"]
+[White "Stockfish 19"]
+[Black "SacrificeFish 2.0.0-beta1 (Stockfish dev)-20261213-m-f3e55b48 [MaximumSacrifice]"]
+[Result "1-0"]
+[Opening "Caro-Kann"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nd2 e6 5. Nb3 Nd7 6. Nf3 Ne7 7. Be2 Bg4 8. O-O c5 9. Nxc5 Nxc5 10. dxc5 Nc6 11. Be3 Be7 12. c4 dxc4 13. h3 Bxf3 14. Bxf3 Qc7 15. Qa4 O-O 16. Bxc6 bxc6 17. f4 Qb8 18. Qxc4 Qxb2 19. Rfb1 Qa3 20. Rb3 Qa5 21. Rb7 Rfe8 22. f5 exf5 23. e6 f6 24. Rab1 Rad8 25. Rd7 f4 26. Bf2 Kf8 27. a4 Rxd7 28. exd7 Rd8 29. Rd1 Qc7 30. Qe6 a5 31. h4 h5 32. Rd2 Qb7 33. Rd1 Qc7 34. Kh1 Qb7 35. Bg1 Qc7 36. Bf2 f3 37. gxf3 Qe5 38. Qxe5 fxe5 39. Be1 Ra8 40. Bc3 e4 41. fxe4 Kf7 42. Be5 Bxh4 43. Bc7 Bd8 44. Bb6 Ke7 45. e5 Bxb6 46. cxb6 Rd8 47. b7 h4 48. Rd6 c5 49. Rc6 h3 50. e6 Rb8 51. Rc8 Rxb7 52. d8=Q+ Kxe6 53. Rc6+ Ke5 54. Rxc5+ Ke4 55. Qd5+ Ke3 56. Rc3+ Kf4 57. Rf3+ Kg4 58. Qf5+ Kh4 59. Rxh3# 1-0
+
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "9"]
+[White "SacrificeFish 2.0.0-beta1 (Stockfish dev)-20261213-m-f3e55b48 [MaximumSacrifice]"]
+[Black "Stockfish 19"]
+[Result "0-1"]
+[Opening "QGD"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 h6 6. Bxf6 Bxf6 7. Nf3 O-O 8. Qc2 c5 9. dxc5 dxc4 10. Bxc4 Nd7 11. c6 Ne5 12. Nxe5 Bxe5 13. Qe4 Qc7 14. Nb5 Qxc6 15. Qxc6 bxc6 16. Nc3 Rb8 17. O-O-O Rb4 18. Be2 c5 19. h4 c4 20. f4 Bf6 21. e4 Bb7 22. Rd7 Bc6 23. Rc7 Rfb8 24. Rd1 Be8 25. g3 Bxc3 26. bxc3 Rb2 27. Bf3 Rf2 28. Bg4 Rxa2 29. Rxc4 Ba4 30. Rxa4 Rxa4 31. Rd6 Rxe4 32. Kd2 Rc4 33. Rxe6 Rxf4 34. gxf4 fxe6 35. Bxe6+ Kf8 36. c4 Ke7 37. Bg4 a5 38. Bd1 Kd6 39. Kd3 Rb1 40. Kd2 Kc5 41. h5 Kxc4 42. Bg4 a4 43. Kc2 Rb6 44. Kd2 a3 45. Ke3 a2 46. Kf3 a1=Q 47. Bc8 Qd1+ 48. Kf2 Rb2+ 49. Kg3 Rb3+ 50. Kg2 Qe2+ 51. Kg1 Rb1# 0-1
+
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "10"]
+[White "Stockfish 19"]
+[Black "SacrificeFish 2.0.0-beta1 (Stockfish dev)-20261213-m-f3e55b48 [MaximumSacrifice]"]
+[Result "1-0"]
+[Opening "QGD"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 dxc4 5. e3 Be7 6. Bxc4 c5 7. dxc5 Qxd1+ 8. Rxd1 Bxc5 9. Nb5 Bb6 10. Nf3 Nc6 11. Bf4 a6 12. Nd6+ Ke7 13. O-O Rd8 14. Ng5 e5 15. Ngxf7 exf4 16. Nxd8 Kxd8 17. Nxc8+ Kxc8 18. exf4 Kc7 19. g3 Bd4 20. Rd2 Ne4 21. Rc2 Nb4 22. Re2 Nc5 23. a3 Nc6 24. b4 Na4 25. Rc2 Bf6 26. Rfc1 Rd8 27. Bxa6 Bb2 28. Bxb7 Kxb7 29. Rxc6 Bxc1 30. Rxc1 Nb6 31. Rc5 Rd3 32. Rh5 h6 33. Rf5 Kc6 34. b5+ Kd6 35. Rf7 g5 36. Rf6+ Kc5 37. Rxh6 gxf4 38. g4 Nd7 39. Kg2 Rxa3 40. h4 Kxb5 41. h5 Ne5 42. Rf6 Nxg4 43. Rxf4 Nh6 44. Rf6 Ng8 45. Rg6 Ne7 46. Rg5+ Kc6 47. h6 Ra4 48. Kg3 Kd6 49. h7 Ra8 50. Rh5 Rh8 51. Rh6+ Kd7 52. Kg4 Kd8 53. Kg5 Ke8 54. Kf6 Kf8 55. Rh5 Nc6 56. f3 Nd8 57. Rh4 Ke8 58. Kg7 Nf7 59. Re4+ Kd7 60. Rf4 Ke8 61. Rf5 Rf8 62. f4 Rh8 63. Ra5 Ke7 64. Ra7+ Ke8 65. f5 Rxh7+ 66. Kxh7 Nd6 67. f6 Nf5 68. f7+ Kf8 69. Kg6 Nd6 70. Ra8+ Ke7 71. f8=Q+ Ke6 72. Rd8 Kd5 73. Qxd6+ Kc4 74. Qc7+ Kb3 75. Rb8+ Ka2 76. Qa7# 1-0

@@ -1,0 +1,43 @@
+game 1/10 Italian A=W 1/2-1/2 (rules) [0-1-0]
+game 2/10 Italian A=B 1/2-1/2 (rules) [0-2-0]
+game 3/10 Sicilian Najdorf A=W 1/2-1/2 (rules) [0-3-0]
+game 4/10 Sicilian Najdorf A=B 1/2-1/2 (rules) [0-4-0]
+game 5/10 French A=W 1/2-1/2 (rules) [0-5-0]
+game 6/10 French A=B 1/2-1/2 (rules) [0-6-0]
+game 7/10 Caro-Kann A=W 1/2-1/2 (rules) [0-7-0]
+game 8/10 Caro-Kann A=B 1/2-1/2 (rules) [0-8-0]
+game 9/10 QGD A=W 1/2-1/2 (rules) [0-9-0]
+game 10/10 QGD A=B 1/2-1/2 (rules) [0-10-0]
+{
+ "a": "b2-Spectacular",
+ "b": "SF17",
+ "tc": "5+0.05",
+ "threads": 1,
+ "hash_mb": 64,
+ "ponder": false,
+ "syzygy": false,
+ "games": 10,
+ "wins": 0,
+ "draws": 10,
+ "losses": 0,
+ "elo": {
+  "elo": -0.0,
+  "lo95": -0.0,
+  "hi95": -0.0,
+  "score_pct": 50.0
+ },
+ "a_options": [],
+ "b_options": [],
+ "sprt_llr_elo_-10_30": -8.24,
+ "sac_played": 14,
+ "sac_override": 1,
+ "sac_flagged_unsound_or_speculative": 5,
+ "sac_classes": {
+  "speculative": 5,
+  "sound": 9
+ },
+ "brilliant_candidates": 5,
+ "avg_nps": 921855,
+ "avg_depth": 16.2,
+ "minutes": 2.1
+}

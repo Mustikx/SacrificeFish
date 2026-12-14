@@ -1,0 +1,15 @@
+{
+ "tag": "beta1",
+ "sacrifices_checked": 144,
+ "of": 144,
+ "verified": 65,
+ "claimed": 10,
+ "claimed_verified": 8,
+ "reasons": {
+  "no_real_material": 61,
+  "verified": 65,
+  "refuted_deeper": 6,
+  "already_winning": 10,
+  "engines_disagree": 2
+ }
+}

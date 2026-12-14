@@ -1,0 +1,125 @@
+{
+ "a": "b2-Balanced",
+ "b": "v1.2.0",
+ "tc": "5+0.05",
+ "threads": 1,
+ "hash_mb": 64,
+ "ponder": false,
+ "syzygy": false,
+ "games": 10,
+ "wins": 10,
+ "draws": 0,
+ "losses": 0,
+ "elo": {
+  "elo": 1199.8,
+  "lo95": 1199.8,
+  "hi95": 1199.8,
+  "score_pct": 100.0
+ },
+ "a_options": [],
+ "b_options": [],
+ "sprt_llr_elo_-10_30": 279.03,
+ "sac_played": 15,
+ "sac_override": 0,
+ "sac_flagged_unsound_or_speculative": 3,
+ "sac_classes": {
+  "sound": 12,
+  "speculative": 3
+ },
+ "brilliant_candidates": 1,
+ "avg_nps": 1108148,
+ "avg_depth": 18.1,
+ "minutes": 2.6,
+ "per_game": [
+  {
+   "round": 1,
+   "opening": "Italian",
+   "a_white": true,
+   "result": "1-0",
+   "reason": "rules",
+   "plies": 169,
+   "a_score": 1.0
+  },
+  {
+   "round": 2,
+   "opening": "Italian",
+   "a_white": false,
+   "result": "0-1",
+   "reason": "rules",
+   "plies": 114,
+   "a_score": 1.0
+  },
+  {
+   "round": 3,
+   "opening": "Sicilian Najdorf",
+   "a_white": true,
+   "result": "1-0",
+   "reason": "rules",
+   "plies": 137,
+   "a_score": 1.0
+  },
+  {
+   "round": 4,
+   "opening": "Sicilian Najdorf",
+   "a_white": false,
+   "result": "0-1",
+   "reason": "rules",
+   "plies": 126,
+   "a_score": 1.0
+  },
+  {
+   "round": 5,
+   "opening": "French",
+   "a_white": true,
+   "result": "1-0",
+   "reason": "rules",
+   "plies": 153,
+   "a_score": 1.0
+  },
+  {
+   "round": 6,
+   "opening": "French",
+   "a_white": false,
+   "result": "0-1",
+   "reason": "rules",
+   "plies": 130,
+   "a_score": 1.0
+  },
+  {
+   "round": 7,
+   "opening": "Caro-Kann",
+   "a_white": true,
+   "result": "1-0",
+   "reason": "rules",
+   "plies": 177,
+   "a_score": 1.0
+  },
+  {
+   "round": 8,
+   "opening": "Caro-Kann",
+   "a_white": false,
+   "result": "0-1",
+   "reason": "rules",
+   "plies": 194,
+   "a_score": 1.0
+  },
+  {
+   "round": 9,
+   "opening": "QGD",
+   "a_white": true,
+   "result": "1-0",
+   "reason": "rules",
+   "plies": 115,
+   "a_score": 1.0
+  },
+  {
+   "round": 10,
+   "opening": "QGD",
+   "a_white": false,
+   "result": "0-1",
+   "reason": "rules",
+   "plies": 86,
+   "a_score": 1.0
+  }
+ ]
+}

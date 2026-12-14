@@ -1,0 +1,76 @@
+{
+ "total": 4034,
+ "seed": "sacrificefish-v2-20261213",
+ "reference": "Stockfish 19 unmodified, 1 thread, Hash 64, fresh hash per query, nodes=600000",
+ "splits": {
+  "train": 2398,
+  "dev": 863,
+  "test": 773
+ },
+ "labels": {
+  "control_wrong_sac_absent": 2279,
+  "control_best_is_sac": 180,
+  "sound_sac": 1170,
+  "speculative_sac": 127,
+  "unsound_sac": 278
+ },
+ "zones": {
+  "winning": 1056,
+  "equal": 2419,
+  "losing": 559
+ },
+ "themes": {
+  "human_master_move": 1885,
+  "positional_sacrifice": 1252,
+  "best_is_sacrifice": 1319,
+  "human_master_combination": 1499,
+  "minor_sacrifice": 811,
+  "rook_sacrifice": 380,
+  "quiet_sacrifice": 658,
+  "exchange_sacrifice": 207,
+  "defense": 660,
+  "endgame": 684,
+  "pawn_sacrifice": 98,
+  "queen_sacrifice": 79,
+  "forced_mate": 55
+ },
+ "sources": {
+  "raw_pgn_v2": 1000,
+  "evo_v1.2": 2991,
+  "sacrifice_v1.0": 43
+ },
+ "masters": {
+  "Shirov": 446,
+  "Fischer": 258,
+  "Topalov": 328,
+  "Tal": 299,
+  "Bronstein": 282,
+  "PolgarJ": 309,
+  "Morphy": 241,
+  "Alekhine": 338,
+  "Ivanchuk": 424,
+  "Keres": 269,
+  "Spassky": 282,
+  "Anderssen": 259,
+  "Kasparov": 292,
+  "Nezhmetdinov": 7
+ },
+ "leakage": {
+  "dev-train": {
+   "same": 0,
+   "mirror": 0,
+   "games": 0
+  },
+  "dev-test": {
+   "same": 0,
+   "mirror": 0,
+   "games": 0
+  },
+  "test-train": {
+   "same": 0,
+   "mirror": 0,
+   "games": 0
+  }
+ },
+ "label_minutes": 51.7
+}

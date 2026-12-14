@@ -1,0 +1,392 @@
+{
+ "a": "b2-Normal",
+ "b": "b1-Normal",
+ "tc": "5+0.05",
+ "threads": 1,
+ "hash_mb": 64,
+ "ponder": false,
+ "syzygy": false,
+ "games": 40,
+ "wins": 1,
+ "draws": 38,
+ "losses": 1,
+ "elo": {
+  "elo": -0.0,
+  "lo95": -24.1,
+  "hi95": 24.1,
+  "score_pct": 50.0
+ },
+ "a_options": [],
+ "b_options": [],
+ "sprt_llr_elo_-10_30": -2.64,
+ "sac_played": 0,
+ "sac_override": 0,
+ "sac_flagged_unsound_or_speculative": 0,
+ "sac_classes": {},
+ "brilliant_candidates": 0,
+ "avg_nps": 581481,
+ "avg_depth": 16.3,
+ "minutes": 9.5,
+ "per_game": [
+  {
+   "round": 1,
+   "opening": "Italian",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 140,
+   "a_score": 0.5
+  },
+  {
+   "round": 2,
+   "opening": "Italian",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 127,
+   "a_score": 0.5
+  },
+  {
+   "round": 3,
+   "opening": "Sicilian Najdorf",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 152,
+   "a_score": 0.5
+  },
+  {
+   "round": 4,
+   "opening": "Sicilian Najdorf",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 92,
+   "a_score": 0.5
+  },
+  {
+   "round": 5,
+   "opening": "French",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 202,
+   "a_score": 0.5
+  },
+  {
+   "round": 6,
+   "opening": "French",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 133,
+   "a_score": 0.5
+  },
+  {
+   "round": 7,
+   "opening": "Caro-Kann",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 47,
+   "a_score": 0.5
+  },
+  {
+   "round": 8,
+   "opening": "Caro-Kann",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 134,
+   "a_score": 0.5
+  },
+  {
+   "round": 9,
+   "opening": "QGD",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 106,
+   "a_score": 0.5
+  },
+  {
+   "round": 10,
+   "opening": "QGD",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 124,
+   "a_score": 0.5
+  },
+  {
+   "round": 11,
+   "opening": "Slav",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 118,
+   "a_score": 0.5
+  },
+  {
+   "round": 12,
+   "opening": "Slav",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 66,
+   "a_score": 0.5
+  },
+  {
+   "round": 13,
+   "opening": "KID",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 118,
+   "a_score": 0.5
+  },
+  {
+   "round": 14,
+   "opening": "KID",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 77,
+   "a_score": 0.5
+  },
+  {
+   "round": 15,
+   "opening": "Nimzo",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 156,
+   "a_score": 0.5
+  },
+  {
+   "round": 16,
+   "opening": "Nimzo",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 92,
+   "a_score": 0.5
+  },
+  {
+   "round": 17,
+   "opening": "English",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 118,
+   "a_score": 0.5
+  },
+  {
+   "round": 18,
+   "opening": "English",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 116,
+   "a_score": 0.5
+  },
+  {
+   "round": 19,
+   "opening": "Ruy Lopez",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 135,
+   "a_score": 0.5
+  },
+  {
+   "round": 20,
+   "opening": "Ruy Lopez",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 162,
+   "a_score": 0.5
+  },
+  {
+   "round": 21,
+   "opening": "Scandinavian",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 153,
+   "a_score": 0.5
+  },
+  {
+   "round": 22,
+   "opening": "Scandinavian",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 108,
+   "a_score": 0.5
+  },
+  {
+   "round": 23,
+   "opening": "London",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 131,
+   "a_score": 0.5
+  },
+  {
+   "round": 24,
+   "opening": "London",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 47,
+   "a_score": 0.5
+  },
+  {
+   "round": 25,
+   "opening": "Petroff",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 120,
+   "a_score": 0.5
+  },
+  {
+   "round": 26,
+   "opening": "Petroff",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 83,
+   "a_score": 0.5
+  },
+  {
+   "round": 27,
+   "opening": "Scotch",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 173,
+   "a_score": 0.5
+  },
+  {
+   "round": 28,
+   "opening": "Scotch",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 97,
+   "a_score": 0.5
+  },
+  {
+   "round": 29,
+   "opening": "Vienna",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 175,
+   "a_score": 0.5
+  },
+  {
+   "round": 30,
+   "opening": "Vienna",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 51,
+   "a_score": 0.5
+  },
+  {
+   "round": 31,
+   "opening": "KGA",
+   "a_white": true,
+   "result": "0-1",
+   "reason": "rules",
+   "plies": 104,
+   "a_score": 0.0
+  },
+  {
+   "round": 32,
+   "opening": "KGA",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 163,
+   "a_score": 0.5
+  },
+  {
+   "round": 33,
+   "opening": "Dragon",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 157,
+   "a_score": 0.5
+  },
+  {
+   "round": 34,
+   "opening": "Dragon",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 118,
+   "a_score": 0.5
+  },
+  {
+   "round": 35,
+   "opening": "Sveshnikov",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 92,
+   "a_score": 0.5
+  },
+  {
+   "round": 36,
+   "opening": "Sveshnikov",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 101,
+   "a_score": 0.5
+  },
+  {
+   "round": 37,
+   "opening": "Alapin",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 245,
+   "a_score": 0.5
+  },
+  {
+   "round": 38,
+   "opening": "Alapin",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 187,
+   "a_score": 0.5
+  },
+  {
+   "round": 39,
+   "opening": "Pirc",
+   "a_white": true,
+   "result": "1-0",
+   "reason": "rules",
+   "plies": 91,
+   "a_score": 1.0
+  },
+  {
+   "round": 40,
+   "opening": "Pirc",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 256,
+   "a_score": 0.5
+  }
+ ]
+}

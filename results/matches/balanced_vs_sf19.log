@@ -1,0 +1,41 @@
+game 1/10 Italian A=W 1/2-1/2 (rules) [0-1-0]
+game 2/10 Italian A=B 1/2-1/2 (rules) [0-2-0]
+game 3/10 Sicilian Najdorf A=W 1/2-1/2 (rules) [0-3-0]
+game 4/10 Sicilian Najdorf A=B 1-0 (rules) [0-3-1]
+game 5/10 French A=W 0-1 (rules) [0-3-2]
+game 6/10 French A=B 1-0 (rules) [0-3-3]
+game 7/10 Caro-Kann A=W 1/2-1/2 (rules) [0-4-3]
+game 8/10 Caro-Kann A=B 1/2-1/2 (rules) [0-5-3]
+game 9/10 QGD A=W 1/2-1/2 (rules) [0-6-3]
+game 10/10 QGD A=B 1/2-1/2 (rules) [0-7-3]
+{
+ "a": "SacrificeFish 2.0.0-beta1 (Stockfish dev)-20261213-m-f3e55b48 [Balanced]",
+ "b": "Stockfish 19",
+ "tc": "5+0.05",
+ "threads": 1,
+ "hash_mb": 64,
+ "ponder": false,
+ "syzygy": false,
+ "games": 10,
+ "wins": 0,
+ "draws": 7,
+ "losses": 3,
+ "elo": {
+  "elo": -107.5,
+  "lo95": -232.3,
+  "hi95": -5.5,
+  "score_pct": 35.0
+ },
+ "sac_played": 16,
+ "sac_override": 25,
+ "sac_flagged_unsound_or_speculative": 2,
+ "sac_classes": {
+  "sound": 11,
+  "speculative": 2,
+  "desperado": 3
+ },
+ "brilliant_candidates": 6,
+ "avg_nps": 620976,
+ "avg_depth": 14.7,
+ "minutes": 2.5
+}

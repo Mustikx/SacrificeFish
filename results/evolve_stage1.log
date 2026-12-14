@@ -1,0 +1,7 @@
+stage1: 49/49 done; pareto=[14, 43]
+47 44.77 bad=0/101 loss=2.98 found=35/40 good=51 match=98/120
+14 44.61 bad=0/101 loss=2.14 found=34/40 good=51 match=99/120
+15 43.22 bad=0/101 loss=3.03 found=34/40 good=49 match=98/120
+8 42.41 bad=0/101 loss=4.09 found=34/40 good=50 match=99/120
+37 41.0 bad=1/101 loss=2.79 found=35/40 good=51 match=97/120
+43 40.81 bad=1/101 loss=3.48 found=35/40 good=53 match=99/120

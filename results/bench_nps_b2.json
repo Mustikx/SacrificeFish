@@ -1,0 +1,110 @@
+[
+ {
+  "config": "b2 PGO Normal",
+  "threads": 1,
+  "nps": 828744,
+  "peak_ram_mb": 435
+ },
+ {
+  "config": "b2 no-PGO Normal",
+  "threads": 1,
+  "nps": 827078,
+  "peak_ram_mb": 435
+ },
+ {
+  "config": "b1 Normal",
+  "threads": 1,
+  "nps": 825054,
+  "peak_ram_mb": 435
+ },
+ {
+  "config": "b2 PGO Balanced",
+  "threads": 1,
+  "nps": 851925,
+  "peak_ram_mb": 435
+ },
+ {
+  "config": "b2 PGO MaxSac",
+  "threads": 1,
+  "nps": 824438,
+  "peak_ram_mb": 435
+ },
+ {
+  "config": "1.2.0 Normal",
+  "threads": 1,
+  "nps": 853751,
+  "peak_ram_mb": 435
+ },
+ {
+  "config": "b2 PGO Normal",
+  "threads": 2,
+  "nps": 1307523,
+  "peak_ram_mb": 458
+ },
+ {
+  "config": "b2 no-PGO Normal",
+  "threads": 2,
+  "nps": 1258892,
+  "peak_ram_mb": 458
+ },
+ {
+  "config": "b1 Normal",
+  "threads": 2,
+  "nps": 1252210,
+  "peak_ram_mb": 458
+ },
+ {
+  "config": "b2 PGO Balanced",
+  "threads": 2,
+  "nps": 1188162,
+  "peak_ram_mb": 458
+ },
+ {
+  "config": "b2 PGO MaxSac",
+  "threads": 2,
+  "nps": 1179570,
+  "peak_ram_mb": 458
+ },
+ {
+  "config": "1.2.0 Normal",
+  "threads": 2,
+  "nps": 1279739,
+  "peak_ram_mb": 458
+ },
+ {
+  "config": "b2 PGO Normal",
+  "threads": 4,
+  "nps": 1632705,
+  "peak_ram_mb": 503
+ },
+ {
+  "config": "b2 no-PGO Normal",
+  "threads": 4,
+  "nps": 1568273,
+  "peak_ram_mb": 503
+ },
+ {
+  "config": "b1 Normal",
+  "threads": 4,
+  "nps": 1613982,
+  "peak_ram_mb": 503
+ },
+ {
+  "config": "b2 PGO Balanced",
+  "threads": 4,
+  "nps": 1524274,
+  "peak_ram_mb": 503
+ },
+ {
+  "config": "b2 PGO MaxSac",
+  "threads": 4,
+  "nps": 1525781,
+  "peak_ram_mb": 503
+ },
+ {
+  "config": "1.2.0 Normal",
+  "threads": 4,
+  "nps": 1630526,
+  "peak_ram_mb": 503
+ }
+]

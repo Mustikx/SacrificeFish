@@ -1,0 +1,129 @@
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "1"]
+[White "b2-Balanced"]
+[Black "SF19"]
+[Result "1/2-1/2"]
+[Opening "Italian"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. d3 Nf6 5. Nc3 a6 6. Nd5 h6 7. Be3 d6 8. Bxc5 dxc5 9. O-O Be6 10. Nxf6+ Qxf6 11. Bd5 Nd4 12. Nxd4 Bxd5 13. Nf3 Be6 14. Qe1 Bg4 15. Nd2 Be6 16. Nf3 Bg4 17. Nd2 b6 18. Qe3 O-O-O 19. a3 Be6 20. b4 Qg5 21. Qe2 Qe7 22. Rfb1 Qd6 23. Qe3 Rhe8 24. h3 f6 25. bxc5 Qxc5 26. Qxc5 bxc5 27. Kf1 c4 28. Ke2 Rd6 29. Rb4 cxd3+ 30. cxd3 Rc6 31. Rab1 Kd7 32. R1b2 a5 33. Rb5 Ra8 34. a4 Rc1 35. Rb1 Rc2 36. R1b2 Rc1 37. Rb1 Rc2 38. R1b2 1/2-1/2
+
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "2"]
+[White "SF19"]
+[Black "b2-Balanced"]
+[Result "1/2-1/2"]
+[Opening "Italian"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O Nf6 5. d3 d6 6. c3 a6 7. a4 O-O 8. Nbd2 Ba7 9. h3 Be6 10. Bxe6 fxe6 11. b4 h6 12. Re1 Ne7 13. Nf1 Ng6 14. a5 Rf7 15. N1h2 c5 16. bxc5 Bxc5 17. Qb3 Qd7 18. d4 Ba7 19. dxe5 dxe5 20. Be3 Bxe3 21. Rxe3 Rc8 22. Rd1 Qe7 23. Ng4 Nxg4 24. hxg4 Rc5 25. Qa3 Qc7 26. Ra1 Nf4 27. g5 hxg5 28. Nxg5 Rf6 29. g3 Rh6 30. Nf3 Ne2+ 31. Kg2 Nxc3 32. Rc1 Nxe4 33. Rxc5 Qxc5 34. Qxc5 Nxc5 35. Rc3 Ne4 36. Rc8+ Kh7 37. Nxe5 Rf6 38. f4 Nd6 39. Rc7 Rf8 40. Rd7 Nf5 41. Rxb7 Rc8 42. Rb3 Rc2+ 43. Kh3 Rc5 44. Nf3 Rxa5 45. Ng5+ Kg6 46. Nxe6 Rb5 47. Ra3 a5 48. Ng5 Nh6 49. Nf3 Nf7 50. g4 Kh6 51. Rc3 g5 52. Rc7 Rb3 53. Kg2 Rb2+ 54. Kh3 Rb3 55. Kg2 Rb2+ 56. Kg3 gxf4+ 57. Kxf4 Kg6 58. Nh4+ Kf6 59. Rc6+ Kg7 60. Nf5+ Kh7 61. Rc7 Kg8 62. Ra7 Ra2 63. Ne3 Rf2+ 64. Kg3 Ra2 65. Ra6 Kh8 66. Kf4 Kg7 67. g5 Ra4+ 68. Kf5 Rb4 69. g6 Nh6+ 70. Ke5 Rb1 71. Nd5 Nf7+ 72. gxf7 Kxf7 73. Rxa5 Re1+ 74. Kf5 Rf1+ 75. Ke4 Kg6 76. Nf4+ Kf7 77. Ke5 Re1+ 78. Kd4 Rb1 79. Nd3 Rf1 80. Nc5 Rb1 81. Ke5 Ke7 82. Ra7+ Kd8 83. Ke6 Rd1 84. Nd7 Rc1 85. Nf6 Kc8 86. Kd6 Rg1 87. Rc7+ Kd8 88. Rf7 Rd1+ 89. Nd5 Kc8 90. Rc7+ Kb8 91. Rc3 Rg1 92. Kc6 Rg6+ 93. Kc5 Rh6 94. Rf3 Rh7 95. Kb6 Rh6+ 96. Nf6 Rg6 97. Rf2 Kc8 98. Rf1 Kd8 99. Kc5 Ke7 100. Nd5+ Kd7 101. Rd1 Rc6+ 102. Kb5 Rh6 103. Nc3+ Ke6 104. Re1+ Kd6 105. Ne4+ Kd5 106. Ng5 Rh5 107. Nf7 Rf5 108. Nd8 Kd4+ 109. Kc6 Rc5+ 110. Kd6 Rh5 111. Re7 Rh8 112. Nc6+ Kc3 113. Ne5 Kd4 114. Nc6+ Kc4 115. Ne5+ Kd4 1/2-1/2
+
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "3"]
+[White "b2-Balanced"]
+[Black "SF19"]
+[Result "1/2-1/2"]
+[Opening "Sicilian Najdorf"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be3 e5 7. Nb3 Be6 8. f3 Be7 9. Qd2 Nbd7 10. g4 b5 11. O-O-O O-O 12. g5 Nh5 13. Kb1 Nb6 14. Nd5 Nxd5 15. exd5 Bf5 16. Na5 f6 17. h4 Ng3 18. Rh2 Nxf1 19. Rxf1 Qd7 20. Nc6 fxg5 21. hxg5 Bg6 22. Rhf2 Rf5 23. b3 Bf8 24. Kb2 Re8 25. f4 exf4 26. Rxf4 Rxf4 27. Rxf4 Re4 28. Rf2 Qg4 29. Bd4 Bf7 30. Bc3 Re8 31. Ba5 Bg6 32. Nd8 Bf5 33. Nc6 Bg6 34. Bb6 Qe4 35. Bd4 Bf5 36. Nb4 a5 37. Rf4 Qe2 38. Qxe2 Rxe2 39. Rxf5 axb4 40. Rf2 Re4 41. c3 Rg4 42. g6 h5 43. a4 bxa3+ 44. Kxa3 Rg5 45. Kb4 Rxd5 46. Ka5 Rg5 47. Rh2 Be7 48. Kb6 Kf8 49. Kc7 Bf6 50. Bxf6 gxf6 51. Kxd6 f5 52. g7+ Kxg7 53. c4 bxc4 54. bxc4 Kf6 55. c5 Rg1 56. c6 Rd1+ 57. Kc7 f4 58. Rxh5 f3 59. Rh3 Rd3 60. Rxf3+ Rxf3 61. Kd7 Rd3+ 62. Ke8 Re3+ 63. Kd7 Rd3+ 64. Ke8 Re3+ 65. Kd7 1/2-1/2
+
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "4"]
+[White "SF19"]
+[Black "b2-Balanced"]
+[Result "1/2-1/2"]
+[Opening "Sicilian Najdorf"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be3 e5 7. Nb3 Be6 8. h3 Nbd7 9. g4 h6 10. Qd2 b5 11. O-O-O Nb6 12. f4 b4 13. Nb1 exf4 14. Bxf4 Nxe4 15. Qe1 d5 16. N1d2 Bd6 17. Bxd6 Nxd6 18. Nc5 Qe7 19. Nxe6 fxe6 20. Qe3 Na4 21. Re1 O-O 22. Qxe6+ Qxe6 23. Rxe6 Rae8 24. Rxe8 Rxe8 25. Bg2 Nb6 26. Nf3 Re2 27. Rg1 a5 28. Nd4 Rf2 29. Nc6 Ndc4 30. Bf1 Kf7 31. Bd3 Ke6 32. Re1+ Kd7 33. Nd4 Nd6 34. b3 a4 35. Re2 Rf1+ 36. Kd2 Ra1 37. Re6 Rxa2 38. Rg6 axb3 39. Rxg7+ Kd8 40. Nxb3 Nbc4+ 41. Ke2 Ne5 42. Ke3 Nxd3 43. Kxd3 Ne4 44. Rh7 Nf2+ 45. Kd4 Rxc2 46. Rb7 Nxh3 47. Kxd5 Ng5 48. Rxb4 Rc3 49. Nd4 Ra3 50. Kc6 Ra6+ 51. Kb5 Ra1 52. Kc6 Ke7 53. Rb5 Nf7 54. Kd5 Ra6 55. Rb1 Rd6+ 56. Kc5 Ra6 57. Re1+ Kf6 58. Re4 Ra5+ 59. Kb6 Ra4 60. Rf4+ Kg6 61. Kb5 Ra3 62. Ne6 Re3 63. Nf8+ Kg7 64. Nd7 Ne5 65. Nf6 Re1 66. Kb6 Kg6 67. Kc7 Rd1 68. Ne8 Rd5 69. Nf6 Rd3 70. Ne8 Nxg4 71. Rxg4+ Kf5 72. Rg2 Rh3 73. Kd7 h5 74. Rf2+ Kg6 75. Nc7 h4 76. Ne6 Ra3 77. Rh2 Kh5 78. Ng7+ Kg4 79. Nf5 h3 80. Ke6 Ra1 81. Kf7 Rf1 82. Ke6 Re1+ 83. Kf7 Rc1 84. Kg6 Rb1 85. Kg7 Re1 86. Rf2 Re4 87. Kg6 Ra4 88. Ne3+ Kh4 89. Nf5+ Kg4 90. Ne3+ Kg3 91. Rd2 Rg4+ 92. Nxg4 Kxg4 93. Ra2 Kg3 94. Ra3+ Kh4 95. Ra4+ Kg3 96. Ra3+ Kh4 97. Ra4+ Kg3 1/2-1/2
+
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "5"]
+[White "b2-Balanced"]
+[Black "SF19"]
+[Result "1/2-1/2"]
+[Opening "French"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. e5 Nfd7 5. f4 c5 6. Nf3 Nc6 7. Be3 a6 8. Qd2 b5 9. h4 Be7 10. h5 O-O 11. dxc5 Qa5 12. h6 g6 13. Bd3 Nxc5 14. O-O Bb7 15. Nd4 b4 16. Nce2 Qc7 17. Rac1 a5 18. Nxc6 Qxc6 19. Nd4 Qc7 20. Qf2 f6 21. Qg3 f5 22. Qh3 Qc8 23. g4 a4 24. Kh2 a3 25. b3 Ne4 26. gxf5 exf5 27. Rg1 Ba6 28. Rg2 Kh8 29. Bxe4 dxe4 30. Qg3 Rg8 31. c3 bxc3 32. Rgc2 Qe8 33. Ne6 Qc6 34. Ng5 Rgc8 35. Bf2 Qd5 36. Rxc3 Qd2 37. Qe3 Qxe3 38. Bxe3 Rxc3 39. Rxc3 Rc8 40. Rxc8+ Bxc8 41. Nf7+ Kg8 42. Nd6 Bd7 43. Kg3 Bf8 44. b4 Bxd6 45. exd6 Kf7 46. Kh4 Ke6 47. Kg5 Kxd6 48. Kf6 Kd5 49. Bc1 Be8 50. Bxa3 e3 51. Bc1 Kd4 52. a4 Bxa4 53. Kg7 g5 54. fxg5 f4 55. g6 Bc2 56. gxh7 Bxh7 57. Kxh7 Kd3 58. Bxe3 fxe3 59. Kg6 e2 60. h7 e1=Q 61. h8=Q Qe4+ 62. Kg5 Qe3+ 63. Kg6 Qe4+ 64. Kg5 Qe3+ 65. Kg4 Qe2+ 66. Kg5 1/2-1/2
+
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "6"]
+[White "SF19"]
+[Black "b2-Balanced"]
+[Result "1/2-1/2"]
+[Opening "French"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 dxe4 5. Nxe4 Be7 6. Bxf6 gxf6 7. Nf3 f5 8. Nc3 a6 9. g3 b5 10. Bg2 Bb7 11. O-O O-O 12. Ne5 Bxg2 13. Kxg2 b4 14. Na4 Qd5+ 15. Qf3 Qxf3+ 16. Nxf3 Rd8 17. Rac1 Nc6 18. Rfd1 Bf6 19. c3 bxc3 20. bxc3 Rab8 21. Nc5 Be7 22. Nd3 Na5 23. Rb1 Rb6 24. a4 Rdb8 25. Nd2 Rxb1 26. Rxb1 Rxb1 27. Nxb1 Nc4 28. Nb4 a5 29. Nc6 Kf8 30. Kf3 Nb2 31. Nxa5 c5 32. dxc5 Bxc5 33. Nb7 Nxa4 34. Nxc5 Nxc5 35. Nd2 Ke7 36. Kf4 Kf6 37. c4 e5+ 38. Ke3 Ke7 39. Nf3 f6 40. Nh4 Ke6 41. Kd2 f4 42. gxf4 exf4 43. f3 Ke5 44. Ng2 Ne6 45. Kc3 Ng5 46. Ne1 h5 47. h4 Ne6 48. Nd3+ Kd6 49. Kb4 Kc6 50. Kc3 Kd6 51. Kb3 Nd4+ 52. Kb4 Nxf3 53. Nxf4 Ke5 54. Nxh5 f5 55. Ng7 Nxh4 56. Nxf5 Nxf5 57. Kc3 Ke4 58. Kb3 Kd3 59. c5 Ne7 60. Kb4 Kd4 61. Kb5 Kd5 62. c6 Nxc6 1/2-1/2
+
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "7"]
+[White "b2-Balanced"]
+[Black "SF19"]
+[Result "1/2-1/2"]
+[Opening "Caro-Kann"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2 c5 6. Be3 Qb6 7. Nc3 Qxb2 8. Qb1 Qxb1+ 9. Rxb1 c4 10. Rxb7 Nc6 11. Nb5 Rb8 12. Rxb8+ Nxb8 13. Kd2 Nc6 14. Rb1 Bb4+ 15. Kd1 Kd7 16. a3 Be7 17. Nxa7 Nxa7 18. Rb7+ Kc6 19. Rxa7 Kb6 20. Ra8 Kb7 21. Ra4 h5 22. Bd2 Bd8 23. Rb4+ Kc8 24. a4 Ne7 25. Ng5 Bg6 26. Rb5 Nc6 27. c3 Kc7 28. Ke1 Be7 29. f4 Ra8 30. Bd1 Nd8 31. Rb2 f6 32. Nf3 Nc6 33. Be3 Bd3 34. h3 Na5 35. g4 hxg4 36. hxg4 Nb3 37. exf6 gxf6 38. Bc2 Be4 39. Bxe4 dxe4 40. Nd2 Nxd2 41. Rxd2 Rxa4 42. d5 exd5 43. Rxd5 Kc6 44. Rf5 Ra2 45. Kf1 Rc2 46. Bd4 e3 47. Ke1 Kd6 48. Ra5 Kc6 49. Rh5 Kd7 50. g5 fxg5 51. fxg5 Bd6 52. Rh3 Rg2 53. Bxe3 Be5 54. Kf1 Rc2 55. Bd4 Rc1+ 56. Kf2 Bxd4+ 57. cxd4 Rc2+ 58. Ke1 Rg2 59. Rc3 Rxg5 60. Kd2 Rg2+ 61. Ke3 Rg3+ 62. Kd2 Rg2+ 63. Ke3 Rg3+ 64. Kd2 1/2-1/2
+
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "8"]
+[White "SF19"]
+[Black "b2-Balanced"]
+[Result "1/2-1/2"]
+[Opening "Caro-Kann"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2 c5 6. O-O Nc6 7. c3 Bg4 8. Nbd2 cxd4 9. Nxd4 Bxe2 10. Qxe2 Nxd4 11. cxd4 Ne7 12. Rd1 Nf5 13. Nf3 h6 14. Bf4 Be7 15. Rac1 O-O 16. Rd3 Rc8 17. Rxc8 Qxc8 18. g4 Nh4 19. Nxh4 Bxh4 20. Qd2 Qd8 21. Kg2 f6 22. exf6 Qxf6 23. Bg3 Bxg3 24. Kxg3 h5 25. h3 hxg4 26. hxg4 g5 27. f3 Kg7 28. Rb3 b6 29. Qe3 Qf4+ 30. Kg2 Rc8 31. Qxf4 gxf4 32. Rc3 Rc4 33. Rxc4 dxc4 34. Kf2 b5 35. b4 cxb3 36. axb3 a5 37. Ke2 Kf6 38. Kd2 Ke7 39. Kc2 Kf6 40. Kb2 Kf7 41. Kc1 Kf6 42. Kb2 Kf7 43. Kc3 Ke7 44. Kc2 Kd7 45. Kc3 Kd6 46. Kc2 Kc7 47. Kb2 Kd6 48. Kc3 Kd5 49. Kd3 Kd6 50. Kc3 Kd7 51. Kd2 Kc7 52. Kd3 Kc6 53. Kc2 Kd7 54. Kd2 Kc7 55. Kc1 Kd6 56. Kb2 Kd7 57. Kb1 Kc6 58. Kc2 1/2-1/2
+
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "9"]
+[White "b2-Balanced"]
+[Black "SF19"]
+[Result "1/2-1/2"]
+[Opening "QGD"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 c5 5. cxd5 cxd4 6. Qxd4 exd5 7. e4 dxe4 8. Qxd8+ Kxd8 9. Ng5 Be6 10. Nxe6+ fxe6 11. Bg5 Ke8 12. Bb5+ Nc6 13. Bxc6+ bxc6 14. O-O-O Bb4 15. Rhe1 Rf8 16. Bxf6 Rxf6 17. Nxe4 Bxe1 18. Nxf6+ gxf6 19. Rxe1 Ke7 20. Re4 Rg8 21. g3 Rg5 22. Ra4 a5 23. Rh4 h5 24. Kd1 Rf5 25. Ke1 Re5+ 26. Kd1 Rf5 27. Ke2 Re5+ 28. Kf3 Rf5+ 29. Ke2 Re5+ 30. Kd2 Rd5+ 31. Ke3 Re5+ 32. Re4 Rc5 33. Kd3 Rf5 34. Ke3 Rc5 35. Kd2 Rd5+ 36. Ke1 Rc5 37. b3 Kf7 38. Ra4 f5 39. Kd2 Kf6 40. Kd3 Rd5+ 41. Kc2 Re5 42. Kd3 Rd5+ 43. Ke2 Rc5 44. Kd2 Rd5+ 45. Kc1 e5 46. f3 Rd3 47. f4 e4 48. Rxa5 h4 49. a4 Kg6 50. gxh4 Rxb3 51. h5+ Kxh5 52. Rxf5+ Kg4 53. Kc2 Rb4 54. Rc5 e3 55. f5 Kf3 56. Re5 Kf2 57. a5 e2 58. f6 Rf4 59. Kd2 Rd4+ 60. Kc3 Rf4 61. Kd2 Rd4+ 62. Kc3 Rf4 1/2-1/2
+
+[Event "SacrificeFish 2.0 beta validation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "10"]
+[White "SF19"]
+[Black "b2-Balanced"]
+[Result "1/2-1/2"]
+[Opening "QGD"]
+[TimeControl "5+0.05"]
+[Termination "rules"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 c6 6. e3 h6 7. Bh4 Bf5 8. Qf3 Bg6 9. Bxf6 Qxf6 10. Qxf6 gxf6 11. Nf3 Nd7 12. Nh4 Be7 13. g3 Nb6 14. Rc1 a5 15. Bh3 Nc4 16. Bf5 Bxf5 17. Nxf5 Bb4 18. O-O Nxb2 19. e4 dxe4 20. Nxe4 O-O-O 21. a3 Bxa3 22. Rc2 Rd5 23. g4 Rb5 24. Ra1 Rb3 25. d5 Nd3 26. dxc6 Rd8 27. c7 Rd7 28. Nxf6 Rxc7 29. Rxc7+ Kxc7 30. Nd4 Bb2 31. Nxb3 Bxa1 32. Nxa1 b5 33. Kf1 Nf4 34. Ke1 b4 35. Kd2 Kc6 36. Nc2 Kb5 37. Ke3 b3 38. Na3+ Kb4 39. Nb1 Ng2+ 40. Ke4 b2 41. Kd3 Kb3 42. Nd2+ Ka2 43. Kc3 a4 44. Kb4 a3 45. Nfe4 b1=Q+ 46. Nxb1 Kxb1 47. Kxa3 Kc2 48. Nd6 Kd3 49. Nxf7 Ke2 50. Nxh6 Kxf2 51. Nf7 Kg1 52. g5 Nf4 53. h4 Kg2 54. Ne5 Kg3 55. Ng6 Ne6 56. Nf4 Kxf4 57. g6 Kg4 58. Kb4 Kxh4 59. g7 Nxg7 1/2-1/2

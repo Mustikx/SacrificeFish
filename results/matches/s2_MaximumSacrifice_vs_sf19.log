@@ -1,0 +1,75 @@
+game 1/40 Italian A=W 1/2-1/2 (rules) [0-1-0]
+game 2/40 Italian A=B 1/2-1/2 (rules) [0-2-0]
+game 3/40 Sicilian Najdorf A=W 1/2-1/2 (rules) [0-3-0]
+game 4/40 Sicilian Najdorf A=B 1/2-1/2 (rules) [0-4-0]
+game 5/40 French A=W 1-0 (rules) [1-4-0]
+game 6/40 French A=B 1/2-1/2 (rules) [1-5-0]
+game 7/40 Caro-Kann A=W 1-0 (rules) [2-5-0]
+game 8/40 Caro-Kann A=B 1/2-1/2 (rules) [2-6-0]
+game 9/40 QGD A=W 1/2-1/2 (rules) [2-7-0]
+game 10/40 QGD A=B 1/2-1/2 (rules) [2-8-0]
+game 11/40 Slav A=W 1/2-1/2 (rules) [2-9-0]
+game 12/40 Slav A=B 1/2-1/2 (rules) [2-10-0]
+game 13/40 KID A=W 1/2-1/2 (rules) [2-11-0]
+game 14/40 KID A=B 1/2-1/2 (rules) [2-12-0]
+game 15/40 Nimzo A=W 1/2-1/2 (rules) [2-13-0]
+game 16/40 Nimzo A=B 1/2-1/2 (rules) [2-14-0]
+game 17/40 English A=W 1/2-1/2 (rules) [2-15-0]
+game 18/40 English A=B 1/2-1/2 (rules) [2-16-0]
+game 19/40 Ruy Lopez A=W 1/2-1/2 (rules) [2-17-0]
+game 20/40 Ruy Lopez A=B 1/2-1/2 (rules) [2-18-0]
+game 21/40 Scandinavian A=W 1/2-1/2 (rules) [2-19-0]
+game 22/40 Scandinavian A=B 1-0 (rules) [2-19-1]
+game 23/40 London A=W 1/2-1/2 (rules) [2-20-1]
+game 24/40 London A=B 1/2-1/2 (rules) [2-21-1]
+game 25/40 Petroff A=W 1/2-1/2 (rules) [2-22-1]
+game 26/40 Petroff A=B 1/2-1/2 (rules) [2-23-1]
+game 27/40 Scotch A=W 1/2-1/2 (rules) [2-24-1]
+game 28/40 Scotch A=B 1/2-1/2 (rules) [2-25-1]
+game 29/40 Vienna A=W 1/2-1/2 (rules) [2-26-1]
+game 30/40 Vienna A=B 1/2-1/2 (rules) [2-27-1]
+game 31/40 KGA A=W 1/2-1/2 (rules) [2-28-1]
+game 32/40 KGA A=B 1/2-1/2 (rules) [2-29-1]
+game 33/40 Dragon A=W 1/2-1/2 (rules) [2-30-1]
+game 34/40 Dragon A=B 1/2-1/2 (rules) [2-31-1]
+game 35/40 Sveshnikov A=W 1/2-1/2 (rules) [2-32-1]
+game 36/40 Sveshnikov A=B 1/2-1/2 (rules) [2-33-1]
+game 37/40 Alapin A=W 1/2-1/2 (rules) [2-34-1]
+game 38/40 Alapin A=B 1-0 (rules) [2-34-2]
+game 39/40 Pirc A=W 1/2-1/2 (rules) [2-35-2]
+game 40/40 Pirc A=B 1/2-1/2 (rules) [2-36-2]
+{
+ "a": "b2-MaximumSacrifice",
+ "b": "SF19",
+ "tc": "5+0.05",
+ "threads": 1,
+ "hash_mb": 64,
+ "ponder": false,
+ "syzygy": false,
+ "games": 40,
+ "wins": 2,
+ "draws": 36,
+ "losses": 2,
+ "elo": {
+  "elo": -0.0,
+  "lo95": -34.2,
+  "hi95": 34.2,
+  "score_pct": 50.0
+ },
+ "a_options": [],
+ "b_options": [],
+ "sprt_llr_elo_-10_30": -1.32,
+ "sac_played": 37,
+ "sac_override": 14,
+ "sac_flagged_unsound_or_speculative": 2,
+ "sac_classes": {
+  "sound": 29,
+  "speculative": 2,
+  "risky_defensible": 4,
+  "desperado": 2
+ },
+ "brilliant_candidates": 9,
+ "avg_nps": 1029191,
+ "avg_depth": 17.9,
+ "minutes": 9.1
+}

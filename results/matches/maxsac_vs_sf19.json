@@ -1,0 +1,124 @@
+{
+ "a": "SacrificeFish 2.0.0-beta1 (Stockfish dev)-20261213-m-f3e55b48 [MaximumSacrifice]",
+ "b": "Stockfish 19",
+ "tc": "5+0.05",
+ "threads": 1,
+ "hash_mb": 64,
+ "ponder": false,
+ "syzygy": false,
+ "games": 10,
+ "wins": 0,
+ "draws": 0,
+ "losses": 10,
+ "elo": {
+  "elo": -1199.8,
+  "lo95": -1199.8,
+  "hi95": -1199.8,
+  "score_pct": 0.0
+ },
+ "sac_played": 36,
+ "sac_override": 32,
+ "sac_flagged_unsound_or_speculative": 6,
+ "sac_classes": {
+  "speculative": 6,
+  "desperado": 19,
+  "sound": 10,
+  "risky_defensible": 1
+ },
+ "brilliant_candidates": 2,
+ "avg_nps": 586525,
+ "avg_depth": 12.4,
+ "minutes": 2.4,
+ "per_game": [
+  {
+   "round": 1,
+   "opening": "Italian",
+   "a_white": true,
+   "result": "0-1",
+   "reason": "rules",
+   "plies": 88,
+   "a_score": 0.0
+  },
+  {
+   "round": 2,
+   "opening": "Italian",
+   "a_white": false,
+   "result": "1-0",
+   "reason": "rules",
+   "plies": 105,
+   "a_score": 0.0
+  },
+  {
+   "round": 3,
+   "opening": "Sicilian Najdorf",
+   "a_white": true,
+   "result": "0-1",
+   "reason": "rules",
+   "plies": 162,
+   "a_score": 0.0
+  },
+  {
+   "round": 4,
+   "opening": "Sicilian Najdorf",
+   "a_white": false,
+   "result": "1-0",
+   "reason": "rules",
+   "plies": 129,
+   "a_score": 0.0
+  },
+  {
+   "round": 5,
+   "opening": "French",
+   "a_white": true,
+   "result": "0-1",
+   "reason": "rules",
+   "plies": 124,
+   "a_score": 0.0
+  },
+  {
+   "round": 6,
+   "opening": "French",
+   "a_white": false,
+   "result": "1-0",
+   "reason": "rules",
+   "plies": 79,
+   "a_score": 0.0
+  },
+  {
+   "round": 7,
+   "opening": "Caro-Kann",
+   "a_white": true,
+   "result": "0-1",
+   "reason": "rules",
+   "plies": 102,
+   "a_score": 0.0
+  },
+  {
+   "round": 8,
+   "opening": "Caro-Kann",
+   "a_white": false,
+   "result": "1-0",
+   "reason": "rules",
+   "plies": 117,
+   "a_score": 0.0
+  },
+  {
+   "round": 9,
+   "opening": "QGD",
+   "a_white": true,
+   "result": "0-1",
+   "reason": "rules",
+   "plies": 102,
+   "a_score": 0.0
+  },
+  {
+   "round": 10,
+   "opening": "QGD",
+   "a_white": false,
+   "result": "1-0",
+   "reason": "rules",
+   "plies": 151,
+   "a_score": 0.0
+  }
+ ]
+}

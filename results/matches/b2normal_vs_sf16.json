@@ -1,0 +1,122 @@
+{
+ "a": "b2-Normal",
+ "b": "SF16",
+ "tc": "5+0.05",
+ "threads": 1,
+ "hash_mb": 64,
+ "ponder": false,
+ "syzygy": false,
+ "games": 10,
+ "wins": 4,
+ "draws": 6,
+ "losses": 0,
+ "elo": {
+  "elo": 147.2,
+  "lo95": 33.6,
+  "hi95": 303.8,
+  "score_pct": 70.0
+ },
+ "a_options": [],
+ "b_options": [],
+ "sprt_llr_elo_-10_30": 1.78,
+ "sac_played": 0,
+ "sac_override": 0,
+ "sac_flagged_unsound_or_speculative": 0,
+ "sac_classes": {},
+ "brilliant_candidates": 0,
+ "avg_nps": 627998,
+ "avg_depth": 17.9,
+ "minutes": 2.4,
+ "per_game": [
+  {
+   "round": 1,
+   "opening": "Italian",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 88,
+   "a_score": 0.5
+  },
+  {
+   "round": 2,
+   "opening": "Italian",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 65,
+   "a_score": 0.5
+  },
+  {
+   "round": 3,
+   "opening": "Sicilian Najdorf",
+   "a_white": true,
+   "result": "1-0",
+   "reason": "rules",
+   "plies": 107,
+   "a_score": 1.0
+  },
+  {
+   "round": 4,
+   "opening": "Sicilian Najdorf",
+   "a_white": false,
+   "result": "0-1",
+   "reason": "rules",
+   "plies": 186,
+   "a_score": 1.0
+  },
+  {
+   "round": 5,
+   "opening": "French",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 128,
+   "a_score": 0.5
+  },
+  {
+   "round": 6,
+   "opening": "French",
+   "a_white": false,
+   "result": "0-1",
+   "reason": "rules",
+   "plies": 150,
+   "a_score": 1.0
+  },
+  {
+   "round": 7,
+   "opening": "Caro-Kann",
+   "a_white": true,
+   "result": "1-0",
+   "reason": "rules",
+   "plies": 159,
+   "a_score": 1.0
+  },
+  {
+   "round": 8,
+   "opening": "Caro-Kann",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 83,
+   "a_score": 0.5
+  },
+  {
+   "round": 9,
+   "opening": "QGD",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 61,
+   "a_score": 0.5
+  },
+  {
+   "round": 10,
+   "opening": "QGD",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 178,
+   "a_score": 0.5
+  }
+ ]
+}

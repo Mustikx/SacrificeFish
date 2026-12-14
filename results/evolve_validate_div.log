@@ -1,0 +1,7 @@
+validate: 7/7 done; pareto=['normal', 14, 15]
+normal 37.424 bad=0/343 loss=4.09 found=107/138 good=147 match=334/420
+14 37.377 bad=0/343 loss=4.86 found=109/138 good=149 match=331/420
+15 37.35 bad=0/343 loss=5.61 found=111/138 good=151 match=324/420
+48 36.894 bad=0/343 loss=5.2 found=109/138 good=147 match=332/420
+49 35.71 bad=0/343 loss=5.01 found=105/138 good=144 match=332/420
+31 34.873 bad=0/343 loss=5.7 found=104/138 good=146 match=327/420

@@ -1,0 +1,124 @@
+{
+ "a": "b2-Spectacular",
+ "b": "b1",
+ "tc": "5+0.05",
+ "threads": 1,
+ "hash_mb": 64,
+ "ponder": false,
+ "syzygy": false,
+ "games": 10,
+ "wins": 5,
+ "draws": 5,
+ "losses": 0,
+ "elo": {
+  "elo": 190.8,
+  "lo95": 66.9,
+  "hi95": 391.5,
+  "score_pct": 75.0
+ },
+ "a_options": [],
+ "b_options": [],
+ "sprt_llr_elo_-10_30": 2.17,
+ "sac_played": 10,
+ "sac_override": 0,
+ "sac_flagged_unsound_or_speculative": 0,
+ "sac_classes": {
+  "sound": 10
+ },
+ "brilliant_candidates": 2,
+ "avg_nps": 1147174,
+ "avg_depth": 19.6,
+ "minutes": 2.4,
+ "per_game": [
+  {
+   "round": 1,
+   "opening": "Italian",
+   "a_white": true,
+   "result": "1-0",
+   "reason": "rules",
+   "plies": 169,
+   "a_score": 1.0
+  },
+  {
+   "round": 2,
+   "opening": "Italian",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 59,
+   "a_score": 0.5
+  },
+  {
+   "round": 3,
+   "opening": "Sicilian Najdorf",
+   "a_white": true,
+   "result": "1-0",
+   "reason": "rules",
+   "plies": 173,
+   "a_score": 1.0
+  },
+  {
+   "round": 4,
+   "opening": "Sicilian Najdorf",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 93,
+   "a_score": 0.5
+  },
+  {
+   "round": 5,
+   "opening": "French",
+   "a_white": true,
+   "result": "1-0",
+   "reason": "rules",
+   "plies": 103,
+   "a_score": 1.0
+  },
+  {
+   "round": 6,
+   "opening": "French",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 165,
+   "a_score": 0.5
+  },
+  {
+   "round": 7,
+   "opening": "Caro-Kann",
+   "a_white": true,
+   "result": "1-0",
+   "reason": "rules",
+   "plies": 147,
+   "a_score": 1.0
+  },
+  {
+   "round": 8,
+   "opening": "Caro-Kann",
+   "a_white": false,
+   "result": "0-1",
+   "reason": "rules",
+   "plies": 146,
+   "a_score": 1.0
+  },
+  {
+   "round": 9,
+   "opening": "QGD",
+   "a_white": true,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 66,
+   "a_score": 0.5
+  },
+  {
+   "round": 10,
+   "opening": "QGD",
+   "a_white": false,
+   "result": "1/2-1/2",
+   "reason": "rules",
+   "plies": 115,
+   "a_score": 0.5
+  }
+ ]
+}

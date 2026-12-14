@@ -1,0 +1,82 @@
+[Event "SacrificeFish Evolution (s1_v120_sf18)"]
+[Site "Local Windows x64"]
+[Date "2026.12.13"]
+[Round "1"]
+[White "SacrificeFish 1.2.0"]
+[Black "Stockfish 18"]
+[Result "0-1"]
+[Opening "Italian Giuoco Piano"]
+[TimeControl "15.0+0.3"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. d3 Nf6 5. c3 d6 6. Nbd2 a5 7. O-O O-O 8. h3
+Be6 9. Bb5 h6 10. Re1 Qb8 11. Nf1 Qa7 12. Re2 a4 13. Bxc6 bxc6 14. d4 exd4 15.
+cxd4 Bb6 16. Ng3 Rfe8 17. Bxh6 gxh6 18. Qd2 Kg7 19. d5 cxd5 20. exd5 Bd7 21.
+Qc3 Rxe2 22. Nh5+ Kf8 23. Qxf6 Bxf2+ 24. Kh1 Bxh3 25. gxh3 Qe3 26. Rf1 Qd3 27.
+Qxh6+ Ke8 28. Nf6+ Ke7 29. Qh5 Rh8 30. Qg4 Rc2 31. Nh2 Qxh3 32. Qxh3 Rxh3 33.
+Ng4 Bg3 34. Rf3 Rxb2 35. Rc3 f5 36. Rxc7+ Kd8 37. Rb7 Rxb7 38. Kg2 Bxh2 39.
+Kxh3 Rh7+ 40. Kg2 fxg4 41. Kf1 Be5 42. Ke2 Rh2+ 43. Kd3 g3 44. Ke3 Rxa2 45. Kd3
+g2 46. Ke3 g1=Q+ 47. Kf3 0-1
+
+[Event "SacrificeFish Evolution (s1_v120_sf18)"]
+[Site "Local Windows x64"]
+[Date "2026.12.13"]
+[Round "2"]
+[White "Stockfish 18"]
+[Black "SacrificeFish 1.2.0"]
+[Result "1-0"]
+[Opening "Italian Giuoco Piano"]
+[TimeControl "15.0+0.3"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 a5 6. O-O d6 7. Re1 Ng4 8. Re2
+Bb6 9. h3 Nf6 10. d4 O-O 11. Be3 a4 12. Na3 Re8 13. dxe5 Bxe3 14. exf6 Bf4 15.
+fxg7 Qf6 16. Nb5 Qxg7 17. Kh1 Qh6 18. Ng1 Re7 19. Nd4 Nxd4 20. cxd4 Bg4 21. f3
+Be6 22. Bxe6 fxe6 23. Rc2 Rf8 24. Ne2 Be3 25. Qf1 Qg5 26. Rd1 d5 27. e5 Ref7
+28. Rd3 h5 29. b3 axb3 30. Rxb3 c6 31. Rcc3 Bd2 32. Rd3 h4 33. Qd1 Bf4 34. Nxf4
+Qxf4 35. Qb1 Ra8 36. Rd1 Rg7 37. Qb2 b5 38. Ra3 Rxa3 39. Qxa3 Kh7 40. Qc3 b4
+41. Qb2 Kh6 42. Rg1 c5 43. dxc5 Rc7 44. Qf2 Kg7 45. Rd1 Kf7 46. Rd4 Qxe5 47. f4
+Qh8 48. Rxb4 Qa1+ 49. Kh2 Qf6 50. a4 Kg7 51. Qe3 Kg8 52. a5 Qg6 53. a6 d4 54.
+Rxd4 Kf8 55. Rb4 Kg8 56. Rb7 Rf7 57. a7 Rf8 58. Rb8 Qe8 59. a8=Q Kf7 60. Qb7+
+Qe7 61. Qxe7+ Kg6 62. Qxf8 e5 1-0
+
+[Event "SacrificeFish Evolution (s1_v120_sf18)"]
+[Site "Local Windows x64"]
+[Date "2026.12.13"]
+[Round "3"]
+[White "SacrificeFish 1.2.0"]
+[Black "Stockfish 18"]
+[Result "1/2-1/2"]
+[Opening "Ruy Lopez Morphy"]
+[TimeControl "15.0+0.3"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 b5 7. Bb3 d5 8. Nxe5
+Nxe5 9. dxe5 c6 10. Qf3 h5 11. Nd2 Bg4 12. Qf4 Ng5 13. c3 Ne6 14. Qg3 Bf5 15.
+h4 Bc5 16. Nf3 O-O 17. Re1 Re8 18. a3 Qd7 19. Bh6 Bg6 20. Be3 Bxe3 21. Rxe3 c5
+22. Ne1 d4 23. Bxe6 Rxe6 24. cxd4 Qxd4 25. Nf3 Qxb2 26. Rae1 c4 27. Ng5 Ree8
+28. e6 fxe6 29. Rxe6 Rxe6 30. Rxe6 Rf8 31. Rxa6 c3 32. Rc6 c2 33. Qe3 Qa2 34.
+Qc3 c1=Q+ 35. Qxc1 Qxf2+ 36. Kh2 Qxh4+ 37. Nh3 Qg4 38. Qg5 Qxg5 39. Nxg5 Bd3
+40. Rd6 Bf1 41. g4 hxg4 42. Kg3 Ra8 43. Kxg4 Kf8 44. Rd7 Ra4+ 45. Kh5 Bc4 46.
+Nh7+ Kg8 47. Ng5 Kf8 48. Nh7+ Kg8 49. Ng5 1/2-1/2
+
+[Event "SacrificeFish Evolution (s1_v120_sf18)"]
+[Site "Local Windows x64"]
+[Date "2026.12.13"]
+[Round "4"]
+[White "Stockfish 18"]
+[Black "SacrificeFish 1.2.0"]
+[Result "1-0"]
+[Opening "Ruy Lopez Morphy"]
+[TimeControl "15.0+0.3"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 Be7 7. Re1 b5 8.
+Rxe4 d5 9. Nxe5 Nxe5 10. Rxe5 bxa4 11. Qe2 f6 12. Re3 c5 13. dxc5 Kf7 14. Nc3
+Bxc5 15. Rd3 Qe7 16. Qh5+ g6 17. Qxd5+ Be6 18. Qe4 Bf5 19. Qd5+ Kg7 20. Be3
+Rac8 21. Nxa4 Bb4 22. a3 Bxd3 23. Qxd3 Rhd8 24. Qxa6 Bd6 25. c3 Qe6 26. Qb7+
+Rc7 27. Qf3 Qe5 28. Rd1 Qxh2+ 29. Kf1 Re8 30. Qh3 Qxh3 31. gxh3 Bf8 32. Rd5 Rb7
+33. Ke2 h5 34. c4 Rb3 35. Kd1 Ra8 36. Nb6 Rb8 37. Rd7+ Kh8 38. c5 Bxc5 39. Bxc5
+Rxb2 40. Rd6 g5 41. Ke1 Re8+ 42. Kf1 Rb1+ 43. Kg2 Ree1 44. Nd7 Rg1+ 45. Kf3
+Rb3+ 46. Ke4 Kg7 47. Be3 Rh1 48. Nxf6 Rxh3 49. Bxg5 Rxa3 50. f4 Ra5 51. Nd7
+Rha3 52. Bf6+ Kg8 53. Ne5 Ra8 54. Kf5 h4 55. Bxh4 R3a6 56. Nc6 Rf8+ 57. Bf6 Kh7
+58. Kg5 Rg8+ 59. Kh5 Rf8 60. Rd7+ Kg8 61. Rg7+ Kh8 62. Be5 Rb6 63. Rb7+ Kg8 64.
+Rxb6 Kf7 65. f5 Ke8 66. Rb8+ Kd7 67. Rxf8 Kxc6 68. Rd8 Kb6 69. f6 Kc6 70. f7
+Kc5 71. f8=Q+ Kc4 72. Qd6 Kb3 73. Qd3+ Ka4 1-0
+

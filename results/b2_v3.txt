@@ -1,0 +1,9 @@
+options: 29 checks, 0 failures so far
+matrix: 119 checks, 0 failures so far
+rules: 117 checks, 0 failures so far
+mates: 31 checks, 0 failures so far
+determinism: 20 checks, 0 failures so far
+classifier: 20 checks, 0 failures so far
+searchmoves: 13 checks, 0 failures so far
+process: 20 checks
+V3 SUMMARY: 396 PASSED, 0 FAILED

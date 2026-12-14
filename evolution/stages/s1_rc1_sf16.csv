@@ -1,0 +1,7 @@
+game_num,event,opening,white,black,sac_color,result,sac_outcome,termination,tc,moves_count,played_sacs,q_sacs,r_sacs,m_sacs,p_sacs,multi_sacs,accepted,declined,sound_safe,sound_risky,speculative,unsound,brilliant_cands,sac_avg_nps,sac_max_nps,sac_avg_depth,sac_total_nodes,ram_pct,temp_c
+1,SacrificeFish Evolution (s1_rc1_sf16),Italian Giuoco Piano,SacrificeFish 1.2.0-rc1,Stockfish 16,White,0-1,loss,mate_adjudicated,15.0+0.3,81,3,0,0,1,2,0,2,1,1,0,2,0,0,2002637,5750947,21.37,57643439,77.1,
+2,SacrificeFish Evolution (s1_rc1_sf16),Italian Giuoco Piano,Stockfish 16,SacrificeFish 1.2.0-rc1,Black,1/2-1/2,draw,threefold_repetition,15.0+0.3,52,0,0,0,0,0,0,0,0,0,0,0,0,0,1457689,2352649,11.51,37421510,75.8,
+3,SacrificeFish Evolution (s1_rc1_sf16),Ruy Lopez Morphy,SacrificeFish 1.2.0-rc1,Stockfish 16,White,0-1,loss,mate_adjudicated,15.0+0.3,79,5,1,0,3,1,0,5,0,0,2,2,1,0,2435565,7959500,25.7,63111218,76.5,
+4,SacrificeFish Evolution (s1_rc1_sf16),Ruy Lopez Morphy,Stockfish 16,SacrificeFish 1.2.0-rc1,Black,1-0,loss,score_adjudicated,15.0+0.3,49,2,0,2,0,0,1,1,0,0,0,0,2,0,1886633,5370465,13.67,43683153,74.4,
+5,SacrificeFish Evolution (s1_rc1_sf16),Sicilian Najdorf,SacrificeFish 1.2.0-rc1,Stockfish 16,White,1/2-1/2,draw,threefold_repetition,15.0+0.3,30,3,0,0,2,1,0,2,1,3,0,0,0,1,1435809,2345802,11.8,26343699,75.3,
+6,SacrificeFish Evolution (s1_rc1_sf16),Sicilian Najdorf,Stockfish 16,SacrificeFish 1.2.0-rc1,Black,1-0,loss,mate_adjudicated,15.0+0.3,60,1,0,0,0,1,1,0,1,0,0,0,1,0,1747001,8176000,24.04,33596918,75.2,

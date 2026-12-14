@@ -1,0 +1,50 @@
+[
+  {
+    "engine": "SacrificeFish 1.1.0 (MaxSac 3.0)",
+    "positions": 134,
+    "movetime_ms": 60,
+    "exact_master_matches": 93,
+    "exact_match_pct": 69.4,
+    "sound_total": 88,
+    "sound_exact_matches": 67,
+    "sound_match_pct": 76.1,
+    "unsound_total": 26,
+    "unsound_avoided": 11,
+    "unsound_avoided_pct": 42.3,
+    "played_sacs_reported": 74,
+    "avg_nps": 2242016,
+    "total_nodes": 18029065
+  },
+  {
+    "engine": "SacrificeFish 1.0.1 (MaxSac 2.0)",
+    "positions": 134,
+    "movetime_ms": 60,
+    "exact_master_matches": 63,
+    "exact_match_pct": 47.0,
+    "sound_total": 88,
+    "sound_exact_matches": 48,
+    "sound_match_pct": 54.5,
+    "unsound_total": 26,
+    "unsound_avoided": 15,
+    "unsound_avoided_pct": 57.7,
+    "played_sacs_reported": 104,
+    "avg_nps": 2057368,
+    "total_nodes": 16453543
+  },
+  {
+    "engine": "Stockfish (Unmodified 702af64)",
+    "positions": 134,
+    "movetime_ms": 60,
+    "exact_master_matches": 92,
+    "exact_match_pct": 68.7,
+    "sound_total": 88,
+    "sound_exact_matches": 69,
+    "sound_match_pct": 78.4,
+    "unsound_total": 26,
+    "unsound_avoided": 14,
+    "unsound_avoided_pct": 53.8,
+    "played_sacs_reported": 0,
+    "avg_nps": 1488350,
+    "total_nodes": 11854879
+  }
+]

@@ -1,0 +1,4 @@
+beta1: 300/300 searched, 144 sacrifices, 10 claimed brilliant
+beta2: 300/300 searched, 145 sacrifices, 12 claimed brilliant
+{"tag": "beta1", "sacrifices_checked": 144, "of": 144, "verified": 65, "claimed": 10, "claimed_verified": 8, "reasons": {"no_real_material": 61, "verified": 65, "refuted_deeper": 6, "already_winning": 10, "engines_disagree": 2}}
+{"tag": "beta2", "sacrifices_checked": 145, "of": 145, "verified": 71, "claimed": 12, "claimed_verified": 9, "reasons": {"no_real_material": 57, "verified": 71, "refuted_deeper": 6, "already_winning": 10, "engines_disagree": 1}}

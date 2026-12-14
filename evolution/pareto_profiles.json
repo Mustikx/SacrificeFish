@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Default-4.0",
+    "params": {
+      "QueenSacrificeWeight": "100",
+      "RookSacrificeWeight": "100",
+      "SetupScoreWeight": "100",
+      "RiskySacrificeWeight": "100",
+      "MultiSacrificeBonus": "100",
+      "BrilliantCandidateWeight": "150",
+      "SacrificeSearchBudget": "35"
+    },
+    "sound_sac_hit": "49/60",
+    "sound_sac_pct": 81.7,
+    "unsound_avoided": "14/30",
+    "unsound_avoided_pct": 46.7,
+    "ctrl_clean": "29/30",
+    "ctrl_clean_pct": 96.7,
+    "brilliant_cands": 11,
+    "played_sacs": 46,
+    "pareto_optimal": false
+  },
+  {
+    "name": "BrilliantHunter-4.0",
+    "params": {
+      "QueenSacrificeWeight": "140",
+      "RookSacrificeWeight": "120",
+      "SetupScoreWeight": "120",
+      "RiskySacrificeWeight": "120",
+      "MultiSacrificeBonus": "130",
+      "BrilliantCandidateWeight": "220",
+      "SacrificeSearchBudget": "45"
+    },
+    "sound_sac_hit": "51/60",
+    "sound_sac_pct": 85.0,
+    "unsound_avoided": "17/30",
+    "unsound_avoided_pct": 56.7,
+    "ctrl_clean": "29/30",
+    "ctrl_clean_pct": 96.7,
+    "brilliant_cands": 11,
+    "played_sacs": 41,
+    "pareto_optimal": true
+  },
+  {
+    "name": "PrecisionZeroBlunder-4.0",
+    "params": {
+      "QueenSacrificeWeight": "110",
+      "RookSacrificeWeight": "105",
+      "SetupScoreWeight": "110",
+      "RiskySacrificeWeight": "85",
+      "MultiSacrificeBonus": "110",
+      "BrilliantCandidateWeight": "180",
+      "SacrificeSearchBudget": "40"
+    },
+    "sound_sac_hit": "51/60",
+    "sound_sac_pct": 85.0,
+    "unsound_avoided": "19/30",
+    "unsound_avoided_pct": 63.3,
+    "ctrl_clean": "28/30",
+    "ctrl_clean_pct": 93.3,
+    "brilliant_cands": 13,
+    "played_sacs": 46,
+    "pareto_optimal": true
+  },
+  {
+    "name": "TalSetup-4.0",
+    "params": {
+      "QueenSacrificeWeight": "125",
+      "RookSacrificeWeight": "115",
+      "SetupScoreWeight": "160",
+      "RiskySacrificeWeight": "115",
+      "MultiSacrificeBonus": "140",
+      "BrilliantCandidateWeight": "175",
+      "SacrificeSearchBudget": "40"
+    },
+    "sound_sac_hit": "51/60",
+    "sound_sac_pct": 85.0,
+    "unsound_avoided": "20/30",
+    "unsound_avoided_pct": 66.7,
+    "ctrl_clean": "30/30",
+    "ctrl_clean_pct": 100.0,
+    "brilliant_cands": 10,
+    "played_sacs": 40,
+    "pareto_optimal": true
+  },
+  {
+    "name": "HyperMultiSac-4.0",
+    "params": {
+      "QueenSacrificeWeight": "160",
+      "RookSacrificeWeight": "135",
+      "SetupScoreWeight": "110",
+      "RiskySacrificeWeight": "130",
+      "MultiSacrificeBonus": "180",
+      "BrilliantCandidateWeight": "200",
+      "SacrificeSearchBudget": "50"
+    },
+    "sound_sac_hit": "53/60",
+    "sound_sac_pct": 88.3,
+    "unsound_avoided": "16/30",
+    "unsound_avoided_pct": 53.3,
+    "ctrl_clean": "29/30",
+    "ctrl_clean_pct": 96.7,
+    "brilliant_cands": 11,
+    "played_sacs": 42,
+    "pareto_optimal": true
+  }
+]

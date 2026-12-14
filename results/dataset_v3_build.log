@@ -1,0 +1,18 @@
+new positions 4200 Counter({'train': 2346, 'final_test': 1000, 'dev': 854})
+  250/4200 4.9 min eta 76.9 min
+  500/4200 9.2 min eta 68.1 min
+  750/4200 13.4 min eta 61.7 min
+  1000/4200 17.7 min eta 56.7 min
+  1250/4200 23.3 min eta 55.0 min
+  1500/4200 28.9 min eta 52.0 min
+  1750/4200 32.3 min eta 45.2 min
+  2000/4200 35.7 min eta 39.3 min
+  2250/4200 39.2 min eta 34.0 min
+  2500/4200 42.7 min eta 29.0 min
+  2750/4200 46.0 min eta 24.2 min
+  3000/4200 49.5 min eta 19.8 min
+  3250/4200 52.9 min eta 15.5 min
+  3500/4200 56.4 min eta 11.3 min
+  3750/4200 59.7 min eta 7.2 min
+  4000/4200 63.1 min eta 3.2 min
+{"total_unique": 8234, "new_splits": {"dev": 854, "final_test": 1000, "train": 2346}, "new_labels": {"sound_sac": 665, "control_wrong_sac_absent": 3122, "control_best_is_sac": 155, "speculative_sac": 109, "unsound_sac": 149}, "leakage": {"final_test-train": {"same": 0, "mirror": 0, "games": 0}, "final_test-dev": {"same": 0, "mirror": 0, "games": 0}, "final_test-test": {"same": 0, "mirror": 0, "games": 0}}}

@@ -1,0 +1,64 @@
+{
+ "total_unique": 8234,
+ "v2": 4034,
+ "new": 4200,
+ "seed": "sacrificefish-v3-20261214",
+ "reference": "Stockfish 19, 1 thread, nodes=600000",
+ "new_splits": {
+  "dev": 854,
+  "final_test": 1000,
+  "train": 2346
+ },
+ "new_labels": {
+  "sound_sac": 665,
+  "control_wrong_sac_absent": 3122,
+  "control_best_is_sac": 155,
+  "speculative_sac": 109,
+  "unsound_sac": 149
+ },
+ "new_zones": {
+  "winning": 1023,
+  "equal": 2470,
+  "losing": 707
+ },
+ "all_labels": {
+  "control_wrong_sac_absent": 5401,
+  "sound_sac": 1835,
+  "control_best_is_sac": 335,
+  "speculative_sac": 236,
+  "unsound_sac": 427
+ },
+ "all_themes": {
+  "human_master_move": 2766,
+  "positional_sacrifice": 1868,
+  "best_is_sacrifice": 2054,
+  "human_master_combination": 2104,
+  "minor_sacrifice": 1105,
+  "rook_sacrifice": 535,
+  "quiet_sacrifice": 1216,
+  "exchange_sacrifice": 285,
+  "defense": 1475,
+  "endgame": 2590,
+  "pawn_sacrifice": 445,
+  "queen_sacrifice": 128,
+  "forced_mate": 118
+ },
+ "leakage": {
+  "final_test-train": {
+   "same": 0,
+   "mirror": 0,
+   "games": 0
+  },
+  "final_test-dev": {
+   "same": 0,
+   "mirror": 0,
+   "games": 0
+  },
+  "final_test-test": {
+   "same": 0,
+   "mirror": 0,
+   "games": 0
+  }
+ },
+ "label_minutes": 66.0
+}

@@ -1,0 +1,40 @@
+{
+  "SacrificeFish 1.0.1": {
+    "games": 4,
+    "wins": 0,
+    "draws": 1,
+    "losses": 3,
+    "short_wins_le50": 0,
+    "games_with_sac": 4,
+    "total_played_sacs": 7,
+    "queen_sacs": 0,
+    "rook_sacs": 4,
+    "minor_sacs": 3,
+    "total_moves": 294,
+    "score_pct": 12.5,
+    "draw_rate_pct": 25.0,
+    "short_win_pct": 0.0,
+    "sac_game_pct": 100.0,
+    "sacs_per_game": 1.75,
+    "eas_style_index": 248750
+  },
+  "Stockfish": {
+    "games": 4,
+    "wins": 3,
+    "draws": 1,
+    "losses": 0,
+    "short_wins_le50": 1,
+    "games_with_sac": 4,
+    "total_played_sacs": 4,
+    "queen_sacs": 0,
+    "rook_sacs": 1,
+    "minor_sacs": 3,
+    "total_moves": 293,
+    "score_pct": 87.5,
+    "draw_rate_pct": 25.0,
+    "short_win_pct": 33.3,
+    "sac_game_pct": 100.0,
+    "sacs_per_game": 1.0,
+    "eas_style_index": 249140
+  }
+}

@@ -1,0 +1,39 @@
+[Event "SacrificeFish Evolution (tactical_v120_sf16)"]
+[Site "Local Windows x64"]
+[Date "2026.12.13"]
+[Round "1"]
+[White "SacrificeFish 1.2.0"]
+[Black "Stockfish 16"]
+[Result "0-1"]
+[Opening "King's Gambit Accepted"]
+[TimeControl "15.0+0.3"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. d4 g4 5. Ne5 Qh4+ 6. g3 fxg3 7. Qxg4 Qxg4 8.
+Nxg4 Nc6 9. c3 d5 10. Ne3 dxe4 11. hxg3 Bd6 12. Kf2 Nf6 13. Nd2 Rg8 14. Bg2
+Bxg3+ 15. Ke2 Bg4+ 16. Nxg4 Rxg4 17. Bh3 Rf4 18. Rf1 Ke7 19. Rxf4 Bxf4 20. Nxe4
+Bxc1 21. Nxf6 Kxf6 22. Rxc1 Re8+ 23. Kd2 h5 24. Rg1 Nd8 25. Rf1+ Kg6 26. Kd3
+Ne6 27. Bg2 Ng5 28. Bxb7 Rb8 29. Be4+ Nxe4 30. Kxe4 Rxb2 31. Kd5 Rb6 32. Rg1+
+Kh7 33. Rh1 Rh6 34. Rh3 h4 35. c4 f5 36. Rh1 Kg6 37. c5 f4 38. Ke5 h3 39. Kxf4
+Kf6 40. d5 h2 41. Ke4 Rh4+ 42. Kd3 a5 43. Kd2 Ke5 44. d6 Ke6 45. Ke1 cxd6 46.
+cxd6 Kxd6 47. Kf2 Kc5 48. Kg2 Kb4 49. Rb1+ Ka3 50. Kh1 Kxa2 51. Rb6 a4 52. Rb8
+Rh6 53. Rb7 Rh3 54. Rg7 a3 55. Rb7 Rb3 56. Rf7 Rh3 57. Rb7 Rb3 58. Rg7 Kb1 59.
+Kxh2 a2 60. Rg1+ Kb2 61. Kg2 a1=Q 62. Rxa1 Kxa1 63. Kf2 Kb1 64. Ke1 Kc2 65. Ke2
+Ra3 66. Ke1 Kd3 67. Kf2 Kd2 68. Kf1 Ke3 69. Kg2 Ke2 70. Kg1 Kf3 71. Kh1 0-1
+
+[Event "SacrificeFish Evolution (tactical_v120_sf16)"]
+[Site "Local Windows x64"]
+[Date "2026.12.13"]
+[Round "2"]
+[White "Stockfish 16"]
+[Black "SacrificeFish 1.2.0"]
+[Result "1/2-1/2"]
+[Opening "King's Gambit Accepted"]
+[TimeControl "15.0+0.3"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. d4 g4 5. Ne5 Qh4+ 6. g3 fxg3 7. Qxg4 Qxg4 8.
+Nxg4 Nc6 9. c3 d5 10. Ne3 dxe4 11. hxg3 Bd6 12. Kf2 Nf6 13. Nd2 Rg8 14. Bg2
+Bxg3+ 15. Ke2 Bg4+ 16. Kf1 Bd7 17. Nxe4 Nxe4 18. Bxe4 f5 19. Bxf5 Bxf5 20. Nxf5
+Rf8 21. Kg2 Rxf5 22. Kxg3 O-O-O 23. Be3 Rg8+ 24. Kh4 Ne7 25. Rag1 Ng6+ 26. Kg4
+Ne7+ 27. Kh4 Ng6+ 28. Kg4 Rf6 29. Bg5 Rf2 30. Rxh7 Nf4 31. Re1 Ng6 32. b4 c5
+33. bxc5 Rg2+ 34. Kf5 Rf2+ 35. Kg4 Rg2+ 36. Kf5 Rf2+ 1/2-1/2
+

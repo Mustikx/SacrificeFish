@@ -1,0 +1,77 @@
+[PASS] SacrificeMode default is Balanced -- option name SacrificeMode type combo default Balanced var Normal var Balanced var MaximumSacrifice var Spectacular var Experimental var Tal var Aggressive var Chaos
+[PASS] Mode Normal offered
+[PASS] Mode Balanced offered
+[PASS] Mode MaximumSacrifice offered
+[PASS] Mode Spectacular offered
+[PASS] Mode Experimental offered
+[PASS] Mode Tal offered
+[PASS] Mode Aggressive offered
+[PASS] Mode Chaos offered
+[PASS] Legacy option SacrificeIntensity kept
+[PASS] Legacy option SacrificeDepth kept
+[PASS] Legacy option MaximumEvaluationLoss kept
+[PASS] Legacy option AllowLosingSacrifices kept
+[PASS] Legacy option BrilliantCandidateWeight kept
+[PASS] Engine identifies as SacrificeFish 2.0 -- SacrificeFish 2.0.0-beta1 (Stockfish dev)-20261213-m-0d5fd81a
+[PASS] classify Balanced best=50 cand=45 alt=-30000 wdl=5 st=1 -> sound/True -- info string sacclassify mode Balanced class sound allowed true
+[PASS] classify Balanced best=50 cand=30 alt=-30000 wdl=15 st=1 -> risky_defensible/False -- info string sacclassify mode Balanced class risky_defensible allowed false
+[PASS] classify Balanced best=40 cand=40 alt=-80 wdl=0 st=1 -> forced/True -- info string sacclassify mode Balanced class forced allowed true
+[PASS] classify Normal best=50 cand=50 alt=-30000 wdl=0 st=1 -> sound/False -- info string sacclassify mode Normal class sound allowed false
+[PASS] classify MaximumSacrifice best=300 cand=120 alt=-30000 wdl=40 st=1 -> unsound/False -- info string sacclassify mode MaximumSacrifice class unsound allowed false
+[PASS] classify MaximumSacrifice best=100 cand=-200 alt=-30000 wdl=300 st=1 -> unsound/False -- info string sacclassify mode MaximumSacrifice class unsound allowed false
+[PASS] classify MaximumSacrifice best=60 cand=25 alt=-30000 wdl=30 st=1 -> risky_defensible/True -- info string sacclassify mode MaximumSacrifice class risky_defensible allowed true
+[PASS] classify MaximumSacrifice best=60 cand=25 alt=-30000 wdl=30 st=0 -> speculative/False -- info string sacclassify mode MaximumSacrifice class speculative allowed false
+[PASS] classify Spectacular best=60 cand=20 alt=-30000 wdl=35 st=1 -> risky_defensible/False -- info string sacclassify mode Spectacular class risky_defensible allowed false
+[PASS] classify Spectacular best=20 cand=-10 alt=-30000 wdl=30 st=1 -> risky_defensible/True -- info string sacclassify mode Spectacular class risky_defensible allowed true
+[PASS] classify Experimental best=40 cand=-10 alt=-30000 wdl=60 st=1 -> speculative/True -- info string sacclassify mode Experimental class speculative allowed true
+[PASS] classify Experimental best=40 cand=-30 alt=-30000 wdl=60 st=1 -> speculative/False -- info string sacclassify mode Experimental class speculative allowed false
+[PASS] classify MaximumSacrifice best=40 cand=-30 alt=-30000 wdl=60 st=1 -> speculative/False -- info string sacclassify mode MaximumSacrifice class speculative allowed false
+[PASS] classify MaximumSacrifice best=-400 cand=-410 alt=-30000 wdl=5 st=1 -> desperado/True -- info string sacclassify mode MaximumSacrifice class desperado allowed true
+[PASS] classify MaximumSacrifice best=-400 cand=-500 alt=-30000 wdl=40 st=1 -> unsound/False -- info string sacclassify mode MaximumSacrifice class unsound allowed false
+[PASS] classify Chaos best=300 cand=100 alt=-30000 wdl=60 st=1 -> unsound/False -- info string sacclassify mode Chaos class unsound allowed false
+[PASS] classify Balanced best=10 cand=3 alt=-30000 wdl=0 st=0 -> speculative/False -- info string sacclassify mode Balanced class speculative allowed false
+[PASS] Normal == base Stockfish (depth 13) rnbqkbnr/pppppppp/8/8/8/ -- e2e4/99240 vs e2e4/99240
+[PASS] Normal emits no sacrifice override rnbqkbnr/pppppppp/8/8/8/
+[PASS] Normal == base Stockfish (depth 13) r1bqkb1r/pppp1ppp/2n2n2/ -- h5f7/561 vs h5f7/561
+[PASS] Normal emits no sacrifice override r1bqkb1r/pppp1ppp/2n2n2/
+[PASS] Normal == base Stockfish (depth 13) r3k2r/p1ppqpb1/bn2pnp1/3 -- e2a6/78337 vs e2a6/78337
+[PASS] Normal emits no sacrifice override r3k2r/p1ppqpb1/bn2pnp1/3
+[PASS] Normal == base Stockfish (depth 13) 8/2p5/3p4/KP5r/1R3p1k/8/ -- b4f4/225360 vs b4f4/225360
+[PASS] Normal emits no sacrifice override 8/2p5/3p4/KP5r/1R3p1k/8/
+[PASS] Normal == base Stockfish (depth 13) r1b2rk1/pp1nqppp/2pbpn2/ -- c4c5/54632 vs c4c5/54632
+[PASS] Normal emits no sacrifice override r1b2rk1/pp1nqppp/2pbpn2/
+[PASS] [Balanced] keeps forced mate (best M1) 6k1/5ppp/8/8/8/8/5PP -- move=a1a8 chosen=1 override=false
+[PASS] [Balanced] keeps forced mate (best M1) r1bqkb1r/pppp1ppp/2n -- move=h5f7 chosen=1 override=false
+[PASS] [Balanced] keeps forced mate (best M3) 2r3k1/p4p2/3Rp2p/1p2 -- move=b1g6 chosen=3 override=false
+[PASS] [MaximumSacrifice] keeps forced mate (best M1) 6k1/5ppp/8/8/8/8/5PP -- move=a1a8 chosen=1 override=false
+[PASS] [MaximumSacrifice] keeps forced mate (best M1) r1bqkb1r/pppp1ppp/2n -- move=h5f7 chosen=1 override=false
+[PASS] [MaximumSacrifice] keeps forced mate (best M3) 2r3k1/p4p2/3Rp2p/1p2 -- move=b1g6 chosen=3 override=false
+[PASS] [Spectacular] keeps forced mate (best M1) 6k1/5ppp/8/8/8/8/5PP -- move=a1a8 chosen=1 override=false
+[PASS] [Spectacular] keeps forced mate (best M1) r1bqkb1r/pppp1ppp/2n -- move=h5f7 chosen=1 override=false
+[PASS] [Spectacular] keeps forced mate (best M3) 2r3k1/p4p2/3Rp2p/1p2 -- move=b1g6 chosen=3 override=false
+[PASS] [Experimental] keeps forced mate (best M1) 6k1/5ppp/8/8/8/8/5PP -- move=a1a8 chosen=1 override=false
+[PASS] [Experimental] keeps forced mate (best M1) r1bqkb1r/pppp1ppp/2n -- move=h5f7 chosen=1 override=false
+[PASS] [Experimental] keeps forced mate (best M3) 2r3k1/p4p2/3Rp2p/1p2 -- move=b1g6 chosen=3 override=false
+[PASS] [Tal] keeps forced mate (best M1) 6k1/5ppp/8/8/8/8/5PP -- move=a1a8 chosen=1 override=false
+[PASS] [Tal] keeps forced mate (best M1) r1bqkb1r/pppp1ppp/2n -- move=h5f7 chosen=1 override=false
+[PASS] [Tal] keeps forced mate (best M3) 2r3k1/p4p2/3Rp2p/1p2 -- move=b1g6 chosen=3 override=false
+[PASS] [Aggressive] keeps forced mate (best M1) 6k1/5ppp/8/8/8/8/5PP -- move=a1a8 chosen=1 override=false
+[PASS] [Aggressive] keeps forced mate (best M1) r1bqkb1r/pppp1ppp/2n -- move=h5f7 chosen=1 override=false
+[PASS] [Aggressive] keeps forced mate (best M3) 2r3k1/p4p2/3Rp2p/1p2 -- move=b1g6 chosen=3 override=false
+[PASS] [Chaos] keeps forced mate (best M1) 6k1/5ppp/8/8/8/8/5PP -- move=a1a8 chosen=1 override=false
+[PASS] [Chaos] keeps forced mate (best M1) r1bqkb1r/pppp1ppp/2n -- move=h5f7 chosen=1 override=false
+[PASS] [Chaos] keeps forced mate (best M3) 2r3k1/p4p2/3Rp2p/1p2 -- move=b1g6 chosen=3 override=false
+[PASS] [Balanced] test position is winning r1b1k2r/ppp2ppp/2n5/ -- skip, best=15
+[PASS] [Balanced] winning position kept winning 6k1/5ppp/8/8/8/2Q5/5 -- best=10000 chosen=10000 move=c3c8
+[PASS] [Balanced] winning position kept winning r4rk1/pp3ppp/2p5/8/3 -- best=930 chosen=930 move=h1e1
+[PASS] [MaximumSacrifice] test position is winning r1b1k2r/ppp2ppp/2n5/ -- skip, best=17
+[PASS] [MaximumSacrifice] winning position kept winning 6k1/5ppp/8/8/8/2Q5/5 -- best=10000 chosen=10000 move=c3c8
+[PASS] [MaximumSacrifice] winning position kept winning r4rk1/pp3ppp/2p5/8/3 -- best=931 chosen=931 move=h1e1
+[PASS] [Spectacular] test position is winning r1b1k2r/ppp2ppp/2n5/ -- skip, best=16
+[PASS] [Spectacular] winning position kept winning 6k1/5ppp/8/8/8/2Q5/5 -- best=10000 chosen=10000 move=c3c8
+[PASS] [Spectacular] winning position kept winning r4rk1/pp3ppp/2p5/8/3 -- best=948 chosen=948 move=h1f1
+[PASS] [Experimental] test position is winning r1b1k2r/ppp2ppp/2n5/ -- skip, best=12
+[PASS] [Experimental] winning position kept winning 6k1/5ppp/8/8/8/2Q5/5 -- best=10000 chosen=10000 move=c3c8
+[PASS] [Experimental] winning position kept winning r4rk1/pp3ppp/2p5/8/3 -- best=943 chosen=943 move=d4d3
+
+V2 SUMMARY: 75 PASSED, 0 FAILED

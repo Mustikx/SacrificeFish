@@ -1,0 +1,356 @@
+==========================================================
+PART A: Original 39 Tests (Unchanged / Non-Weakened)
+==========================================================
+=== SacrificeFish Automated Test Suite ===
+Binary: ./results/sf2rc.exe
+
+--- 1. UCI Protocol & Options ---
+[PASS] UCI id name SacrificeFish
+[PASS] UCI uciok received
+[PASS] Option present: SacrificeMode
+[PASS] Option present: SacrificeIntensity
+[PASS] Option present: SacrificeDepth
+[PASS] Option present: SacrificeSearchBudget
+[PASS] Option present: QueenSacrificeWeight
+[PASS] Option present: RookSacrificeWeight
+[PASS] Option present: MinorPieceSacrificeWeight
+[PASS] Option present: PawnSacrificeWeight
+[PASS] Option present: KingAttackWeight
+[PASS] Option present: MaximumEvaluationLoss
+[PASS] Option present: AllowLosingSacrifices
+[PASS] Option present: Threads
+[PASS] Option present: Hash
+[PASS] Option present: MultiPV
+[PASS] Default SacrificeMode is Balanced (2.0) and Chaos still available
+[PASS] Default SacrificeIntensity is 100
+[PASS] isready / readyok after mode switching
+[PASS] Hash=16 Threads=1 accepted
+
+--- 2. Perft & Legal Moves ---
+[PASS] Perft startpos d1 -- got=20 expected=20
+[PASS] Perft startpos d2 -- got=400 expected=400
+[PASS] Perft startpos d3 -- got=8902 expected=8902
+[PASS] Perft startpos d4 -- got=197281 expected=197281
+[PASS] Perft kiwipete d1 -- got=48 expected=48
+[PASS] Perft kiwipete d2 -- got=2039 expected=2039
+[PASS] Perft kiwipete d3 -- got=97862 expected=97862
+[PASS] Perft pos3 d4 -- got=43238 expected=43238
+
+--- 3. Forced Mate Preservation ---
+[PASS] Mate in 1 (back rank) finds forced mate -- bestmove=d1d8 score=mate 1 sac=info string sacrifice move d1d8 override false played_sac false played_type none played_mat 0 sac_kind none risk_cat none sac_class none alt_gap 0 brilliant_cand false obj_score mate 1 wdl 1000/0/0 wdl_drop 0 sac_score 0 utility 0 setup_score 529 complexity 580 def_opts 0 depth_drop 0 depth_stable 4 sac_material 0 recovered 0 sac_chain mate_chain best_defense none defense_status none risk low sac_depth 1 escape_sq 1 q_sac 0 r_sac 0 m_sac 0 p_sac 0 cands_ex 7 cands_ver 0 std_nodes 9694 sac_nodes 553 total_nodes 10247 mate 1 reason objective_best
+[PASS] Forced mate in 3 finds forced mate -- bestmove=f6a6 score=mate 3 sac=info string sacrifice move f6a6 override false played_sac false played_type none played_mat 0 sac_kind none risk_cat none sac_class none alt_gap 0 brilliant_cand false obj_score mate 3 wdl 1000/0/0 wdl_drop 0 sac_score 0 utility 0 setup_score 551 complexity 584 def_opts 0 depth_drop 0 depth_stable 6 sac_material 0 recovered 600 sac_chain mate_chain best_defense f7f6 defense_status forced risk low sac_depth 5 escape_sq 0 q_sac 0 r_sac 0 m_sac 0 p_sac 0 cands_ex 7 cands_ver 0 std_nodes 6643 sac_nodes 1561 total_nodes 8204 mate 3 reason objective_best
+[PASS] Classic Back-Rank Mate in 1 finds forced mate -- bestmove=d1d8 score=mate 1 sac=info string sacrifice move d1d8 override false played_sac false played_type none played_mat 0 sac_kind none risk_cat none sac_class none alt_gap 0 brilliant_cand false obj_score mate 1 wdl 1000/0/0 wdl_drop 0 sac_score 0 utility 0 setup_score 645 complexity 682 def_opts 0 depth_drop 0 depth_stable 6 sac_material 0 recovered 500 sac_chain mate_chain best_defense none defense_status none risk low sac_depth 1 escape_sq 0 q_sac 0 r_sac 0 m_sac 0 p_sac 0 cands_ex 7 cands_ver 0 std_nodes 7359 sac_nodes 1644 total_nodes 9003 mate 1 reason objective_best
+
+--- 4. Sacrifice Detection & Analysis Output ---
+[PASS] Chaos emits info string sacrifice -- info string sacrifice move e1g1 override false played_sac false played_type none played_mat 0 sac_kind none risk_cat none sac_class none alt_gap 0 brilliant_cand false obj_score cp 18 wdl 33/959/8 wdl_drop 0 sac_score 0 utility 0 setup_score 263 complexity 709 def_opts 28 depth_drop 9 depth_stable 6 sac_material 0 recovered 0 sac_chain none best_defense e8g8 defense_status quiet_defense risk low sac_depth 5 escape_sq 1 q_sac 0 r_sac 0 m_sac 0 p_sac 0 cands_ex 7 cands_ver 0 std_nodes 41618 sac_nodes 13085 total_nodes 54703 reason objective_best
+[PASS] Real Opera Game finds Qb8+ / mate -- bestmove=d1d8 score=mate 1 sac={'move': 'd1d8', 'override': 'false', 'played_sac': 'false', 'played_type': 'none', 'played_mat': '0', 'sac_kind': 'none', 'risk_cat': 'none', 'sac_class': 'none', 'alt_gap': '0', 'brilliant_cand': 'false', 'obj_score': 'mate 1', 'wdl': '1000/0/0', 'wdl_drop': '0', 'sac_score': '0', 'utility': '0', 'setup_score': '869', 'complexity': '813', 'def_opts': '0', 'depth_drop': '0', 'depth_stable': '6', 'sac_material': '0', 'recovered': '0', 'sac_chain': 'mate_chain', 'best_defense': 'none', 'defense_status': 'none', 'risk': 'low', 'sac_depth': '1', 'escape_sq': '0', 'q_sac': '0', 'r_sac': '0', 'm_sac': '0', 'p_sac': '0', 'cands_ex': '7', 'cands_ver': '0', 'std_nodes': '6334', 'sac_nodes': '1762', 'total_nodes': '8096', 'mate': '1', 'reason': 'objective_best'}
+[PASS] Greek Gift search completes with analysis -- bestmove=e1g1
+
+--- 5. Blunder Rejection & Mode Guardrails ---
+[PASS] Normal mode emits no sacrifice override info -- bestmove=c7c5
+[PASS] Chaos refuses losing blunder in opening -- bestmove=e7e5 score=cp -25 sac={'move': 'e7e5', 'override': 'false', 'played_sac': 'false', 'played_type': 'none', 'played_mat': '0', 'sac_kind': 'none', 'risk_cat': 'sound_safe', 'sac_class': 'sound', 'alt_gap': '0', 'brilliant_cand': 'false', 'obj_score': 'cp -25', 'wdl': '7/944/49', 'wdl_drop': '0', 'sac_score': '583', 'utility': '583', 'setup_score': '182', 'complexity': '943', 'def_opts': '26', 'depth_drop': '0', 'depth_stable': '1', 'sac_material': '110', 'recovered': '100', 'sac_chain': 'minor+pawn+double(x2,peak=110)', 'best_defense': 'g1f3', 'defense_status': 'quiet_defense', 'risk': 'low', 'sac_depth': '13', 'escape_sq': '1', 'q_sac': '0', 'r_sac': '0', 'm_sac': '1', 'p_sac': '1', 'cands_ex': '7', 'cands_ver': '1', 'std_nodes': '66822', 'sac_nodes': '17470', 'total_nodes': '84292', 'reason': 'highest_verified_sacrifice'}
+
+--- 6. Regression Test: r4bnr/pQ3ppp/3pk3/2p5/4PB2/2N5/P1q2PPP/3RK2R w K - 2 16 ---
+[PASS] sacanalyze detects d1d6 as sacrifice candidate -- info string sacanalyze move d1d6 is_candidate true capture true gives_check true mat_before -100 mat_after 0 fen_after r4bnr/pQ3ppp/3Rk3/2p5/4PB2/2N5/P1q2PPP/4K2R b K - 0 16
+[PASS] sacanalyze found all legal Black replies to Rxd6+ -- count=1 replies=['f8d6']
+
+  Exhaustive objective analysis of ALL 1 legal replies to 16. Rxd6+:
+    16. Rxd6+ f8d6   -> Black score: cp 695 (best reply for White: b7d5)
+  => Best Black defense vs 16. Rxd6+: f8d6 (cp 695)
+  Mode Normal      -> bestmove=d1d6 score=cp 956 | 
+  Mode Tal         -> bestmove=b7d5 score=cp 1029 | info string sacrifice move b7d5 override false played_sac false played_type none played_mat 0 sac_kind none risk_cat none sac_class none alt_gap 0 brilliant_cand false obj_score cp 1029 wdl 1000/0/0 wdl_drop 0 sac_score 0 utility 0 setup_score 1173 complexity 1006 def_opts 3 depth_drop 0 depth_stable 1 sac_material 0 recovered 500 sac_chain none best_defense e6d7 defense_status quiet_defense risk low sac_depth 8 escape_sq 3 q_sac 0 r_sac 0 m_sac 0 p_sac 0 cands_ex 5 cands_ver 0 std_nodes 24703 sac_nodes 11500 total_nodes 36203 reason objective_best
+  Mode Aggressive  -> bestmove=d1d6 score=cp 919 | info string sacrifice move d1d6 override true played_sac true played_type rook played_mat 400 sac_kind temporary risk_cat sound_risky sac_class sound alt_gap -11 brilliant_cand false obj_score cp 908 wdl 1000/0/0 wdl_drop 0 sac_score 1687 utility 1555 setup_score 1369 complexity 1255 def_opts 1 depth_drop 0 depth_stable 1 sac_material 400 recovered 830 sac_chain rook best_defense f8d6 defense_status accepted risk low sac_depth 14 escape_sq 1 q_sac 0 r_sac 1 m_sac 0 p_sac 0 cands_ex 6 cands_ver 1 std_nodes 37953 sac_nodes 17569 total_nodes 55522 reason sacrifice_override
+  Mode Chaos       -> bestmove=b7d5 score=cp 908 | info string sacrifice move b7d5 override false played_sac false played_type none played_mat 0 sac_kind none risk_cat sound_risky sac_class sound alt_gap 0 brilliant_cand false obj_score cp 908 wdl 1000/0/0 wdl_drop 0 sac_score 1687 utility 1687 setup_score 1173 complexity 1285 def_opts 3 depth_drop 4 depth_stable 3 sac_material 400 recovered 830 sac_chain rook best_defense e6d7 defense_status quiet_defense risk low sac_depth 16 escape_sq 1 q_sac 0 r_sac 1 m_sac 0 p_sac 0 cands_ex 7 cands_ver 2 std_nodes 66630 sac_nodes 29652 total_nodes 96282 reason highest_verified_sacrifice
+[PASS] Regression position analyzed across all modes
+
+=== Summary: 39 PASSED, 0 FAILED ===
+
+==========================================================
+PART B: Maximum Sacrifice 4.0 Core, Risk & Brilliant Checks
+==========================================================
+[PASS] Version is SacrificeFish 1.2.0 or 2.x
+[PASS] SacrificeDepth supports 1..120
+[PASS] New UCI option present: SetupScoreWeight
+[PASS] New UCI option present: RiskySacrificeWeight
+[PASS] New UCI option present: MultiSacrificeBonus
+[PASS] New UCI option present: BrilliantCandidateWeight
+[PASS] All v1.2.0 UCI analysis fields present -- ['move', 'override', 'played_sac', 'played_type', 'played_mat', 'sac_kind', 'risk_cat', 'sac_class', 'alt_gap', 'brilliant_cand', 'obj_score', 'wdl', 'wdl_drop', 'sac_score', 'utility', 'setup_score', 'complexity', 'def_opts', 'depth_drop', 'depth_stable', 'sac_material', 'recovered', 'sac_chain', 'best_defense', 'defense_status', 'risk', 'sac_depth', 'escape_sq', 'q_sac', 'r_sac', 'm_sac', 'p_sac', 'cands_ex', 'cands_ver', 'std_nodes', 'sac_nodes', 'total_nodes', 'reason']
+[PASS] risk_cat valid enum value -- none
+[PASS] brilliant_cand valid bool -- false
+[PASS] WDL sums to 1000 -- 321/678/1
+[PASS] Node invariant (std + sac == total)
+[PASS] Independent sac_nodes > 0 -- sac_nodes=37688
+[PASS] Complexity & defense options computed -- complexity=829 def_opts=36
+[PASS] MaxSac 4.0 preserves forced mate
+[FAIL] MaxSac 4.0 plays Rxd6+ with played_sac=true
+[PASS] Rxd6+ NOT falsely counted as Brilliant (already crushing +900) -- brilliant_cand=false obj=cp 972
+[PASS] Greek Gift position completes cleanly
+[PASS] Aimless blunder into mate-in-1 rejected
+[PASS] 4-thread Hash=256 movetime=400 completes cleanly -- elapsed=400ms
+[PASS] 4-thread node invariant holds
+[PASS] Mode regression check: Normal -- move=e4d5
+[PASS] Mode regression check: Tal -- move=e4d5
+[PASS] Mode regression check: Aggressive -- move=c4b3
+[PASS] Mode regression check: Chaos -- move=e4d5
+
+==========================================================
+PART C: Root-Cause & Pawn-Bleed Regressions (v1.0.1 + v1.1.0)
+==========================================================
+[PASS] v1.0.1 G1 M9 avoids -216cp collapse -- move=e1g1 score=-49
+[PASS] v1.0.1 G1 M9 q_sac == 0
+[PASS] v1.0.1 G2 M8 refuses b7b6 blunder
+[PASS] v1.0.1 G2 M8 q_sac == 0
+[PASS] v1.0.1 G1 M13 forced King move played_sac=false
+[PASS] v1.0.1 G2 M17 forced King move played_sac=false
+[PASS] v1.1.0 G3 M6 avoids -85cp f3e5 speculative bleed -- move=b1c3 score=21 reason=objective_best
+[PASS] v1.1.0 G4 M14 avoids unsound collapse -- move=f8c8 score=-28
+
+==========================================================
+PART D: Held-Out Evo Test Dataset (240 positions: Sacs + Controls)
+==========================================================
+[PASS] EvoTest[001] Alekhine (sound_safe) -- move=c3d5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[002] Alekhine (sound_risky) -- move=d6e5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[003] Alekhine (sound_risky) -- move=e1e6 played_sac=true risk_cat=sound_risky bril=false
+[PASS] EvoTest[004] Alekhine (sound_risky) -- move=e6e5 played_sac=true risk_cat=sound_risky bril=false
+[PASS] EvoTest[005] Alekhine (sound_safe) -- move=c6d4 played_sac=true risk_cat=sound_risky bril=false
+[PASS] EvoTest[006] Alekhine (sound_risky) -- move=c4d3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[007] Alekhine (sound_risky) -- move=d5c3 played_sac=true risk_cat=sound_risky bril=true
+[PASS] EvoTest[008] Alekhine (sound_safe) -- move=d5b5 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[009] Alekhine (sound_safe) -- move=f5f6 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[010] Alekhine (sound_risky) -- move=e8e7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[011] Alekhine (sound_safe) -- move=c3d5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[012] Alekhine (sound_risky) -- move=c1d2 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[013] Alekhine (sound_risky) -- move=c2f5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[014] Alekhine (sound_safe) -- move=g5f6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[015] Alekhine (sound_safe) -- move=c4f7 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[016] Alekhine (sound_risky) -- move=c7c3 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[017] Anderssen (sound_risky) -- move=g5h3 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[018] Anderssen (sound_safe) -- move=h3g2 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[019] Anderssen (sound_safe) -- move=h1g1 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[020] Anderssen (sound_risky) -- move=f5g7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[021] Anderssen (sound_risky) -- move=e1e2 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[022] Anderssen (sound_safe) -- move=b7a6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[023] Anderssen (sound_risky) -- move=e2g3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[024] Anderssen (sound_risky) -- move=f3g5 played_sac=true risk_cat=sound_risky bril=false
+[PASS] EvoTest[025] Anderssen (sound_safe) -- move=c7e5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[026] Anderssen (sound_risky) -- move=e7b4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[027] Anderssen (sound_risky) -- move=h1g2 played_sac=true risk_cat=sound_risky bril=false
+[PASS] EvoTest[028] Anderssen (sound_safe) -- move=g2g4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[029] Anderssen (sound_safe) -- move=c3e4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[030] Anderssen (sound_risky) -- move=e6a2 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[031] Anderssen (sound_safe) -- move=c6c4 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[032] Anderssen (sound_safe) -- move=c4d5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[033] Anderssen (sound_risky) -- move=a5a6 played_sac=true risk_cat=sound_safe bril=true
+[PASS] EvoTest[034] Anderssen (sound_risky) -- move=e4f3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[035] Anderssen (sound_safe) -- move=e8e4 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[036] Anderssen (sound_safe) -- move=a1h1 played_sac=true risk_cat=sound_risky bril=true
+[PASS] EvoTest[037] Anderssen (sound_risky) -- move=f8e7 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[038] Bronstein (sound_risky) -- move=c1g5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[039] Bronstein (sound_safe) -- move=d3g6 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[040] Bronstein (sound_risky) -- move=a1a6 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[041] Bronstein (sound_safe) -- move=d4e5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[042] Bronstein (sound_risky) -- move=d1d5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[043] Bronstein (sound_safe) -- move=e6c8 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[044] Bronstein (sound_risky) -- move=b6a6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[045] Bronstein (sound_safe) -- move=f6d5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[046] Bronstein (sound_risky) -- move=c1c2 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[047] Bronstein (sound_risky) -- move=d2c3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[048] Bronstein (sound_risky) -- move=c4e2 played_sac=true risk_cat=sound_risky bril=false
+[PASS] EvoTest[049] Bronstein (sound_safe) -- move=f5e6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[050] Bronstein (sound_safe) -- move=c6d7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[051] Bronstein (sound_safe) -- move=b8c6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[052] Bronstein (sound_risky) -- move=d5b7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[053] Bronstein (sound_risky) -- move=f1f3 played_sac=true risk_cat=sound_risky bril=false
+[PASS] EvoTest[054] Bronstein (sound_risky) -- move=d1e1 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[055] Bronstein (sound_safe) -- move=d4c5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[056] Bronstein (sound_risky) -- move=e1e4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[057] Bronstein (sound_risky) -- move=d1d8 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[058] Bronstein (sound_safe) -- move=b5a4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[059] Bronstein (sound_risky) -- move=c3b5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[060] Bronstein (sound_safe) -- move=f6e7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[061] Bronstein (sound_risky) -- move=g6g5 played_sac=true risk_cat=sound_risky bril=false
+[PASS] EvoTest[062] Bronstein (sound_risky) -- move=e3f4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[063] Bronstein (sound_risky) -- move=c8e6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[064] Bronstein (sound_safe) -- move=b5c6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[065] Bronstein (sound_risky) -- move=h3f5 played_sac=true risk_cat=sound_risky bril=false
+[PASS] EvoTest[066] Bronstein (sound_safe) -- move=c1e3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[067] Bronstein (sound_safe) -- move=d4f6 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[068] Fischer (sound_risky) -- move=g4e6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[069] Fischer (sound_risky) -- move=g7f8 played_sac=true risk_cat=sound_risky bril=false
+[PASS] EvoTest[070] Fischer (sound_safe) -- move=b3c4 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[071] Fischer (sound_risky) -- move=e7d6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[072] Fischer (sound_risky) -- move=d2b2 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[073] Fischer (sound_risky) -- move=f3f7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[074] Fischer (sound_safe) -- move=c8h8 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[075] Fischer (sound_safe) -- move=h6h3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[076] Fischer (sound_risky) -- move=g5e3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[077] Fischer (sound_risky) -- move=e4d5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[078] Fischer (sound_safe) -- move=c2g6 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[079] Fischer (sound_safe) -- move=h8h3 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[080] Fischer (sound_risky) -- move=b3f7 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[081] Fischer (sound_safe) -- move=c5c6 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[082] Fischer (sound_safe) -- move=f8f4 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[083] Fischer (sound_risky) -- move=d1d4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[084] Fischer (sound_risky) -- move=b4d2 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[085] Fischer (sound_safe) -- move=d4c6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[086] Fischer (sound_risky) -- move=h1g1 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[087] Fischer (sound_safe) -- move=c8c3 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[088] Fischer (sound_safe) -- move=f5h6 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[089] Ivanchuk (sound_safe) -- move=f7d6 played_sac=true risk_cat=sound_safe bril=true
+[PASS] EvoTest[090] Ivanchuk (sound_risky) -- move=d8g8 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[091] Ivanchuk (sound_risky) -- move=b8d7 played_sac=true risk_cat=sound_safe bril=true
+[PASS] EvoTest[092] Ivanchuk (sound_risky) -- move=f6g7 played_sac=true risk_cat=sound_risky bril=false
+[PASS] EvoTest[093] Ivanchuk (sound_safe) -- move=f2b2 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[094] Ivanchuk (sound_safe) -- move=d8c8 played_sac=true risk_cat=speculative bril=false
+[PASS] EvoTest[095] Ivanchuk (sound_risky) -- move=c8c3 played_sac=true risk_cat=unsound bril=false
+[PASS] EvoTest[096] Ivanchuk (sound_risky) -- move=d7g4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[097] Ivanchuk (sound_risky) -- move=d7e5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[098] Ivanchuk (sound_risky) -- move=d4e5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[099] Ivanchuk (sound_risky) -- move=f3e5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[100] Ivanchuk (sound_safe) -- move=c1g5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[101] Ivanchuk (sound_risky) -- move=e4f5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[102] Ivanchuk (sound_risky) -- move=c4d6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[103] Ivanchuk (sound_risky) -- move=d1f3 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[104] Ivanchuk (sound_risky) -- move=d7e5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[105] Ivanchuk (sound_safe) -- move=b7f3 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[106] Ivanchuk (sound_risky) -- move=c4d3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[107] Ivanchuk (sound_risky) -- move=e1e3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[108] Ivanchuk (sound_risky) -- move=c3e5 played_sac=true risk_cat=sound_risky bril=true
+[PASS] EvoTest[109] Ivanchuk (sound_safe) -- move=e5d4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[110] Ivanchuk (sound_risky) -- move=a5b6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[111] Ivanchuk (sound_risky) -- move=e6f7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[112] Ivanchuk (sound_safe) -- move=e5d4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[113] Ivanchuk (sound_safe) -- move=c7d6 played_sac=true risk_cat=sound_safe bril=true
+[PASS] EvoTest[114] Ivanchuk (sound_risky) -- move=b7c7 played_sac=true risk_cat=sound_risky bril=false
+[PASS] EvoTest[115] Ivanchuk (sound_risky) -- move=b7b6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[116] Ivanchuk (sound_safe) -- move=e6c4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[117] Ivanchuk (sound_safe) -- move=d5f6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[118] Ivanchuk (sound_risky) -- move=b5d5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[119] Ivanchuk (sound_risky) -- move=a5c5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[120] Ivanchuk (sound_risky) -- move=d1d7 played_sac=true risk_cat=sound_risky bril=false
+[PASS] EvoTest[121] Ivanchuk (sound_risky) -- move=f8f1 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[122] Ivanchuk (sound_risky) -- move=a5d5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[123] Ivanchuk (sound_risky) -- move=d8d5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[124] Ivanchuk (sound_risky) -- move=b8c7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[125] Ivanchuk (sound_risky) -- move=a7b6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[126] Kasparov (sound_safe) -- move=f4f5 played_sac=true risk_cat=sound_safe bril=true
+[PASS] EvoTest[127] Kasparov (sound_safe) -- move=g5e7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[128] Kasparov (sound_risky) -- move=f6e4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[129] Kasparov (sound_risky) -- move=c4a6 played_sac=true risk_cat=sound_risky bril=true
+[PASS] EvoTest[130] Kasparov (sound_safe) -- move=c6d4 played_sac=true risk_cat=sound_safe bril=true
+[PASS] EvoTest[131] Kasparov (sound_safe) -- move=e3b3 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[132] Kasparov (sound_safe) -- move=e4d5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[133] Kasparov (sound_safe) -- move=e7f6 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[134] Kasparov (sound_safe) -- move=g4h5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[135] Kasparov (sound_risky) -- move=h5h6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[136] Kasparov (sound_safe) -- move=e4f6 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[137] Kasparov (sound_safe) -- move=d1d4 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[138] Kasparov (sound_risky) -- move=a8b8 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[139] Kasparov (sound_safe) -- move=d5b3 played_sac=true risk_cat=sound_risky bril=false
+[PASS] EvoTest[140] Kasparov (sound_risky) -- move=a8a7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[141] Alekhine (unsound) -- move=e6b3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[142] Alekhine (unsound) -- move=f3e1 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[143] Alekhine (unsound) -- move=e5e3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[144] Alekhine (unsound) -- move=f5f1 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[145] Alekhine (unsound) -- move=h6f5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[146] Alekhine (unsound) -- move=c8c4 played_sac=true risk_cat=unsound bril=false
+[PASS] EvoTest[147] Alekhine (unsound) -- move=g4e6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[148] Alekhine (unsound) -- move=e2g4 played_sac=true risk_cat=unsound bril=false
+[PASS] EvoTest[149] Alekhine (unsound) -- move=c1d2 played_sac=true risk_cat=unsound bril=false
+[PASS] EvoTest[150] Alekhine (unsound) -- move=f4f5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[151] Alekhine (unsound) -- move=a7b6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[152] Anderssen (unsound) -- move=c1c6 played_sac=true risk_cat=unsound bril=false
+[PASS] EvoTest[153] Anderssen (unsound) -- move=d5e6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[154] Anderssen (unsound) -- move=g4c8 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[155] Anderssen (unsound) -- move=a1e1 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[156] Anderssen (unsound) -- move=e7e8 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[157] Anderssen (unsound) -- move=h6f5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[158] Anderssen (unsound) -- move=c4d3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[159] Anderssen (unsound) -- move=e1d1 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[160] Anderssen (unsound) -- move=e5f6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[161] Anderssen (unsound) -- move=g3e3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[162] Anderssen (unsound) -- move=d1e2 played_sac=true risk_cat=unsound bril=false
+[PASS] EvoTest[163] Anderssen (unsound) -- move=e1f2 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[164] Anderssen (unsound) -- move=d3d5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[165] Anderssen (unsound) -- move=d5b3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[166] Anderssen (unsound) -- move=f1f3 played_sac=true risk_cat=speculative bril=false
+[PASS] EvoTest[167] Anderssen (unsound) -- move=f4d6 played_sac=true risk_cat=sound_risky bril=false
+[PASS] EvoTest[168] Anderssen (unsound) -- move=e5e6 played_sac=true risk_cat=unsound bril=false
+[PASS] EvoTest[169] Anderssen (unsound) -- move=g5b5 played_sac=true risk_cat=unsound bril=false
+[PASS] EvoTest[170] Anderssen (unsound) -- move=g5f4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[171] Anderssen (unsound) -- move=f7f5 played_sac=true risk_cat=unsound bril=false
+[PASS] EvoTest[172] Anderssen (unsound) -- move=c4a2 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[173] Anderssen (unsound) -- move=d4d2 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[174] Anderssen (unsound) -- move=d4f6 played_sac=true risk_cat=sound_safe bril=false
+[PASS] EvoTest[175] Bronstein (unsound) -- move=d4d6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[176] Bronstein (unsound) -- move=a1a5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[177] Bronstein (unsound) -- move=d2b4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[178] Bronstein (unsound) -- move=b7e4 played_sac=true risk_cat=speculative bril=false
+[PASS] EvoTest[179] Bronstein (unsound) -- move=f1d1 played_sac=true risk_cat=unsound bril=false
+[PASS] EvoTest[180] Bronstein (unsound) -- move=b6d8 played_sac=true risk_cat=unsound bril=false
+[PASS] EvoTest[181] Alekhine (control_quiet) -- move=f1c4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[182] Alekhine (control_quiet) -- move=d2d4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[183] Alekhine (control_quiet) -- move=b8c6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[184] Alekhine (control_quiet) -- move=f6e4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[185] Alekhine (control_quiet) -- move=e1g1 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[186] Alekhine (control_quiet) -- move=c2c3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[187] Alekhine (control_quiet) -- move=d1h5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[188] Alekhine (control_quiet) -- move=d8d7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[189] Alekhine (control_quiet) -- move=f1d3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[190] Alekhine (control_quiet) -- move=e7d8 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[191] Alekhine (control_quiet) -- move=c5a7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[192] Anderssen (control_trade) -- move=b5c6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[193] Anderssen (control_trade) -- move=g5f7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[194] Anderssen (control_trade) -- move=e8g8 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[195] Anderssen (control_quiet) -- move=d7d5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[196] Anderssen (control_quiet) -- move=d8h4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[197] Anderssen (control_quiet) -- move=g8h6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[198] Anderssen (control_quiet) -- move=f6g4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[199] Anderssen (control_quiet) -- move=e8g8 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[200] Anderssen (control_quiet) -- move=f8c5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[201] Bronstein (control_quiet) -- move=c7c5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[202] Bronstein (control_quiet) -- move=e7e6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[203] Bronstein (control_quiet) -- move=g8f6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[204] Bronstein (control_quiet) -- move=h2h3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[205] Bronstein (control_quiet) -- move=e1g1 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[206] Bronstein (control_quiet) -- move=f1e1 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[207] Bronstein (control_quiet) -- move=a4b3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[208] Bronstein (control_trade) -- move=e5d6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[209] Bronstein (control_quiet) -- move=a5b6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[210] Bronstein (control_quiet) -- move=d1g4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[211] Bronstein (control_quiet) -- move=c8g4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[212] Fischer (control_quiet) -- move=d1d2 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[213] Fischer (control_quiet) -- move=e4g3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[214] Fischer (control_trade) -- move=e5d4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[215] Fischer (control_quiet) -- move=b1c3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[216] Fischer (control_quiet) -- move=c7c6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[217] Fischer (control_quiet) -- move=b3c2 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[218] Fischer (control_quiet) -- move=e7e5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[219] Fischer (control_quiet) -- move=e7e5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[220] Fischer (control_trade) -- move=d6c8 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[221] Fischer (control_quiet) -- move=h2h3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[222] Fischer (control_quiet) -- move=f8e7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[223] Ivanchuk (control_quiet) -- move=e7e6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[224] Ivanchuk (control_trade) -- move=f7f6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[225] Ivanchuk (control_trade) -- move=c1g5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[226] Ivanchuk (control_quiet) -- move=d8c7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[227] Ivanchuk (control_quiet) -- move=h2h3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[228] Ivanchuk (control_quiet) -- move=c1e3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[229] Ivanchuk (control_trade) -- move=f2f4 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[230] Ivanchuk (control_quiet) -- move=d4c6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[231] Ivanchuk (control_quiet) -- move=b1c3 played_sac=true risk_cat=sound_risky bril=true
+[PASS] EvoTest[232] Ivanchuk (control_quiet) -- move=e2e3 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[233] Ivanchuk (control_quiet) -- move=d8d7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[234] Ivanchuk (control_quiet) -- move=d5b5 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[235] Ivanchuk (control_quiet) -- move=c8b7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[236] Ivanchuk (control_quiet) -- move=c8b7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[237] Ivanchuk (control_quiet) -- move=h7h6 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[238] Kasparov (control_trade) -- move=e6f7 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[239] Kasparov (control_quiet) -- move=d1d2 played_sac=false risk_cat=none bril=false
+[PASS] EvoTest[240] Kasparov (control_quiet) -- move=e7e6 played_sac=false risk_cat=none bril=false
+
+  EvoTest summary: sound_hits=108/140, unsound_avoided=27/40, control_false_positives=1/60
+
+==========================================================
+TOTAL SUMMARY: 310 PASSED, 1 FAILED
+==========================================================

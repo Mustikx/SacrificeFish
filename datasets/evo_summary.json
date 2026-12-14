@@ -1,0 +1,41 @@
+{
+  "total": 2997,
+  "sacrifices": 2410,
+  "controls": 587,
+  "train_count": 1757,
+  "dev_count": 601,
+  "test_count": 639,
+  "by_quality": {
+    "unsound": 578,
+    "sound_risky": 817,
+    "sound_safe": 733,
+    "speculative": 282,
+    "control_quiet": 490,
+    "control_trade": 97
+  },
+  "by_type": {
+    "rook": 588,
+    "minor": 1154,
+    "queen": 453,
+    "exchange": 215,
+    "control_quiet": 490,
+    "control_trade": 97
+  },
+  "by_master": {
+    "Alekhine": 230,
+    "Anderssen": 230,
+    "Bronstein": 230,
+    "Fischer": 230,
+    "Ivanchuk": 230,
+    "Kasparov": 230,
+    "Keres": 230,
+    "Morphy": 230,
+    "PolgarJ": 230,
+    "Shirov": 230,
+    "Spassky": 230,
+    "Tal": 230,
+    "Topalov": 230,
+    "Nezhmetdinov": 7
+  },
+  "verifier": "Stockfish 19 (unmodified, nn-1a298aa575a0.nnue)"
+}

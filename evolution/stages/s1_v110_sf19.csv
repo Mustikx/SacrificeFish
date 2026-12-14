@@ -1,0 +1,5 @@
+game_num,event,opening,white,black,sac_color,result,sac_outcome,termination,tc,moves_count,played_sacs,q_sacs,r_sacs,m_sacs,p_sacs,multi_sacs,accepted,declined,sound_safe,sound_risky,speculative,unsound,brilliant_cands,sac_avg_nps,sac_max_nps,sac_avg_depth,sac_total_nodes,ram_pct,temp_c
+1,SacrificeFish Evolution (s1_v110_sf19),Italian Giuoco Piano,SacrificeFish 1.1.0,Stockfish 19,White,0-1,loss,mate_adjudicated,15.0+0.3,77,6,0,0,0,6,3,4,2,2,1,1,2,0,1967917,6306723,23.51,52015969,72.5,
+2,SacrificeFish Evolution (s1_v110_sf19),Italian Giuoco Piano,Stockfish 19,SacrificeFish 1.1.0,Black,1-0,loss,mate_adjudicated,15.0+0.3,53,8,0,0,3,5,4,6,1,0,1,4,3,0,2085625,5278456,23.08,45122586,71.7,
+3,SacrificeFish Evolution (s1_v110_sf19),Ruy Lopez Morphy,SacrificeFish 1.1.0,Stockfish 19,White,0-1,loss,mate_adjudicated,15.0+0.3,64,6,0,0,3,3,1,5,1,2,0,2,2,1,2639479,6383468,27.89,59332570,73.9,
+4,SacrificeFish Evolution (s1_v110_sf19),Ruy Lopez Morphy,Stockfish 19,SacrificeFish 1.1.0,Black,1-0,loss,mate_adjudicated,15.0+0.3,72,6,0,1,1,4,0,6,0,0,1,0,5,0,1920091,6730500,21.29,50324418,73.3,

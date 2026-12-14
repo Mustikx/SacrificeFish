@@ -1,0 +1,27 @@
+{
+  "total_positions": 670,
+  "train_count": 402,
+  "dev_count": 134,
+  "val_count": 134,
+  "by_quality": {
+    "unsound": 114,
+    "sound": 466,
+    "speculative": 90
+  },
+  "by_type": {
+    "rook": 153,
+    "minor": 334,
+    "queen": 123,
+    "exchange": 60
+  },
+  "by_master": {
+    "Alekhine": 95,
+    "Anderssen": 95,
+    "Fischer": 95,
+    "Kasparov": 95,
+    "Morphy": 95,
+    "Shirov": 95,
+    "Tal": 95,
+    "Nezhmetdinov": 5
+  }
+}

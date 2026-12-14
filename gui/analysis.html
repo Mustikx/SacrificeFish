@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SacrificeFish — Analiz</title>
+<style>
+  body{margin:0;padding:16px;font:14px system-ui,sans-serif;background:#161a20;color:#e8e8e8}
+  h1{font-size:20px} h2{font-size:15px;margin:18px 0 8px}
+  a{color:#8cc4ff} .wrap{display:flex;gap:20px;flex-wrap:wrap}
+  .col{flex:1 1 360px;min-width:320px}
+  textarea,input,select,button{background:#222833;color:inherit;border:1px solid #3a4352;border-radius:6px;padding:6px}
+  textarea{width:100%;box-sizing:border-box;min-height:90px} button{cursor:pointer}
+  .board{display:grid;grid-template-columns:repeat(8,44px);width:352px}
+  .sq{height:44px;display:flex;align-items:center;justify-content:center;font-size:32px}
+  .l{background:#e9d8b4;color:#111}.d{background:#a87f59;color:#111}
+  .evalbar{width:352px;height:12px;background:#111;border-radius:6px;overflow:hidden;margin:8px 0}
+  .evalbar div{height:100%;background:#eee;width:50%}
+  table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid #2d3441;padding:4px 6px;text-align:left}
+  tr.click{cursor:pointer} .unsound{color:#ff7a7a} .sound,.forced{color:#8fe08f} .bril{color:#4fd1c5;font-weight:700}
+  .muted{color:#98a2b3} .row{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:6px 0}
+</style>
+</head>
+<body>
+<h1>SacrificeFish — Analiz <a href="/">← Oyun ekranı</a></h1>
+<div class="wrap">
+  <div class="col">
+    <div id="board" class="board"></div>
+    <div class="evalbar"><div id="eval"></div></div>
+    <div class="row">
+      <button id="flip">⇅ Çevir</button><button id="prev">◀</button><button id="next">▶</button>
+      <span id="ply" class="muted"></span>
+    </div>
+    <div class="row"><input id="fen" style="flex:1" aria-label="FEN"><button id="loadFen">FEN yükle</button>
+      <button id="copyFen">Kopyala</button></div>
+    <textarea id="pgn" placeholder="PGN yapıştırın" aria-label="PGN"></textarea>
+    <div class="row"><button id="loadPgn">PGN içe aktar</button><input type="file" id="pgnFile" accept=".pgn,.txt">
+      <button id="dlPgn">PGN indir</button></div>
+  </div>
+  <div class="col">
+    <div class="row">
+      <label>Mod <select id="mode"><option>Analysis</option><option>MaximumSacrifice</option><option>Balanced</option>
+        <option>Spectacular</option><option>Experimental</option><option>Normal</option></select></label>
+      <label>Strateji <select id="strategy"><option>Forcing</option><option>Hybrid</option><option>Compensation</option>
+        <option>Adaptive</option><option>WdlRisk</option><option>Dynamic</option><option>Static</option></select></label>
+      <label>Süre (ms) <input id="movetime" type="number" value="2000" min="200" max="20000" style="width:80px"></label>
+      <label>PV <input id="multipv" type="number" value="3" min="1" max="5" style="width:48px"></label>
+    </div>
+    <details><summary>Parametreler (boş = varsayılan)</summary><div id="params" class="row"></div></details>
+    <div class="row"><button id="analyze">🔍 Konumu analiz et</button><button id="report">📊 Oyun raporu (PGN)</button>
+      <span id="status" class="muted"></span></div>
+    <div id="stats" class="muted"></div>
+    <h2>Varyantlar</h2><table id="lines"></table>
+    <h2>Feda adayları</h2><table id="cands"></table>
+    <h2>Oyun raporu</h2><table id="rows"></table>
+    <h2>Turnuva sonuçları ve motor karşılaştırması</h2><table id="matches"></table>
+  </div>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const GLYPH = {p:'♟',n:'♞',b:'♝',r:'♜',q:'♛',k:'♚'};
+const PARAMS = ['SacrificeIntensity','VerifyCandidates','VerifyDepthBonus','VerifyNodePercent','MainSearchPercent',
+  'SoundLossTolerance','RiskyLossTolerance','WdlTolerance','ForcingPriority','CompensationWeight','MaterialLimit'];
+let fen = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1', flipped = false, game = null, ply = 0;
+PARAMS.forEach(p => {
+  const l = document.createElement('label'); l.textContent = p + ' ';
+  const i = document.createElement('input'); i.type = 'number'; i.id = 'p_' + p; i.style.width = '64px';
+  l.appendChild(i); $('params').appendChild(l);
+});
+function draw() {
+  const cells = [];
+  fen.split(' ')[0].split('/').forEach(rank => [...rank].forEach(c => {
+    if (/\d/.test(c)) for (let i = 0; i < +c; i++) cells.push(''); else cells.push(c);
+  }));
+  const order = [...Array(64).keys()]; if (flipped) order.reverse();
+  $('board').replaceChildren(...order.map(i => {
+    const d = document.createElement('div');
+    d.className = 'sq ' + ((Math.floor(i / 8) + i % 8) % 2 ? 'd' : 'l');
+    const c = cells[i];
+    if (c) { d.textContent = GLYPH[c.toLowerCase()]; if (c === c.toUpperCase()) d.style.color = '#fff', d.style.textShadow = '0 0 2px #000'; }
+    return d;
+  }));
+  $('fen').value = fen;
+  $('ply').textContent = game ? `yarım hamle ${ply}/${game.moves.length}` : '';
+}
+function table(el, head, rows) {
+  el.replaceChildren();
+  [head, ...rows.map(r => r.cells)].forEach((cells, i) => {
+    const tr = el.insertRow();
+    cells.forEach(v => { const td = document.createElement(i ? 'td' : 'th'); td.textContent = v ?? ''; tr.appendChild(td); });
+    const r = rows[i - 1];
+    if (r && r.cls) tr.className = r.cls;
+    if (r && r.click) { tr.classList.add('click'); tr.onclick = r.click; }
+  });
+}
+async function post(url, body) {
+  const res = await fetch(url, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)});
+  return res.json();
+}
+function settings() {
+  const options = {};
+  PARAMS.forEach(p => { if ($('p_' + p).value !== '') options[p] = +$('p_' + p).value; });
+  return {mode: $('mode').value, strategy: $('strategy').value, movetime: +$('movetime').value,
+          multipv: +$('multipv').value, options};
+}
+function goto(n) {
+  if (!game) return;
+  ply = Math.max(0, Math.min(game.moves.length, n));
+  fen = ply < game.moves.length ? game.moves[ply].fen_before : game.final_fen;
+  draw();
+}
+async function loadPgn() {
+  const r = await post('/api/import_pgn', {pgn: $('pgn').value});
+  if (!r.ok) { $('status').textContent = r.error; return; }
+  game = r; goto(0); $('status').textContent = `${r.headers.White} – ${r.headers.Black} ${r.result}`;
+}
+$('loadPgn').onclick = loadPgn;
+$('pgnFile').onchange = async e => { $('pgn').value = await e.target.files[0].text(); loadPgn(); };
+$('dlPgn').onclick = () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([$('pgn').value], {type: 'text/plain'})); a.download = 'oyun.pgn'; a.click();
+};
+$('loadFen').onclick = () => { game = null; fen = $('fen').value.trim(); draw(); };
+$('copyFen').onclick = () => navigator.clipboard.writeText(fen);
+$('flip').onclick = () => { flipped = !flipped; draw(); };
+$('prev').onclick = () => goto(ply - 1);
+$('next').onclick = () => goto(ply + 1);
+let busy = false;
+async function run(url, body, done) {
+  if (busy) return;
+  busy = true; $('status').textContent = 'çalışıyor…';
+  try {
+    const r = await post(url, body);
+    $('status').textContent = r.ok ? `bitti (${r.seconds} sn)` : r.error;
+    if (r.ok) done(r);
+  } finally { busy = false; }
+}
+$('analyze').onclick = () => run('/api/analyze', {...settings(), fen: $('fen').value.trim()}, r => {
+  fen = r.fen; draw();
+  const top = r.lines[0];
+  if (top) {
+    const s = top.score, pawns = s.type === 'mate' ? Math.sign(s.value) * 100 : s.value / 100;
+    $('eval').style.width = (100 / (1 + Math.exp(-pawns / 2))) + '%';
+    $('stats').textContent = `derinlik ${top.depth} · node ${top.nodes} · NPS ${top.nps} · en iyi ${r.best_san}`;
+  }
+  table($('lines'), ['#', 'Değerlendirme', 'Varyant'], r.lines.map(l => ({cells: [l.rank, l.score.label, l.pv]})));
+  table($('cands'), ['Hamle', 'Feda', 'Sınıf', 'Skor (hamle sırası)', 'Kayıp', 'Brilliant'],
+    r.candidates.map(c => ({cls: c.brilliant === 'true' ? 'bril' : c.class,
+      cells: [c.san, c.sac === 'true' ? `${c.type} (${c.mat})` : 'yok', c.class, c.score, c.loss,
+              c.brilliant === 'true' ? '!! aday' : '']})));
+});
+$('report').onclick = () => run('/api/report', {...settings(), movetime: 300, pgn: $('pgn').value}, r => {
+  const s = r.stats;
+  $('stats').textContent = `Feda: ${s.sacrifices} · Brilliant adayı: ${s.brilliant} · Hatalı: ${s.unsound} · ${r.note}`;
+  table($('rows'), ['#', 'Hamle', 'Önce', 'Sonra', 'En iyi', 'Feda sınıfı'], r.rows.map((m, i) => {
+    const c = m.candidate || {};
+    return {cls: c.brilliant === 'true' ? 'bril' : c.class, click: async () => { if (!game) await loadPgn(); goto(i + 1); },
+      cells: [m.ply, m.san, m.before, m.after, m.best,
+              c.sac === 'true' ? `${c.class}${c.brilliant === 'true' ? ' !!' : ''}` : '']};
+  }));
+});
+fetch('/api/tournaments').then(r => r.json()).then(r => table($('matches'),
+  ['Motor A', 'Motor B', 'Süre', 'Maç', 'G-B-M', 'Skor %', 'Elo (%95 GA)', 'NPS'],
+  r.matches.map(m => ({cells: [m.a, m.b, m.tc, m.games, m.wdl, m.elo?.score_pct,
+    m.elo ? `${m.elo.elo} [${m.elo.lo95}, ${m.elo.hi95}]` : '', m.nps]}))));
+draw();
+</script>
+</body>
+</html>

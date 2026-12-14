@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SacrificeFish 1.2.0 — Yerel Satranç Arayüzü</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #1e293b;
+    --panel-2: #162032;
+    --border: #334155;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --gold: #f59e0b;
+    --bril: #22d3ee;
+    --danger: #ef4444;
+    --ok: #10b981;
+    --sq-light: #e2e8f0;
+    --sq-dark: #64748b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background: var(--panel-2);
+    border-bottom: 1px solid var(--border);
+  }
+  header h1 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+  }
+  header h1 span { color: var(--accent); }
+  .status-pill {
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #334155;
+    color: var(--text);
+    font-weight: 600;
+  }
+  .status-pill.running { background: #065f46; color: #a7f3d0; }
+  .status-pill.finished { background: #1e3a8a; color: #bfdbfe; }
+  .status-pill.stopped { background: #7f1d1d; color: #fecaca; }
+
+  main {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 16px;
+    display: grid;
+    grid-template-columns: minmax(340px, 600px) 1fr;
+    gap: 18px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    main { grid-template-columns: 1fr; }
+  }
+
+  .board-col {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .player-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .player-bar.thinking {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.35);
+  }
+  .turn-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #475569;
+    display: inline-block;
+    margin-right: 7px;
+  }
+  .player-bar.thinking .turn-dot { background: var(--ok); }
+
+  .board-wrap {
+    display: flex;
+    gap: 10px;
+    align-items: stretch;
+  }
+  .eval-bar {
+    width: 24px;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background: #0b1120;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    flex-shrink: 0;
+  }
+  .eval-white {
+    width: 100%;
+    background: #f8fafc;
+    transition: height 0.25s ease;
+    height: 50%;
+  }
+  .eval-text {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 9px;
+    font-weight: 800;
+    padding: 2px 0;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    color: #0f172a;
+    bottom: 4px;
+    text-shadow: 0 0 3px rgba(255,255,255,0.8);
+  }
+  .board {
+    flex: 1;
+    aspect-ratio: 1 / 1;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+    border: 2px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+    user-select: none;
+    background: var(--sq-dark);
+  }
+  .sq {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+  .sq.light { background: var(--sq-light); }
+  .sq.dark { background: var(--sq-dark); }
+  .sq.last-move::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(250, 204, 21, 0.34);
+    pointer-events: none;
+  }
+  .sq.selected {
+    box-shadow: inset 0 0 0 3px #0284c7;
+    background: rgba(56, 189, 248, 0.45) !important;
+  }
+  .sq.in-check {
+    background: radial-gradient(circle, rgba(239,68,68,0.85) 18%, rgba(239,68,68,0.25) 75%) !important;
+  }
+  .sq svg {
+    width: 84%;
+    height: 84%;
+    position: relative;
+    z-index: 2;
+    pointer-events: none;
+  }
+  .hint-dot {
+    position: absolute;
+    width: 28%;
+    height: 28%;
+    border-radius: 50%;
+    background: rgba(15, 23, 42, 0.38);
+    z-index: 3;
+    pointer-events: none;
+  }
+  .hint-ring {
+    position: absolute;
+    inset: 7%;
+    border-radius: 50%;
+    border: 4px solid rgba(15, 23, 42, 0.45);
+    z-index: 3;
+    pointer-events: none;
+  }
+  .coord-rank, .coord-file {
+    position: absolute;
+    font-size: 10px;
+    font-weight: 700;
+    z-index: 1;
+    pointer-events: none;
+    opacity: 0.72;
+  }
+  .coord-rank { top: 2px; left: 3px; }
+  .coord-file { bottom: 1px; right: 3px; }
+  .sq.light .coord-rank, .sq.light .coord-file { color: #334155; }
+  .sq.dark .coord-rank, .sq.dark .coord-file { color: #e2e8f0; }
+
+  .sq-badge {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    z-index: 5;
+    font-size: 10px;
+    font-weight: 900;
+    padding: 1px 4px;
+    border-radius: 999px;
+    line-height: 1.2;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.45);
+    pointer-events: none;
+  }
+  .sq-badge.bril { background: #0891b2; color: #ecfeff; }
+  .sq-badge.sac { background: #d97706; color: #fffbeb; }
+
+  .term-banner {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 13px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .term-banner strong { color: var(--text); }
+
+  .side-col {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+  }
+  .card h2 {
+    margin: 0 0 10px 0;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--muted);
+  }
+
+  .telemetry-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+  }
+  @media (max-width: 600px) {
+    .telemetry-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  .metric {
+    background: var(--panel-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 10px;
+  }
+  .metric .label { font-size: 11px; color: var(--muted); }
+  .metric .val { font-size: 16px; font-weight: 700; margin-top: 2px; font-variant-numeric: tabular-nums; }
+  .metric .val.bril { color: var(--bril); }
+  .metric .val.gold { color: var(--gold); }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px 12px;
+  }
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .field.full { grid-column: 1 / -1; }
+  .field label { font-size: 12px; color: var(--muted); }
+  select, input[type="number"] {
+    width: 100%;
+    padding: 7px 9px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: var(--panel-2);
+    color: var(--text);
+    font-size: 13px;
+  }
+  .row-inline { display: flex; gap: 6px; align-items: center; }
+  .preset-btns { display: flex; gap: 4px; margin-top: 2px; }
+  .preset-btns button {
+    flex: 1;
+    padding: 3px 6px;
+    font-size: 11px;
+    background: #334155;
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .preset-btns button:hover { background: #475569; }
+  input[type="range"] { width: 100%; accent-color: var(--accent); }
+
+  .btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+  }
+  button.btn {
+    padding: 8px 12px;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    background: #334155;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.15s, background 0.15s;
+  }
+  button.btn:hover { background: #475569; }
+  button.btn.primary { background: #0284c7; border-color: #0369a1; }
+  button.btn.primary:hover { background: #0369a1; }
+  button.btn.danger { background: #b91c1c; border-color: #991b1b; }
+  button.btn.danger:hover { background: #991b1b; }
+  button.btn.small { padding: 5px 9px; font-size: 12px; }
+
+  .feed {
+    max-height: 170px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .feed-item {
+    background: var(--panel-2);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--gold);
+    border-radius: 6px;
+    padding: 6px 9px;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .feed-item.bril { border-left-color: var(--bril); background: rgba(8, 145, 178, 0.12); }
+  .tag {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 999px;
+    background: #334155;
+    color: var(--text);
+    white-space: nowrap;
+  }
+  .tag.bril { background: #0891b2; color: #ecfeff; }
+  .tag.safe { background: #065f46; color: #a7f3d0; }
+  .tag.risky { background: #92400e; color: #fde68a; }
+  .tag.spec { background: #4c1d95; color: #ddd6fe; }
+  .tag.unsound { background: #7f1d1d; color: #fecaca; }
+
+  .moves-list {
+    max-height: 190px;
+    overflow-y: auto;
+    display: grid;
+    grid-template-columns: 36px 1fr 1fr;
+    gap: 2px 6px;
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
+  }
+  .move-num { color: var(--muted); padding: 3px 2px; text-align: right; }
+  .move-cell {
+    padding: 3px 6px;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .move-cell:hover { background: #334155; }
+  .move-cell.active { background: #0284c7; color: #fff; font-weight: 700; }
+  .move-cell .m-mark { font-size: 11px; font-weight: 900; margin-left: 4px; }
+  .m-mark.bril { color: var(--bril); }
+  .m-mark.sac { color: var(--gold); }
+  .muted { color: var(--muted); font-size: 12px; }
+
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(2, 6, 23, 0.72);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 50;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    text-align: center;
+  }
+  .modal h3 { margin: 0 0 12px 0; font-size: 15px; }
+  .promo-btns { display: flex; gap: 10px; }
+  .promo-btns button {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--panel-2);
+    color: var(--text);
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .promo-btns button:hover { background: #334155; }
+  .toast {
+    position: fixed;
+    bottom: 18px;
+    right: 18px;
+    background: #0f172a;
+    border: 1px solid var(--accent);
+    color: var(--text);
+    padding: 9px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s;
+    z-index: 60;
+  }
+  .toast.show { opacity: 1; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1><span>SacrificeFish</span> 2.0 beta2 — Yerel Satranç Arayüzü <a href="/analysis" style="font-size:14px;margin-left:12px">Analiz, feda adayları, turnuvalar →</a></h1>
+  <div id="statusPill" class="status-pill">Hazır</div>
+</header>
+
+<main>
+  <section class="board-col">
+    <div id="topBar" class="player-bar">
+      <div><span class="turn-dot"></span><span id="topName">Siyah</span></div>
+      <span id="topInfo" class="muted"></span>
+    </div>
+
+    <div class="board-wrap">
+      <div class="eval-bar" title="Beyaz bakış açısıyla değerlendirme">
+        <div id="evalWhite" class="eval-white"></div>
+        <div id="evalText" class="eval-text">0.00</div>
+      </div>
+      <div id="board" class="board"></div>
+    </div>
+
+    <div id="bottomBar" class="player-bar">
+      <div><span class="turn-dot"></span><span id="bottomName">Beyaz</span></div>
+      <span id="bottomInfo" class="muted"></span>
+    </div>
+
+    <div class="term-banner">
+      <div><strong>Durum:</strong> <span id="termText">Hazır — Yeni maç başlatabilirsiniz.</span></div>
+      <button id="btnLive" class="btn small" style="display:none;">Canlıya Dön</button>
+    </div>
+  </section>
+
+  <section class="side-col">
+    <div class="card">
+      <h2>Canlı Göstergeler</h2>
+      <div class="telemetry-grid">
+        <div class="metric">
+          <div class="label">Canlı NPS</div>
+          <div id="mNps" class="val">0</div>
+        </div>
+        <div class="metric">
+          <div class="label">Derinlik</div>
+          <div id="mDepth" class="val">0</div>
+        </div>
+        <div class="metric">
+          <div class="label">Değerlendirme</div>
+          <div id="mScore" class="val">0.00</div>
+        </div>
+        <div class="metric">
+          <div class="label">Feda / !!</div>
+          <div class="val"><span id="mSac" class="gold">0</span> / <span id="mBril" class="bril">0</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Maç Ayarları</h2>
+      <div class="form-grid">
+        <div class="field">
+          <label for="selMode">Oyun Türü</label>
+          <select id="selMode">
+            <option value="engine_vs_engine">Motor vs Motor</option>
+            <option value="human_vs_engine">İnsan vs Motor</option>
+          </select>
+        </div>
+        <div class="field">
+          <label id="lblSide" for="selSide">SacrificeFish Tarafı</label>
+          <select id="selSide">
+            <option value="white">Beyaz</option>
+            <option value="black">Siyah</option>
+          </select>
+        </div>
+
+        <div class="field" id="fieldSacEng">
+          <label for="selSacEng">SacrificeFish Sürümü</label>
+          <select id="selSacEng"></select>
+        </div>
+        <div class="field">
+          <label for="selSacMode">SacrificeFish Modu</label>
+          <select id="selSacMode"></select>
+        </div>
+
+        <div class="field full">
+          <label for="selOpponent">Rakip Motor</label>
+          <div class="row-inline">
+            <select id="selOpponent"></select>
+            <button id="btnRandomOpp" class="btn small" type="button" title="Rastgele Stockfish seç">🎲 Rastgele</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="selStrength">Rakip Güç Seviyesi</label>
+          <select id="selStrength"></select>
+        </div>
+        <div class="field">
+          <label for="inpTime">Hamle Başına Süre (sn)</label>
+          <input id="inpTime" type="number" min="0.2" max="30" step="0.1" value="1.0">
+          <div class="preset-btns">
+            <button type="button" data-t="0.5">0.5s</button>
+            <button type="button" data-t="1">1s</button>
+            <button type="button" data-t="2">2s</button>
+            <button type="button" data-t="5">5s</button>
+          </div>
+        </div>
+
+        <div class="field full">
+          <label for="rngThreads">İş Parçacığı (Threads): <strong id="lblThreads">2</strong></label>
+          <input id="rngThreads" type="range" min="1" max="8" step="1" value="2">
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <button id="btnStart" class="btn primary">▶ Başlat</button>
+        <button id="btnStop" class="btn danger">⏹ Durdur</button>
+        <button id="btnRestart" class="btn">🔄 Yeniden Başlat</button>
+        <button id="btnFlip" class="btn">⇅ Tahtayı Çevir</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Canlı Feda &amp; Brilliant (!!) Akışı <span class="muted" style="text-transform:none;font-weight:400;">(motor içi tespit)</span></h2>
+      <div id="sacFeed" class="feed">
+        <div class="muted">Henüz gerçek feda tespit edilmedi.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+        <h2 style="margin:0;">Hamle Listesi</h2>
+        <div style="display:flex;gap:6px;">
+          <button id="btnCopyPgn" class="btn small">📋 PGN Kopyala</button>
+          <button id="btnDlPgn" class="btn small">⬇ PGN İndir</button>
+        </div>
+      </div>
+      <div id="movesList" class="moves-list">
+        <div class="muted" style="grid-column:1/-1;">Hamle yok.</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="promoModal" class="modal-backdrop">
+  <div class="modal">
+    <h3>Terfi Taşı Seçin</h3>
+    <div class="promo-btns">
+      <button data-p="q">Vezir</button>
+      <button data-p="r">Kale</button>
+      <button data-p="b">Fil</button>
+      <button data-p="n">At</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script>
+const PIECE_SVGS = {
+  wK: `<svg viewBox="0 0 45 45"><g fill="none" stroke="#111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22.5 11.63V6M20 8h5"/><path d="M22.5 25s4.5-7.5 3-10.5c0 0-1-2.5-3-2.5s-3 2.5-3 2.5c-1.5 3 3 10.5 3 10.5" fill="#fff"/><path d="M11.5 37c5.5 3.5 15.5 3.5 21 0v-7s9-4.5 6-10.5c-4-6.5-13.5-3.5-16 4V27v-3.5c-3.5-7.5-13-10.5-16-4-3 6 5 10 5 10V37z" fill="#fff"/><path d="M11.5 30c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0"/></g></svg>`,
+  wQ: `<svg viewBox="0 0 45 45"><g fill="#fff" stroke="#111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm16.5-4.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm16.5 4.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM16 9a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm17 0a2 2 0 1 1-4 0 2 2 0 0 1 4 0z"/><path d="M9 26c8.5-1.5 21-1.5 27 0l2-12-7 11V11l-5.5 13.5-3-15-3 15-5.5-14V25L7 14l2 12z"/><path d="M9 26c0 2 1.5 2 2.5 4 1 1.5 1 1 .5 3.5-1.5 1-1.5 2.5-1.5 2.5-1.5 1.5.5 2.5.5 2.5 6.5 1 16.5 1 23 0 0 0 1.5-1 0-2.5 0 0 .5-1.5-1-2.5-.5-2.5-.5-2 .5-3.5 1-2 2.5-2 2.5-4-8.5-1.5-18.5-1.5-27 0z"/><path d="M11.5 30c3.5-1 18.5-1 22 0M12 33.5c6-1 15-1 21 0" fill="none"/></g></svg>`,
+  wR: `<svg viewBox="0 0 45 45"><g fill="#fff" stroke="#111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 39h27v-3H9v3zm3-3v-4h21v4H12zm-1-22V9h4v2h5V9h5v2h5V9h4v5"/><path d="M34 14l-3 3H14l-3-3"/><path d="M31 17v12.5H14V17"/><path d="M31 29.5l1.5 2.5h-20l1.5-2.5"/><path d="M11 14h23" fill="none"/></g></svg>`,
+  wB: `<svg viewBox="0 0 45 45"><g fill="none" stroke="#111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g fill="#fff"><path d="M9 36c3.39-.97 10.11.43 13.5-2 3.39 2.43 10.11 1.03 13.5 2 0 0 1.65.54 3 2-.68.97-1.65.99-3 .5-3.39-.97-10.11.46-13.5-1-3.39 1.46-10.11.03-13.5 1-1.354.49-2.323.47-3-.5 1.354-1.94 3-2 3-2z"/><path d="M15 32c2.5 2.5 12.5 2.5 15 0 .5-1.5 0-2 0-2 0-2.5-2.5-4-2.5-4 5.5-1.5 6-11.5-5-15.5-11 4-10.5 14-5 15.5 0 0-2.5 1.5-2.5 4 0 0-.5.5 0 2z"/><path d="M25 8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0z"/></g><path d="M17.5 26h10M15 30h15m-7.5-14.5v5M20 18h5"/></g></svg>`,
+  wN: `<svg viewBox="0 0 45 45"><g fill="none" stroke="#111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10c10.5 1 16.5 8 16 29H15c0-9 10-6.5 8-21" fill="#fff"/><path d="M24 18c.38 2.91-5.55 7.37-8 9-3 2-2.82 4.34-5 4-1.042-.94 1.41-3.04 0-3-1 0 .19 1.23-1 2-1 0-4.003 1-4-4 0-2 6-12 6-12s1.89-1.9 2-3.5c-.73-.994-.5-2-.5-3 1-1 3 2.5 3 2.5h2s.78-1.992 2.5-3c1 0 1 3 1 3" fill="#fff"/><path d="M9.5 25.5a.5.5 0 1 1-1 0 .5.5 0 1 1 1 0zm5.433-9.75a.5 1.5 30 1 1-.866-.5.5 1.5 30 1 1 .866.5z" fill="#111"/></g></svg>`,
+  wP: `<svg viewBox="0 0 45 45"><path d="M22.5 9c-2.21 0-4 1.79-4 4 0 .89.29 1.71.78 2.38C17.33 16.5 16 18.59 16 21c0 2.03.94 3.84 2.41 5.03-3 1.06-7.41 5.55-7.41 13.47h23c0-7.92-4.41-12.41-7.41-13.47 1.47-1.19 2.41-3 2.41-5.03 0-2.41-1.33-4.5-3.28-5.62.49-.67.78-1.49.78-2.38 0-2.21-1.79-4-4-4z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linecap="round"/></svg>`,
+  bK: `<svg viewBox="0 0 45 45"><g fill="none" stroke="#111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22.5 11.63V6M20 8h5"/><path d="M22.5 25s4.5-7.5 3-10.5c0 0-1-2.5-3-2.5s-3 2.5-3 2.5c-1.5 3 3 10.5 3 10.5" fill="#1e293b"/><path d="M11.5 37c5.5 3.5 15.5 3.5 21 0v-7s9-4.5 6-10.5c-4-6.5-13.5-3.5-16 4V27v-3.5c-3.5-7.5-13-10.5-16-4-3 6 5 10 5 10V37z" fill="#1e293b"/><path d="M11.5 30c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0" stroke="#e2e8f0" stroke-width="1.2"/></g></svg>`,
+  bQ: `<svg viewBox="0 0 45 45"><g fill="#1e293b" stroke="#111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm16.5-4.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm16.5 4.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM16 9a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm17 0a2 2 0 1 1-4 0 2 2 0 0 1 4 0z"/><path d="M9 26c8.5-1.5 21-1.5 27 0l2-12-7 11V11l-5.5 13.5-3-15-3 15-5.5-14V25L7 14l2 12z"/><path d="M9 26c0 2 1.5 2 2.5 4 1 1.5 1 1 .5 3.5-1.5 1-1.5 2.5-1.5 2.5-1.5 1.5.5 2.5.5 2.5 6.5 1 16.5 1 23 0 0 0 1.5-1 0-2.5 0 0 .5-1.5-1-2.5-.5-2.5-.5-2 .5-3.5 1-2 2.5-2 2.5-4-8.5-1.5-18.5-1.5-27 0z"/><path d="M11.5 30c3.5-1 18.5-1 22 0M12 33.5c6-1 15-1 21 0" fill="none" stroke="#e2e8f0" stroke-width="1.2"/></g></svg>`,
+  bR: `<svg viewBox="0 0 45 45"><g fill="#1e293b" stroke="#111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 39h27v-3H9v3zm3-3v-4h21v4H12zm-1-22V9h4v2h5V9h5v2h5V9h4v5"/><path d="M34 14l-3 3H14l-3-3"/><path d="M31 17v12.5H14V17"/><path d="M31 29.5l1.5 2.5h-20l1.5-2.5"/><path d="M11 14h23m-19.5 15.5h16" fill="none" stroke="#e2e8f0" stroke-width="1.2"/></g></svg>`,
+  bB: `<svg viewBox="0 0 45 45"><g fill="none" stroke="#111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g fill="#1e293b"><path d="M9 36c3.39-.97 10.11.43 13.5-2 3.39 2.43 10.11 1.03 13.5 2 0 0 1.65.54 3 2-.68.97-1.65.99-3 .5-3.39-.97-10.11.46-13.5-1-3.39 1.46-10.11.03-13.5 1-1.354.49-2.323.47-3-.5 1.354-1.94 3-2 3-2z"/><path d="M15 32c2.5 2.5 12.5 2.5 15 0 .5-1.5 0-2 0-2 0-2.5-2.5-4-2.5-4 5.5-1.5 6-11.5-5-15.5-11 4-10.5 14-5 15.5 0 0-2.5 1.5-2.5 4 0 0-.5.5 0 2z"/><path d="M25 8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0z"/></g><path d="M17.5 26h10M15 30h15m-7.5-14.5v5M20 18h5" stroke="#e2e8f0" stroke-width="1.2"/></g></svg>`,
+  bN: `<svg viewBox="0 0 45 45"><g fill="none" stroke="#111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10c10.5 1 16.5 8 16 29H15c0-9 10-6.5 8-21" fill="#1e293b"/><path d="M24 18c.38 2.91-5.55 7.37-8 9-3 2-2.82 4.34-5 4-1.042-.94 1.41-3.04 0-3-1 0 .19 1.23-1 2-1 0-4.003 1-4-4 0-2 6-12 6-12s1.89-1.9 2-3.5c-.73-.994-.5-2-.5-3 1-1 3 2.5 3 2.5h2s.78-1.992 2.5-3c1 0 1 3 1 3" fill="#1e293b"/><path d="M9.5 25.5a.5.5 0 1 1-1 0 .5.5 0 1 1 1 0zm5.433-9.75a.5 1.5 30 1 1-.866-.5.5 1.5 30 1 1 .866.5z" fill="#e2e8f0" stroke="#e2e8f0" stroke-width="0.6"/><path d="M24.55 10.4l-.45 1.45.5.15c3.15 1 5.65 2.49 7.9 6.75S35.75 29.06 35.25 39l-.05.5h2.25l.05-.5c.5-10.06-.88-16.85-3.25-21.34-2.37-4.49-5.79-6.64-9.19-7.16l-.51-.1z" fill="#e2e8f0" stroke="none"/></g></svg>`,
+  bP: `<svg viewBox="0 0 45 45"><path d="M22.5 9c-2.21 0-4 1.79-4 4 0 .89.29 1.71.78 2.38C17.33 16.5 16 18.59 16 21c0 2.03.94 3.84 2.41 5.03-3 1.06-7.41 5.55-7.41 13.47h23c0-7.92-4.41-12.41-7.41-13.47 1.47-1.19 2.41-3 2.41-5.03 0-2.41-1.33-4.5-3.28-5.62.49-.67.78-1.49.78-2.38 0-2.21-1.79-4-4-4z" fill="#1e293b" stroke="#111" stroke-width="1.6" stroke-linecap="round"/></svg>`
+};
+
+const FILES = ["a","b","c","d","e","f","g","h"];
+const RANKS = ["8","7","6","5","4","3","2","1"];
+const SAC_TYPE_TR = {
+  queen: "Vezir Fedası",
+  rook: "Kale Fedası",
+  exchange: "Kalite Fedası",
+  minor: "Küçük Taş Fedası",
+  pawn: "Piyon Fedası",
+  none: "Feda"
+};
+const RISK_TR = {
+  sound_safe: { txt: "Sağlam", cls: "safe" },
+  sound_risky: { txt: "Sağlam Riskli", cls: "risky" },
+  speculative: { txt: "Spekülatif", cls: "spec" },
+  unsound: { txt: "Hatalı", cls: "unsound" }
+};
+const STATUS_TR = {
+  idle: "Hazır",
+  running: "Oynanıyor",
+  stopped: "Durduruldu",
+  finished: "Bitti"
+};
+
+let flipped = false;
+let selectedSq = null;
+let pendingPromos = null;
+let viewPly = null; // null = canlı konum
+let lastState = null;
+
+function $(id) { return document.getElementById(id); }
+
+function showToast(msg) {
+  const t = $("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  setTimeout(() => t.classList.remove("show"), 2000);
+}
+
+function fmtNps(n) {
+  return Number(n || 0).toLocaleString("tr-TR");
+}
+
+function parseFenBoard(fen) {
+  const placement = fen.split(" ")[0];
+  const rows = placement.split("/");
+  const map = {};
+  for (let r = 0; r < 8; r++) {
+    let f = 0;
+    for (const ch of rows[r]) {
+      if (ch >= "1" && ch <= "8") {
+        f += parseInt(ch, 10);
+      } else {
+        const sq = FILES[f] + RANKS[r];
+        const color = ch === ch.toUpperCase() ? "w" : "b";
+        map[sq] = color + ch.toUpperCase();
+        f++;
+      }
+    }
+  }
+  return map;
+}
+
+function syncModeUI() {
+  const isHuman = $("selMode").value === "human_vs_engine";
+  $("lblSide").textContent = isHuman ? "İnsan Rengi" : "SacrificeFish Tarafı";
+  $("fieldSacEng").style.opacity = isHuman ? "0.45" : "1";
+  $("selSacEng").disabled = isHuman;
+}
+
+async function loadEngines() {
+  const res = await fetch("/api/engines");
+  const data = await res.json();
+
+  const selSacEng = $("selSacEng");
+  selSacEng.innerHTML = "";
+  for (const e of data.sac_engines) {
+    const opt = document.createElement("option");
+    opt.value = e.id;
+    opt.textContent = e.name;
+    selSacEng.appendChild(opt);
+  }
+
+  const selSacMode = $("selSacMode");
+  selSacMode.innerHTML = "";
+  for (const m of data.sac_modes) {
+    const opt = document.createElement("option");
+    opt.value = m.id;
+    opt.textContent = m.label;
+    selSacMode.appendChild(opt);
+  }
+
+  const selOpp = $("selOpponent");
+  selOpp.innerHTML = "";
+  const randOpt = document.createElement("option");
+  randOpt.value = "random";
+  randOpt.textContent = "🎲 Rastgele Rakip (Stockfish 16–19)";
+  selOpp.appendChild(randOpt);
+  for (const e of data.all_engines) {
+    const opt = document.createElement("option");
+    opt.value = e.id;
+    opt.textContent = e.name;
+    selOpp.appendChild(opt);
+  }
+
+  const selStr = $("selStrength");
+  selStr.innerHTML = "";
+  for (const p of data.strength_presets) {
+    const opt = document.createElement("option");
+    opt.value = p.id;
+    opt.textContent = p.label;
+    selStr.appendChild(opt);
+  }
+}
+
+function renderBoard(state) {
+  const boardEl = $("board");
+  let activeMove = state.last_move;
+  let fen = state.fen;
+
+  if (viewPly !== null && viewPly >= 1 && viewPly <= state.moves.length) {
+    activeMove = state.moves[viewPly - 1];
+    fen = activeMove.fen_after;
+  }
+
+  const pieces = parseFenBoard(fen);
+  const legalMap = (viewPly === null) ? (state.legal_moves || {}) : {};
+  const targets = selectedSq && legalMap[selectedSq] ? legalMap[selectedSq] : [];
+  const targetSqs = new Set(targets.map(t => t.to));
+
+  const frag = document.createDocumentFragment();
+  const ranksOrder = flipped ? [...RANKS].reverse() : RANKS;
+  const filesOrder = flipped ? [...FILES].reverse() : FILES;
+
+  for (let ri = 0; ri < 8; ri++) {
+    for (let fi = 0; fi < 8; fi++) {
+      const rank = ranksOrder[ri];
+      const file = filesOrder[fi];
+      const sq = file + rank;
+      const isLight = (FILES.indexOf(file) + RANKS.indexOf(rank)) % 2 === 0;
+
+      const div = document.createElement("div");
+      div.className = "sq " + (isLight ? "light" : "dark");
+      div.dataset.sq = sq;
+
+      if (activeMove && (activeMove.from_sq === sq || activeMove.to_sq === sq)) {
+        div.classList.add("last-move");
+      }
+      if (selectedSq === sq && viewPly === null) {
+        div.classList.add("selected");
+      }
+      if (viewPly === null && state.in_check_sq === sq) {
+        div.classList.add("in-check");
+      }
+
+      if (fi === 0) {
+        const cr = document.createElement("span");
+        cr.className = "coord-rank";
+        cr.textContent = rank;
+        div.appendChild(cr);
+      }
+      if (ri === 7) {
+        const cf = document.createElement("span");
+        cf.className = "coord-file";
+        cf.textContent = file;
+        div.appendChild(cf);
+      }
+
+      const pc = pieces[sq];
+      if (pc && PIECE_SVGS[pc]) {
+        div.insertAdjacentHTML("beforeend", PIECE_SVGS[pc]);
+      }
+
+      if (targetSqs.has(sq)) {
+        const hint = document.createElement("div");
+        hint.className = pc ? "hint-ring" : "hint-dot";
+        div.appendChild(hint);
+      }
+
+      if (activeMove && activeMove.to_sq === sq) {
+        if (activeMove.is_brilliant_cand) {
+          const b = document.createElement("div");
+          b.className = "sq-badge bril";
+          b.textContent = "!!";
+          b.title = "Brilliant adayı (motor içi tespit)";
+          div.appendChild(b);
+        } else if (activeMove.is_sacrifice) {
+          const b = document.createElement("div");
+          b.className = "sq-badge sac";
+          b.textContent = "FEDA";
+          b.title = SAC_TYPE_TR[activeMove.sac_type] || "Feda";
+          div.appendChild(b);
+        }
+      }
+
+      div.addEventListener("click", () => onSquareClick(sq));
+      frag.appendChild(div);
+    }
+  }
+  boardEl.innerHTML = "";
+  boardEl.appendChild(frag);
+}
+
+async function onSquareClick(sq) {
+  if (!lastState || viewPly !== null) return;
+  const legalMap = lastState.legal_moves || {};
+  if (!Object.keys(legalMap).length) return;
+
+  if (selectedSq && legalMap[selectedSq]) {
+    const matches = legalMap[selectedSq].filter(m => m.to === sq);
+    if (matches.length > 0) {
+      if (matches.length > 1 && matches[0].promotion) {
+        pendingPromos = matches;
+        $("promoModal").classList.add("open");
+        return;
+      }
+      await sendHumanMove(matches[0].uci);
+      selectedSq = null;
+      return;
+    }
+  }
+
+  if (legalMap[sq]) {
+    selectedSq = (selectedSq === sq) ? null : sq;
+  } else {
+    selectedSq = null;
+  }
+  renderBoard(lastState);
+}
+
+async function sendHumanMove(uci) {
+  const res = await fetch("/api/human_move", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ uci })
+  });
+  const data = await res.json();
+  if (!data.ok) {
+    showToast(data.error || "Hamle yapılamadı.");
+    return;
+  }
+  applyState(data.state);
+}
+
+function renderEval(scoreWhiteCp, scoreLabel) {
+  const clamped = Math.max(-1000, Math.min(1000, scoreWhiteCp || 0));
+  const pct = 50 + (clamped / 1000) * 46;
+  $("evalWhite").style.height = `${pct.toFixed(1)}%`;
+  $("evalText").textContent = scoreLabel || "0.00";
+}
+
+function renderFeeds(state) {
+  const feedEl = $("sacFeed");
+  if (!state.sacrifices.length) {
+    feedEl.innerHTML = `<div class="muted">Henüz gerçek feda tespit edilmedi.</div>`;
+  } else {
+    const items = [...state.sacrifices].reverse();
+    feedEl.innerHTML = items.map(e => {
+      const rinfo = RISK_TR[e.risk_cat] || { txt: e.risk_cat, cls: "" };
+      const stype = SAC_TYPE_TR[e.sac_type] || e.sac_type;
+      const moveTxt = `${e.move_num}.${e.side === "black" ? ".." : ""} ${e.san}`;
+      return `<div class="feed-item ${e.is_brilliant_cand ? "bril" : ""}">
+        <div>
+          <strong>${moveTxt}</strong> — ${stype} (${e.sac_material} cp)
+          <div class="muted">${e.engine_name} · Skor: ${e.score_label}</div>
+        </div>
+        <div style="display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;">
+          ${e.is_brilliant_cand ? `<span class="tag bril">!! Brilliant Adayı</span>` : ""}
+          <span class="tag ${rinfo.cls}">${rinfo.txt}</span>
+        </div>
+      </div>`;
+    }).join("");
+  }
+
+  const ml = $("movesList");
+  if (!state.moves.length) {
+    ml.innerHTML = `<div class="muted" style="grid-column:1/-1;">Hamle yok.</div>`;
+  } else {
+    let html = "";
+    for (let i = 0; i < state.moves.length; i += 2) {
+      const w = state.moves[i];
+      const b = state.moves[i + 1];
+      html += `<div class="move-num">${w.move_num}.</div>`;
+      html += moveCellHtml(w);
+      html += b ? moveCellHtml(b) : `<div></div>`;
+    }
+    ml.innerHTML = html;
+    ml.querySelectorAll(".move-cell").forEach(el => {
+      el.addEventListener("click", () => {
+        const p = parseInt(el.dataset.ply, 10);
+        viewPly = (p === state.moves.length) ? null : p;
+        $("btnLive").style.display = viewPly === null ? "none" : "inline-block";
+        renderBoard(lastState);
+        renderFeeds(lastState);
+      });
+    });
+  }
+}
+
+function moveCellHtml(m) {
+  const active = (viewPly === null && lastState && lastState.moves.length === m.ply) || viewPly === m.ply;
+  let mark = "";
+  if (m.is_brilliant_cand) mark = `<span class="m-mark bril">!!</span>`;
+  else if (m.is_sacrifice) mark = `<span class="m-mark sac">●</span>`;
+  return `<div class="move-cell ${active ? "active" : ""}" data-ply="${m.ply}"><span>${m.san}${mark}</span><span class="muted" style="font-size:10px;${active ? "color:#e0f2fe;" : ""}">${m.score_label}</span></div>`;
+}
+
+function applyState(state) {
+  lastState = state;
+
+  const pill = $("statusPill");
+  pill.textContent = STATUS_TR[state.status] || state.status;
+  pill.className = "status-pill " + state.status;
+
+  $("termText").textContent = state.termination + (state.result !== "*" ? ` (${state.result})` : "");
+
+  const topIsBlack = !flipped;
+  $("topName").textContent = topIsBlack ? state.black_name : state.white_name;
+  $("bottomName").textContent = topIsBlack ? state.white_name : state.black_name;
+  const topSide = topIsBlack ? "black" : "white";
+  const botSide = topIsBlack ? "white" : "black";
+  $("topBar").classList.toggle("thinking", state.live.thinking_side === topSide);
+  $("bottomBar").classList.toggle("thinking", state.live.thinking_side === botSide);
+  $("topInfo").textContent = state.live.thinking_side === topSide ? "Düşünüyor..." : "";
+  $("bottomInfo").textContent = state.live.thinking_side === botSide ? "Düşünüyor..." : "";
+
+  $("mNps").textContent = fmtNps(state.live.nps);
+  $("mDepth").textContent = state.live.seldepth ? `${state.live.depth}/${state.live.seldepth}` : `${state.live.depth}`;
+  $("mScore").textContent = state.live.score_label || "0.00";
+  $("mSac").textContent = state.sacrifice_count;
+  $("mBril").textContent = state.brilliant_count;
+
+  renderEval(state.live.score_white_cp, state.live.score_label);
+  renderBoard(state);
+  renderFeeds(state);
+}
+
+async function pollState() {
+  try {
+    const res = await fetch("/api/state");
+    if (res.ok) {
+      const state = await res.json();
+      applyState(state);
+    }
+  } catch (_) {
+    // Sessiz yeniden deneme
+  }
+}
+
+function collectConfig() {
+  const mode = $("selMode").value;
+  const side = $("selSide").value;
+  const secs = Math.max(0.2, Math.min(30, parseFloat($("inpTime").value || "1.0")));
+  return {
+    mode,
+    sac_side: mode === "engine_vs_engine" ? side : "white",
+    human_color: mode === "human_vs_engine" ? side : "white",
+    sac_engine: $("selSacEng").value,
+    sac_mode: $("selSacMode").value,
+    opponent: $("selOpponent").value,
+    strength: $("selStrength").value,
+    threads: parseInt($("rngThreads").value, 10),
+    movetime_ms: Math.round(secs * 1000)
+  };
+}
+
+$("selMode").addEventListener("change", syncModeUI);
+$("rngThreads").addEventListener("input", () => {
+  $("lblThreads").textContent = $("rngThreads").value;
+});
+document.querySelectorAll(".preset-btns button").forEach(btn => {
+  btn.addEventListener("click", () => { $("inpTime").value = btn.dataset.t; });
+});
+
+$("btnRandomOpp").addEventListener("click", async () => {
+  const res = await fetch("/api/random_opponent", { method: "POST", body: "{}" });
+  const data = await res.json();
+  if (data.ok) {
+    $("selOpponent").value = data.opponent.id;
+    showToast(`Rastgele rakip seçildi: ${data.opponent.name}`);
+  }
+});
+
+$("btnStart").addEventListener("click", async () => {
+  viewPly = null;
+  selectedSq = null;
+  $("btnLive").style.display = "none";
+  const cfg = collectConfig();
+  if (cfg.mode === "human_vs_engine") flipped = (cfg.human_color === "black");
+  const res = await fetch("/api/start", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(cfg)
+  });
+  const data = await res.json();
+  if (!data.ok) {
+    showToast(data.error || "Başlatılamadı.");
+    return;
+  }
+  applyState(data.state);
+});
+
+$("btnStop").addEventListener("click", async () => {
+  const res = await fetch("/api/stop", { method: "POST", body: "{}" });
+  const data = await res.json();
+  if (data.ok) applyState(data.state);
+});
+
+$("btnRestart").addEventListener("click", async () => {
+  viewPly = null;
+  selectedSq = null;
+  $("btnLive").style.display = "none";
+  const res = await fetch("/api/restart", { method: "POST", body: "{}" });
+  const data = await res.json();
+  if (data.ok) applyState(data.state);
+});
+
+$("btnFlip").addEventListener("click", () => {
+  flipped = !flipped;
+  if (lastState) applyState(lastState);
+});
+
+$("btnLive").addEventListener("click", () => {
+  viewPly = null;
+  $("btnLive").style.display = "none";
+  if (lastState) applyState(lastState);
+});
+
+$("btnCopyPgn").addEventListener("click", async () => {
+  const res = await fetch("/api/pgn");
+  const pgn = await res.text();
+  try {
+    await navigator.clipboard.writeText(pgn);
+    showToast("Temiz PGN panoya kopyalandı.");
+  } catch (_) {
+    showToast("Kopyalama başarısız — PGN İndir butonunu kullanın.");
+  }
+});
+
+$("btnDlPgn").addEventListener("click", () => {
+  window.location.href = "/api/pgn?download=1";
+});
+
+document.querySelectorAll(".promo-btns button").forEach(btn => {
+  btn.addEventListener("click", async () => {
+    $("promoModal").classList.remove("open");
+    if (!pendingPromos) return;
+    const picked = pendingPromos.find(m => m.promotion === btn.dataset.p) || pendingPromos[0];
+    pendingPromos = null;
+    selectedSq = null;
+    await sendHumanMove(picked.uci);
+  });
+});
+
+(async () => {
+  await loadEngines();
+  syncModeUI();
+  await pollState();
+  setInterval(pollState, 200);
+})();
+</script>
+</body>
+</html>

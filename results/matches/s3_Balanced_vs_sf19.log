@@ -1,0 +1,135 @@
+game 1/100 Italian A=W 1/2-1/2 (rules) [0-1-0]
+game 2/100 Italian A=B 1/2-1/2 (rules) [0-2-0]
+game 3/100 Sicilian Najdorf A=W 1/2-1/2 (rules) [0-3-0]
+game 4/100 Sicilian Najdorf A=B 1/2-1/2 (rules) [0-4-0]
+game 5/100 French A=W 1/2-1/2 (rules) [0-5-0]
+game 6/100 French A=B 1/2-1/2 (rules) [0-6-0]
+game 7/100 Caro-Kann A=W 1/2-1/2 (rules) [0-7-0]
+game 8/100 Caro-Kann A=B 1/2-1/2 (rules) [0-8-0]
+game 9/100 QGD A=W 1/2-1/2 (rules) [0-9-0]
+game 10/100 QGD A=B 1/2-1/2 (rules) [0-10-0]
+game 11/100 Slav A=W 1/2-1/2 (rules) [0-11-0]
+game 12/100 Slav A=B 1/2-1/2 (rules) [0-12-0]
+game 13/100 KID A=W 1/2-1/2 (rules) [0-13-0]
+game 14/100 KID A=B 1-0 (rules) [0-13-1]
+game 15/100 Nimzo A=W 1/2-1/2 (rules) [0-14-1]
+game 16/100 Nimzo A=B 1/2-1/2 (rules) [0-15-1]
+game 17/100 English A=W 1/2-1/2 (rules) [0-16-1]
+game 18/100 English A=B 1/2-1/2 (rules) [0-17-1]
+game 19/100 Ruy Lopez A=W 1/2-1/2 (rules) [0-18-1]
+game 20/100 Ruy Lopez A=B 1/2-1/2 (rules) [0-19-1]
+game 21/100 Scandinavian A=W 1/2-1/2 (rules) [0-20-1]
+game 22/100 Scandinavian A=B 1/2-1/2 (rules) [0-21-1]
+game 23/100 London A=W 1/2-1/2 (rules) [0-22-1]
+game 24/100 London A=B 1/2-1/2 (rules) [0-23-1]
+game 25/100 Petroff A=W 1/2-1/2 (rules) [0-24-1]
+game 26/100 Petroff A=B 1/2-1/2 (rules) [0-25-1]
+game 27/100 Scotch A=W 1/2-1/2 (rules) [0-26-1]
+game 28/100 Scotch A=B 1/2-1/2 (rules) [0-27-1]
+game 29/100 Vienna A=W 1/2-1/2 (rules) [0-28-1]
+game 30/100 Vienna A=B 1/2-1/2 (rules) [0-29-1]
+game 31/100 KGA A=W 1/2-1/2 (rules) [0-30-1]
+game 32/100 KGA A=B 1/2-1/2 (rules) [0-31-1]
+game 33/100 Dragon A=W 1/2-1/2 (rules) [0-32-1]
+game 34/100 Dragon A=B 1/2-1/2 (rules) [0-33-1]
+game 35/100 Sveshnikov A=W 1/2-1/2 (rules) [0-34-1]
+game 36/100 Sveshnikov A=B 1/2-1/2 (rules) [0-35-1]
+game 37/100 Alapin A=W 1/2-1/2 (rules) [0-36-1]
+game 38/100 Alapin A=B 1/2-1/2 (rules) [0-37-1]
+game 39/100 Pirc A=W 1/2-1/2 (rules) [0-38-1]
+game 40/100 Pirc A=B 1/2-1/2 (rules) [0-39-1]
+game 41/100 Alekhine A=W 1/2-1/2 (rules) [0-40-1]
+game 42/100 Alekhine A=B 1/2-1/2 (rules) [0-41-1]
+game 43/100 Modern A=W 1/2-1/2 (rules) [0-42-1]
+game 44/100 Modern A=B 1/2-1/2 (rules) [0-43-1]
+game 45/100 Grunfeld A=W 1/2-1/2 (rules) [0-44-1]
+game 46/100 Grunfeld A=B 1/2-1/2 (rules) [0-45-1]
+game 47/100 Benoni A=W 1/2-1/2 (rules) [0-46-1]
+game 48/100 Benoni A=B 1/2-1/2 (rules) [0-47-1]
+game 49/100 Benko A=W 1/2-1/2 (rules) [0-48-1]
+game 50/100 Benko A=B 1/2-1/2 (rules) [0-49-1]
+game 51/100 Dutch A=W 1/2-1/2 (rules) [0-50-1]
+game 52/100 Dutch A=B 1-0 (rules) [0-50-2]
+game 53/100 Catalan A=W 1/2-1/2 (rules) [0-51-2]
+game 54/100 Catalan A=B 1/2-1/2 (rules) [0-52-2]
+game 55/100 QID A=W 1/2-1/2 (rules) [0-53-2]
+game 56/100 QID A=B 1/2-1/2 (rules) [0-54-2]
+game 57/100 Bogo A=W 1/2-1/2 (rules) [0-55-2]
+game 58/100 Bogo A=B 1/2-1/2 (rules) [0-56-2]
+game 59/100 QGA A=W 1/2-1/2 (rules) [0-57-2]
+game 60/100 QGA A=B 1/2-1/2 (rules) [0-58-2]
+game 61/100 Semi-Slav A=W 1/2-1/2 (rules) [0-59-2]
+game 62/100 Semi-Slav A=B 1/2-1/2 (rules) [0-60-2]
+game 63/100 Reti A=W 1/2-1/2 (rules) [0-61-2]
+game 64/100 Reti A=B 1/2-1/2 (rules) [0-62-2]
+game 65/100 Bird A=W 1/2-1/2 (rules) [0-63-2]
+game 66/100 Bird A=B 1/2-1/2 (rules) [0-64-2]
+game 67/100 Larsen A=W 1/2-1/2 (rules) [0-65-2]
+game 68/100 Larsen A=B 1/2-1/2 (rules) [0-66-2]
+game 69/100 Italian A=W 1/2-1/2 (rules) [0-67-2]
+game 70/100 Italian A=B 1/2-1/2 (rules) [0-68-2]
+game 71/100 Sicilian Najdorf A=W 1-0 (rules) [1-68-2]
+game 72/100 Sicilian Najdorf A=B 1-0 (rules) [1-68-3]
+game 73/100 French A=W 1/2-1/2 (rules) [1-69-3]
+game 74/100 French A=B 1/2-1/2 (rules) [1-70-3]
+game 75/100 Caro-Kann A=W 1/2-1/2 (rules) [1-71-3]
+game 76/100 Caro-Kann A=B 1/2-1/2 (rules) [1-72-3]
+game 77/100 QGD A=W 1/2-1/2 (rules) [1-73-3]
+game 78/100 QGD A=B 1/2-1/2 (rules) [1-74-3]
+game 79/100 Slav A=W 0-1 (rules) [1-74-4]
+game 80/100 Slav A=B 1/2-1/2 (rules) [1-75-4]
+game 81/100 KID A=W 1-0 (rules) [2-75-4]
+game 82/100 KID A=B 1/2-1/2 (rules) [2-76-4]
+game 83/100 Nimzo A=W 1/2-1/2 (rules) [2-77-4]
+game 84/100 Nimzo A=B 1/2-1/2 (rules) [2-78-4]
+game 85/100 English A=W 1/2-1/2 (rules) [2-79-4]
+game 86/100 English A=B 1/2-1/2 (rules) [2-80-4]
+game 87/100 Ruy Lopez A=W 1/2-1/2 (rules) [2-81-4]
+game 88/100 Ruy Lopez A=B 1/2-1/2 (rules) [2-82-4]
+game 89/100 Scandinavian A=W 1/2-1/2 (rules) [2-83-4]
+game 90/100 Scandinavian A=B 1-0 (rules) [2-83-5]
+game 91/100 London A=W 1/2-1/2 (rules) [2-84-5]
+game 92/100 London A=B 1/2-1/2 (rules) [2-85-5]
+game 93/100 Petroff A=W 1/2-1/2 (rules) [2-86-5]
+game 94/100 Petroff A=B 1-0 (rules) [2-86-6]
+game 95/100 Scotch A=W 1/2-1/2 (rules) [2-87-6]
+game 96/100 Scotch A=B 1/2-1/2 (rules) [2-88-6]
+game 97/100 Vienna A=W 1/2-1/2 (rules) [2-89-6]
+game 98/100 Vienna A=B 1/2-1/2 (rules) [2-90-6]
+game 99/100 KGA A=W 1/2-1/2 (rules) [2-91-6]
+game 100/100 KGA A=B 1/2-1/2 (rules) [2-92-6]
+{
+ "a": "b2-Balanced",
+ "b": "SF19",
+ "tc": "5+0.05",
+ "threads": 1,
+ "hash_mb": 64,
+ "ponder": false,
+ "syzygy": false,
+ "games": 100,
+ "wins": 2,
+ "draws": 92,
+ "losses": 6,
+ "elo": {
+  "elo": -13.9,
+  "lo95": -33.1,
+  "hi95": 5.2,
+  "score_pct": 48.0
+ },
+ "a_options": [],
+ "b_options": [],
+ "sprt_llr_elo_-10_30": -10.07,
+ "sac_played": 104,
+ "sac_override": 5,
+ "sac_flagged_unsound_or_speculative": 8,
+ "sac_classes": {
+  "sound": 83,
+  "speculative": 8,
+  "desperado": 12,
+  "forced": 1
+ },
+ "brilliant_candidates": 43,
+ "avg_nps": 938968,
+ "avg_depth": 17.6,
+ "minutes": 20.9
+}

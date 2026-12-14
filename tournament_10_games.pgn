@@ -1,0 +1,48 @@
+[Event "SacrificeFish 1.0.1 vs Official Stockfish Tournament"]
+[Site "Local Windows x64 (i5-1135G7, 8T, 2048MB Hash)"]
+[Date "2026.12.13"]
+[Round "1"]
+[White "SacrificeFish 1.0.1"]
+[Black "Stockfish"]
+[Result "0-1"]
+[Opening "Italian Giuoco Piano"]
+[TimeControl "30+1"]
+
+1. e2e4 e7e5 2. g1f3 b8c6 3. f1c4 f8c5 4. b2b4 c5b4 5. c2c3 b4a5 6. d2d4 d7d6 7. d1b3 d8d7 8. c1a3 e5d4 9. f3g5 g8h6 10. c4e2 d4d3 11. e2d1 d7e7 12. g5f7 e7e4 13. e1d2 e4f4 14. d2e1 h6f7 15. h2h4 e8g8 16. g2g3 f4e4 17. e1d2 e4h1 18. b3c4 a5b6 19. a3c5 0-1
+
+[Event "SacrificeFish 1.0.1 vs Official Stockfish Tournament"]
+[Site "Local Windows x64 (i5-1135G7, 8T, 2048MB Hash)"]
+[Date "2026.12.13"]
+[Round "2"]
+[White "Stockfish"]
+[Black "SacrificeFish 1.0.1"]
+[Result "1-0"]
+[Opening "Italian Giuoco Piano"]
+[TimeControl "30+1"]
+
+1. e2e4 e7e5 2. g1f3 b8c6 3. f1c4 f8c5 4. d2d3 d8e7 5. e1g1 g8f6 6. b1c3 e7d8 7. c3d5 e8g8 8. c2c3 b7b6 9. c1g5 c5e7 10. d5e7 d8e7 11. f3h4 d7d6 12. c4d5 c6a5 13. d5a8 a5c4 14. d3c4 h7h6 15. g5f6 e7d7 16. h4f5 g7g6 17. f5h6 g8h7 18. d1c1 d7d8 1-0
+
+[Event "SacrificeFish 1.0.1 vs Official Stockfish Tournament"]
+[Site "Local Windows x64 (i5-1135G7, 8T, 2048MB Hash)"]
+[Date "2026.12.13"]
+[Round "3"]
+[White "SacrificeFish 1.0.1"]
+[Black "Stockfish"]
+[Result "0-1"]
+[Opening "Ruy Lopez Morphy Defense"]
+[TimeControl "30+1"]
+
+1. e2e4 e7e5 2. g1f3 b8c6 3. f1b5 a7a6 4. b5a4 g8f6 5. e1g1 b7b5 6. a4b3 c8b7 7. a2a4 f6e4 8. b3a2 f8e7 9. b1c3 e4f6 10. d2d4 e5d4 11. c3d5 e8g8 12. f1e1 f6d5 13. a2d5 e7f6 14. a1a3 h7h6 15. h2h4 f8e8 16. b2b4 b5a4 17. c1f4 a8b8 18. a3a4 c6b4 19. d5f7 g8f7 20. f3d4 e8e1 21. d1e1 b4d5 22. f4g3 d8e7 23. e1c1 d5c3 24. c1d2 c3a4 25. d4f3 b7f3 26. h4h5 b8b1 27. g1h2 f6e5 28. d2d5 f3d5 29. g3f4 e7h4 0-1
+
+[Event "SacrificeFish 1.0.1 vs Official Stockfish Tournament"]
+[Site "Local Windows x64 (i5-1135G7, 8T, 2048MB Hash)"]
+[Date "2026.12.13"]
+[Round "4"]
+[White "Stockfish"]
+[Black "SacrificeFish 1.0.1"]
+[Result "1-0"]
+[Opening "Ruy Lopez Morphy Defense"]
+[TimeControl "30+1"]
+
+1. e2e4 e7e5 2. g1f3 b8c6 3. f1b5 a7a6 4. b5a4 f7f5 5. d2d4 g8e7 6. f3e5 b7b6 7. e4f5 c8b7 8. d1h5 g7g6 9. f5g6 c6e5 10. g6g7 e7g6 11. g7h8q e5c6 12. h8h7 d8e7 1-0
+
